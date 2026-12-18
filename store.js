@@ -85,6 +85,7 @@ const here = () => location.origin + location.pathname;
 const check = ({ data, error }) => { if (error) throw error; return data; };
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
 export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-18', consented_at: new Date().toISOString() } } }));
+export const resend = async email => check(await sb.auth.resend({ type: 'signup', email, options: { emailRedirectTo: here() } }));
 export const forgot = async email => check(await sb.auth.resetPasswordForEmail(email, { redirectTo: here() }));
 export const newPassword = async password => check(await sb.auth.updateUser({ password }));
 // Leave nothing behind on a shared device, but never throw away changes that haven't synced.

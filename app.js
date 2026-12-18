@@ -9,7 +9,7 @@ const fmt = (iso, o = { weekday: 'long', month: 'long', day: 'numeric' }) => new
 const short = i => fmt(P.isoOf(i), { month: 'short', day: 'numeric' });
 const monthName = m => fmt(`2027-${String(m + 1).padStart(2, '0')}-01`, { month: 'long' });
 const WPM = 220, open = new Set();
-let bible, seq, topics, cats, byId, canonical, shown = null, signup = false, search = '', lastToday = P.localIso();
+let bible, seq, topics, cats, byId, canonical, shown = null, signup = false, sent = null, search = '', lastToday = P.localIso();
 
 /* ---------- what the saved data means ---------- */
 const today = () => P.localIso();
@@ -132,6 +132,7 @@ const views = {
     const backup = `<section class="card"><h2>Backup</h2><p class="muted">Download everything as a file, or bring a file back in.</p><div class="row"><button data-act="export">Download backup</button><button data-act="import">Restore backup</button><input type="file" id="file" accept=".json,application/json" hidden></div></section>`;
     if (!S.syncAvailable) return `<h1>Account</h1><section class="card"><h2>Saved on this device only</h2><p class="muted">Accounts aren't switched on for this copy yet. The README explains the free setup.</p></section>${backup}`;
     if (u) return `<h1>Account</h1><section class="card"><h2>${esc(u.email)}</h2><p class="muted">${syncText()}</p><div class="row"><button data-act="sync">Sync now</button><button data-act="signout">Sign out</button></div><p class="muted small">Signing out also clears your data from this browser.</p></section>${g ? `<section class="card"><h2>Progress from before you signed in</h2><p class="muted">This browser has ${plural(g, 'saved item')} not linked to an account. Add this only if it's yours.</p><button data-act="adopt">Add to my account</button></section>` : ''}${backup}<section class="card"><h2>Delete my account</h2><p class="muted">Permanently deletes your account and everything in it. Download a backup first if you want to keep it.</p><button class="danger" data-act="askdelete">Delete my account</button></section>`;
+    if (sent) return `<h1>Check your email</h1><section class="card" role="status"><p>We sent a confirmation link to <b>${esc(sent.email)}</b>. Open it to finish creating your account.</p><p class="muted">Can't find it? Give it a few minutes and check your spam folder. If you already had an account with this email, just sign in.</p><div class="row"><button id="resend" data-act="resend" ${resendWait() ? 'disabled' : ''}>${resendText()}</button><button class="link" data-act="tosignin">Go to sign in</button></div></section>${backup}`;
     return `<h1>${signup ? 'Create an account' : 'Sign in'}</h1><section class="card"><p class="muted">Sign in to keep your progress on all your devices. Other users can't see it.</p><form class="stack" data-form="auth"><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Password<input type="password" name="password" minlength="8" autocomplete="${signup ? 'new' : 'current'}-password" required></label>${signup ? '<label class="check"><input type="checkbox" name="consent" required><span>I\'m 16 or older, and I agree to my email, to-dos and progress being stored, including Bible reading, which may show my religious beliefs. I\'ve read the <a href="privacy.html" target="_blank">privacy page</a>.</span></label>' : ''}<button class="main">${signup ? 'Create account' : 'Sign in'}</button></form><div class="row"><button class="link" data-act="toggleauth">${signup ? 'I already have an account' : 'Create an account'}</button>${signup ? '' : '<button class="link" data-act="forgot">Forgot password</button>'}</div></section>${backup}`;
   },
 };
@@ -209,6 +210,14 @@ function dialogForm(title, body, name) {
 }
 
 let swapping;
+// Supabase sends one email a minute per address, so the resend button waits it out.
+const resendWait = () => Math.max(0, Math.ceil((sent.until - Date.now()) / 1000));
+const resendText = () => resendWait() ? `Send again in ${resendWait()}s` : 'Send again';
+setInterval(() => { const b = $('#resend'); if (b && sent) { b.disabled = resendWait() > 0; b.textContent = resendText(); } }, 1000);
+const showSent = (email, seconds) => { sent = { email, until: Date.now() + seconds * 1000 }; draw(); };
+const secondsLeft = e => +/after (\d+) second/.exec(e.message)?.[1] || 0;
+const authError = e => secondsLeft(e) ? `An email was just sent. Check your inbox, or try again in ${secondsLeft(e)} seconds.`
+  : e.code === 'over_email_send_rate_limit' ? 'Too many emails have been sent. Please try again in an hour.' : e.message;
 const actions = {
   day: b => {
     const by = b.dataset.by, next = P.isoOf(P.dayIndex(shown || today()) + +by);
@@ -248,17 +257,23 @@ const actions = {
   import: () => $('#file').click(),
   sync: () => S.sync(),
   adopt: () => { S.adoptGuest(); toast('Added to your account'); },
-  signout: async () => { try { await S.signOut(); } catch (e) { toast(e.message); } },
+  signout: async () => { try { await S.signOut(); sent = null; } catch (e) { toast(e.message); } },
   askdelete: () => {
     const d = $('#dialog'); d.className = ''; d.setAttribute('aria-label', 'Delete account');
     d.innerHTML = '<h2>Delete your account?</h2><p>Your progress, to-dos and login will be gone for good.</p><div class="row"><button class="danger" data-act="dodelete">Delete account</button><button data-act="close">Keep account</button></div>';
     d.showModal();
   },
   dodelete: async () => { try { await S.deleteAccount(); $('#dialog').close(); toast('Account deleted'); } catch (e) { toast(e.message); } },
+  tosignin: () => { sent = null; signup = false; draw(); },
+  resend: async b => {
+    b.disabled = true;
+    const { email } = sent;
+    try { await S.resend(email); showSent(email, 60); toast('Sent again'); } catch (e) { showSent(email, secondsLeft(e)); toast(authError(e)); }
+  },
   toggleauth: () => { signup = !signup; draw(); },
   forgot: async () => {
     const e = view.querySelector('[name=email]'); if (!e.reportValidity()) return;
-    try { await S.forgot(e.value); toast('Check your email for a reset link'); } catch (x) { toast(x.message); }
+    try { await S.forgot(e.value); toast('Check your email for a reset link'); } catch (x) { toast(authError(x)); }
   },
 };
 const forms = {
@@ -274,10 +289,15 @@ const forms = {
     S.set({ [swapping]: { title: f.get('title').trim(), url: f.get('url'), by: '', min: 0 } }); $('#dialog').close();
   },
   auth: async f => {
+    const email = f.get('email'), b = view.querySelector('[data-form=auth] .main'); b.disabled = true;
     try {
-      if (!signup) await S.signIn(f.get('email'), f.get('password'));
-      else if (!(await S.signUp(f.get('email'), f.get('password'))).session) toast('Check your email to confirm your account');
-    } catch (e) { toast(e.message); }
+      if (!signup) await S.signIn(email, f.get('password'));
+      else if (!(await S.signUp(email, f.get('password'))).session) showSent(email, 60);
+    } catch (e) {
+      if (signup && secondsLeft(e)) showSent(email, secondsLeft(e));
+      else if (e.code === 'email_not_confirmed') showSent(email, 0);
+      else toast(authError(e));
+    } finally { b.disabled = false; }
   },
   recovery: async f => { try { await S.newPassword(f.get('password')); $('#dialog').close(); toast('Password changed'); } catch (e) { toast(e.message); } },
 };
