@@ -1,0 +1,378 @@
+# Title | Wikipedia page (blank = same as title) | words a link's title must contain one of (blank = same as Wikipedia page)
+[psychology] Psychology and human behavior | psychology explained
+Consciousness and automatic processes | Consciousness | conscious/automatic/unconscious
+Neuroplasticity | | neuroplastic/plasticity/rewire
+Information processing | Information processing (psychology) | information processing/process information/cognitive
+Emotion and reasoning | Emotion | emotion
+Memory and attention | Memory | memory/attention
+Cognitive biases | Cognitive bias | bias
+Conformity and groupthink | Groupthink | groupthink/conformity
+Social proof and peer pressure | Social proof | social proof/peer pressure
+The bystander effect | Bystander effect | bystander
+Attribution and attachment | Attachment theory | attachment/attribution
+Social conditioning | Social conditioning | conditioning/socialization
+Personality | Big Five personality traits | personality/big five
+Social identity | Social identity theory | social identity
+Cognitive dissonance | | dissonance
+Behavioral and social psychology | Social psychology | social psychology/behaviorism/behaviourism
+Decision making | Decision-making | decision
+Learned helplessness | | helplessness
+Social influence | | influence/persuasion
+Intrinsic and extrinsic motivation | Motivation | motivation
+Perception of reality | Perception | perception/reality
+Habit formation | Habit | habit
+Classical conditioning | | classical conditioning/pavlov
+Operant conditioning | | operant/skinner
+Maslow's hierarchy of needs | | maslow
+The Dunning-Kruger effect | Dunning–Kruger effect | dunning
+Confirmation bias | | confirmation bias
+The placebo effect | Placebo | placebo
+Growth mindset | Mindset | mindset
+Flow state | Flow (psychology) | flow
+Emotional intelligence | | emotional intelligence
+Cognitive load | | cognitive load
+Loss aversion | | loss aversion
+Imposter syndrome | Impostor syndrome | imposter/impostor
+The Milgram experiment | Milgram experiment | milgram/obedience
+The Stanford prison experiment | Stanford prison experiment | stanford prison
+Sleep and the brain | Neuroscience of sleep | sleep
+Stress and resilience | Psychological resilience | resilien/stress
+Procrastination | | procrastinat
+Why we dream | Dream | dream
+Psychology of money | Financial psychology | money
+Loneliness and connection | Loneliness | lonel
+Grief | | grief
+Trauma and recovery | Psychological trauma | trauma
+Freud and the unconscious | Sigmund Freud | freud
+Cognitive behavioral therapy | | cognitive behavio/cbt
+Self-determination theory | | self-determination/self determination
+[economics] Economics and economic systems | economics explained
+Micro and macroeconomics | Macroeconomics | macro/micro
+Supply and demand | | supply and demand
+Inflation and deflation | Inflation | inflation/deflation
+Interest rates and opportunity cost | Opportunity cost | opportunity cost/interest rate
+Market structures | Market structure | market structure/perfect competition
+Fiscal and monetary policy | Monetary policy | monetary policy/fiscal
+GDP and economic growth | Economic growth | gdp/economic growth
+Recessions and economic cycles | Business cycle | recession/business cycle/economic cycle
+Income inequality | Economic inequality | inequality
+The global economy | World economy | global economy/world economy/globalization
+Comparative economic systems | Economic system | economic system/capitalism/socialism
+Classical and Keynesian economics | Keynesian economics | keynes/classical
+Behavioral economics | | behavioral economics/behavioural economics/nudge
+Game theory | | game theory/prisoner
+Monopolies and oligopolies | Monopoly | monopol/oligopol
+Purchasing power | Purchasing power parity | purchasing power
+Labor economics | Labour economics | labor/labour
+Economic development | | development/poor countries/poverty
+International monetary systems | International monetary system | monetary system/bretton woods/gold standard
+The informal economy | Informal economy | informal economy/informal sector/shadow economy
+Consumer behavior | Consumer behaviour | consumer
+Public goods and externalities | Externality | externalit/public good
+Scarcity | | scarcity
+Compound interest | | compound interest/compounding
+The 2008 financial crisis | 2008 financial crisis | 2008/financial crisis
+How central banks work | Central bank | central bank/federal reserve
+The stock market | Stock market | stock
+Creative destruction | | creative destruction
+The tragedy of the commons | Tragedy of the commons | tragedy of the commons/commons
+Cryptocurrency and blockchain | Blockchain | blockchain/crypto/bitcoin
+[history] History and civilizations | history documentary
+Mesopotamia | | mesopotamia/sumer
+The Byzantine Empire | Byzantine Empire | byzantine/byzantium
+The Ottoman Empire | Ottoman Empire | ottoman
+The Mongol Empire | Mongol Empire | mongol/genghis
+The Persian Empire | Achaemenid Empire | persia/achaemenid
+The Gupta Empire | Gupta Empire | gupta
+The Han dynasty | Han dynasty | han dynasty/han empire/han china
+The Aztec civilization | Aztecs | aztec
+The Maya civilization | Maya civilization | maya
+The Protestant Reformation | Reformation | reformation/luther
+The transatlantic slave trade | Atlantic slave trade | slave trade/slavery
+The Meiji Restoration | Meiji Restoration | meiji
+The unification of Germany | Unification of Germany | german/bismarck
+The history of world trade | International trade | trade
+Ancient Egypt | | egypt
+Ancient Greece | | greece/greek
+The Roman Republic | Roman Republic | roman/rome
+The fall of Rome | Fall of the Western Roman Empire | rome/roman
+The Mali Empire and Mansa Musa | Mansa Musa | mansa/mali
+The Benin Empire and its bronzes | Benin Bronzes | benin
+The Inca Empire | Inca Empire | inca
+The Silk Road | Silk Road | silk road
+The Black Death | Black Death | black death/plague
+The Crusades | Crusades | crusade
+The Renaissance | Renaissance | renaissance
+The French Revolution | French Revolution | french revolution
+The American Revolution | American Revolution | american revolution
+The Industrial Revolution | Industrial Revolution | industrial revolution
+The Scramble for Africa | Scramble for Africa | scramble/berlin conference
+World War I | | world war i/ww1/first world war/world war 1
+The Russian Revolution | Russian Revolution | russian revolution/bolshevik
+World War II | | world war ii/ww2/second world war/world war 2
+The Holocaust | The Holocaust | holocaust
+The Cold War | Cold War | cold war
+The partition of India | Partition of India | partition
+African independence movements | Decolonisation of Africa | decoloni/independence
+The civil rights movement | Civil rights movement | civil rights
+Apartheid and its end | Apartheid | apartheid/mandela
+[geopolitics] Geopolitics and international relations | geopolitics explained
+Political geography | | political geography/geography/borders
+Nation-states and sovereignty | Nation state | nation-state/nation state/sovereign/nation
+Geopolitical power | Geopolitics | geopolitic
+The UN, WTO and IMF | International Monetary Fund | imf/wto/united nations
+Diplomacy and foreign policy | Diplomacy | diplomacy/diplomat/foreign policy
+International trade | | international trade/free trade/trade/comparative advantage
+Soft power and hard power | Soft power | soft power
+Military alliances | Military alliance | alliance/nato
+Territorial disputes | Territorial dispute | dispute/territor
+Natural resources and energy | Energy security | energy/resource/oil
+Economic sanctions | | sanction
+Shifts in global power | Multipolarity | power/multipolar
+Realism and liberalism | Realism (international relations) | realism/liberalism
+Borders and sea routes | Sea lane | shipping/sea route/border/maritime
+The Thucydides trap | Thucydides Trap | thucydides
+Strategic chokepoints | Choke point | chokepoint/choke point/strait/suez
+Nuclear deterrence | Deterrence theory | nuclear/deterrence
+Regional hegemony | Regional hegemony | hegemon
+The Global South | Global North and Global South | global south
+Multilateralism | | multilateral
+International law | | international law
+Refugees | Refugee | refugee
+Economic interdependence | Economic interdependence | interdependence/globalization/globalisation
+The security dilemma | Security dilemma | security dilemma
+The African Union and ECOWAS | African Union | african union/ecowas
+China's Belt and Road Initiative | Belt and Road Initiative | belt and road
+Semiconductors and chip wars | Semiconductor industry | chip/semiconductor
+Water conflicts | Water conflict | water
+Cyberwarfare | | cyber
+Arctic geopolitics | Arctic cooperation and politics | arctic
+[politics] Politics and government | political science explained
+Political ideologies | Ideology | ideolog/political spectrum
+Democracy and authoritarianism | Authoritarianism | authoritarian/democra
+Institutions and separation of powers | Separation of powers | separation of powers/checks and balances
+Constitutional law | Constitutional law | constitution
+Legislative, executive and judicial branches | Branches of government | branches/legislative/judicial
+Electoral systems | Electoral system | electoral/voting system/voting
+Public policy | | public policy/policy
+Political economy | | political economy
+Corruption and governance | Political corruption | corrupt
+Civil liberties and human rights | Human rights | human rights/civil liberties
+Political representation | Representation (politics) | representation/representative
+Federal and unitary states | Federalism | federal/unitary
+Populism and nationalism | Populism | populis/nationalis
+Polarization | Political polarization | polari
+Interest groups and lobbying | Lobbying | lobby/interest group
+Bureaucracy | | bureaucra
+Judicial review | | judicial review/marbury
+Political legitimacy | Legitimacy (political) | legitima
+Civil disobedience | | civil disobedience
+Election campaigns | Political campaign | campaign/election
+Decentralization | | decentrali
+Accountability | Accountability | accountab
+Propaganda and public opinion | Propaganda | propaganda/public opinion
+The welfare state | Welfare state | welfare
+The social contract | Social contract | social contract
+Liberalism | | liberalism
+Conservatism | | conservatism/conservative
+Socialism and communism | Socialism | socialis/communis
+Anarchism | | anarch
+Fascism | | fascis
+Feminism and politics | Feminism | feminis
+Machiavelli and The Prince | The Prince | machiavelli
+Hannah Arendt and totalitarianism | The Origins of Totalitarianism | arendt/totalitarian
+Freedom of speech | | free speech/freedom of speech
+Nonviolent resistance | | nonviolen/non-violen
+Misinformation and fake news | Misinformation | misinformation/fake news/disinformation
+[language] Language and literature | explained
+Linguistics | | linguistic
+Sociolinguistics | | sociolinguistic
+Psycholinguistics | | psycholinguistic
+Language acquisition | | language acquisition/learn language/acquire
+Shakespeare | William Shakespeare | shakespeare
+Postcolonial literature | Postcolonial literature | postcolonial/post-colonial
+Literary criticism | Literary criticism | literary criticism/literary theory
+Semantics | | semantic
+Pragmatics | | pragmatics
+Code-switching | Code-switching | code-switching/code switching/codeswitching
+How languages evolve | Evolution of languages | language
+Media and communication | Mass communication | communication/media
+Modern poetry | Modernist poetry | poetry/poem
+Chinua Achebe and Things Fall Apart | Things Fall Apart | achebe/things fall apart
+The history of English | History of English | english
+The origins of writing | History of writing | writing/cuneiform/alphabet
+The hero's journey | Hero's journey | hero
+Rhetoric and persuasion | Rhetoric | rhetoric/persua
+Magical realism | Magic realism | magical realism/magic realism
+Endangered languages | Endangered language | language
+[ai] Artificial intelligence | explained
+What is artificial intelligence? | Artificial intelligence | artificial intelligence/ai
+A short history of AI | History of artificial intelligence | history of ai/history of artificial/ai winter/history
+The Turing test | Turing test | turing
+Machine learning basics | Machine learning | machine learning
+Neural networks | Neural network (machine learning) | neural network
+How backpropagation works | Backpropagation | backprop
+Gradient descent | | gradient descent
+Deep learning | | deep learning
+Reinforcement learning | | reinforcement learning
+The transformer and attention | Transformer (deep learning) | transformer/attention
+Large language models | Large language model | language model/llm
+How AI models are trained | Fine-tuning (deep learning) | train/fine-tun
+Prompt engineering | | prompt
+AI hallucinations | Hallucination (artificial intelligence) | hallucinat
+Retrieval-augmented generation | | retrieval/rag
+AI agents | AI agent | agent
+Diffusion models and AI images | Diffusion model | diffusion
+Computer vision | | computer vision
+Recommendation algorithms | Recommender system | recommend
+AlphaGo and game-playing AI | AlphaGo | alphago
+AlphaFold and protein folding | AlphaFold | alphafold/protein
+Self-driving cars | Self-driving car | self-driving/autonomous/driverless
+Robotics and AI | Robotics | robot
+AI alignment | | alignment
+AI safety and existential risk | AI safety | ai safety/risk
+Algorithmic bias | | bias
+Interpretability and the black box | Explainable artificial intelligence | interpretab/explainable/black box
+Deepfakes | Deepfake | deepfake
+AI and jobs | Technological unemployment | job/work/automation
+AI regulation | Regulation of artificial intelligence | regulat/ai act
+AI and copyright | Artificial intelligence and copyright | copyright
+AI in medicine | Artificial intelligence in healthcare | medic/health/doctor
+AI in education | Artificial intelligence in education | educat/school/teach/learning
+The energy cost of AI | Environmental impact of artificial intelligence | energy/electricity/environment/power
+Scaling laws and AI chips | Neural scaling law | scaling/gpu/chip
+Open source AI | Open-source artificial intelligence | open source/open-source/open weight
+Artificial general intelligence | | general intelligence/agi
+[religion] Religion and belief | explained
+What is religion? | Religion | religion
+Judaism | | judaism/jewish
+Christianity: origins and growth | History of Christianity | christian
+Islam: beliefs and practice | Islam | islam
+Hinduism | | hindu
+Buddhism | | buddhis/buddha
+Sikhism | | sikh
+Taoism | | tao/dao
+Confucianism | | confuci
+Yoruba religion and Ifá | Yoruba religion | yoruba/ifa/ifá/orisha
+Zoroastrianism | | zoroast
+How the Bible was put together | Development of the Christian biblical canon | bible/canon
+The Dead Sea Scrolls | Dead Sea Scrolls | dead sea
+The historical Jesus | Historical Jesus | jesus
+Paul the Apostle | Paul the Apostle | paul
+The early church | Early Christianity | early church/early christian
+The Council of Nicaea | First Council of Nicaea | nicaea/nicene
+The Trinity | Trinity | trinity/trinitarian
+Augustine of Hippo | Augustine of Hippo | augustine
+Martin Luther | | luther
+John Calvin and Reformed theology | John Calvin | calvin/reformed
+Pentecostalism | | pentecostal
+Christianity in Africa | Christianity in Africa | africa
+The prophets of Israel | Prophets in Judaism | prophet
+The Psalms as poetry | Psalms | psalm
+The parables of Jesus | Parables of Jesus | parable
+The Sermon on the Mount | Sermon on the Mount | sermon on the mount/beatitudes
+The Book of Revelation | Book of Revelation | revelation
+The life of Muhammad | Muhammad | muhammad
+Sunni and Shia Islam | Shia–Sunni relations | sunni/shia/shiite
+The problem of evil | Problem of evil | evil/theodicy
+Arguments for God's existence | Existence of God | god/cosmological/ontological
+Faith and science | Relationship between religion and science | science/faith
+Secularism | | secular
+Atheism and agnosticism | Atheism | atheis/agnostic
+C. S. Lewis and Mere Christianity | Mere Christianity | lewis/mere christianity
+[science] Science and nature | explained
+The Big Bang | Big Bang | big bang
+Black holes | Black hole | black hole
+Einstein's relativity | Theory of relativity | relativity
+Quantum mechanics | | quantum
+Evolution by natural selection | Natural selection | evolution/natural selection
+DNA and genetics | DNA | dna/gene
+CRISPR and gene editing | CRISPR gene editing | crispr
+How vaccines work | Vaccine | vaccin/immun
+The human microbiome | Human microbiome | microbiome/gut
+Climate change | | climate
+Plate tectonics | | tectonic
+Entropy and thermodynamics | Entropy | entropy/thermodynamic
+Dark matter and dark energy | Dark matter | dark matter/dark energy
+The periodic table | Periodic table | periodic table
+Nuclear energy | Nuclear power | nuclear
+The immune system | Immune system | immun
+How the brain works | Human brain | brain
+Mass extinctions | Extinction event | extinction
+The search for alien life | Fermi paradox | fermi/alien
+Space exploration | | space
+The scientific method | Scientific method | scientific method/science
+Antibiotic resistance | Antimicrobial resistance | antibiotic/superbug
+Animal intelligence | Animal cognition | animal
+[philosophy] Philosophy and thinking | philosophy explained
+Stoicism | | stoic
+Socrates and the Socratic method | Socratic method | socrat
+Plato's allegory of the cave | Allegory of the cave | cave/plato
+Aristotle's virtue ethics | Virtue ethics | virtue/aristotle
+Existentialism | | existential
+Utilitarianism | | utilitarian
+Kant and the categorical imperative | Categorical imperative | kant/categorical
+Nietzsche | Friedrich Nietzsche | nietzsche
+Free will and determinism | Free will | free will/determinism
+Descartes and doubt | Cogito, ergo sum | descartes/cogito
+The trolley problem | Trolley problem | trolley
+The ship of Theseus | Ship of Theseus | theseus
+Ubuntu philosophy | Ubuntu philosophy | ubuntu
+Logical fallacies | Fallacy | fallac
+Occam's razor and mental models | Occam's razor | occam/ockham/mental model
+[random] Random knowledge | explained
+How the internet works | Internet | internet
+How GPS works | Global Positioning System | gps
+Why we have time zones | Time zone | time zone
+The history of coffee | History of coffee | coffee
+Why we have leap years | Leap year | leap/calendar
+How planes fly | Lift (force) | plane/lift/fly/wing
+The Rosetta Stone | Rosetta Stone | rosetta
+The Library of Alexandria | Library of Alexandria | alexandria
+The Antikythera mechanism | Antikythera mechanism | antikythera
+The Great Pyramid's construction | Egyptian pyramid construction techniques | pyramid
+Roman concrete | Roman concrete | concrete
+The golden ratio | Golden ratio | golden ratio/fibonacci
+Prime numbers | Prime number | prime
+The Monty Hall problem | Monty Hall problem | monty hall
+Cryptography and secret codes | Cryptography | cryptograph/encryption/cipher/enigma
+The history of zero | 0 | zero
+How music affects us | Music psychology | music
+The psychology of colour | Color psychology | color/colour
+The Olympic Games | Olympic Games | olympic
+The shipping container | Containerization | container
+The Tulip mania | Tulip mania | tulip
+Memory palaces | Method of loci | memory palace/method of loci/memory
+The butterfly effect | Butterfly effect | butterfly effect/chaos
+Afrobeat and Fela Kuti | Fela Kuti | fela/afrobeat
+[business] Business and entrepreneurship | business explained
+What makes a business work | Business model | business model
+Entrepreneurship | | entrepreneur
+The lean startup | Lean startup | lean startup/mvp/minimum viable
+Product-market fit | Product-market fit | product-market fit/product market fit/product/market fit
+Value propositions | Value proposition | value proposition
+Competitive advantage and moats | Competitive advantage | competitive advantage/moat
+Porter's five forces | Porter's five forces analysis | porter/five forces
+SWOT analysis | SWOT analysis | swot
+Disruptive innovation | Disruptive innovation | disrupti/innovator's dilemma
+Network effects | Network effect | network effect
+Economies of scale | | economies of scale/economy of scale
+Pricing strategy | Pricing strategies | pricing
+Branding | Brand | brand
+Marketing fundamentals | Marketing | marketing
+Sales and the art of selling | Sales | sales/selling/sell
+Negotiation | | negotiat
+Reading a balance sheet | Balance sheet | balance sheet/financial statement
+Cash flow and profit | Cash flow | cash flow/profit
+Unit economics | Customer lifetime value | unit economics/customer acquisition/lifetime value
+Fundraising and venture capital | Venture capital | venture capital/fundrais/vc
+Bootstrapping a business | Bootstrapping | bootstrap
+Leadership | | leader
+Building a company culture | Organizational culture | culture
+Managing people | Management | manage
+Project management | | project management
+Supply chains | Supply chain | supply chain
+Franchising | | franchis
+Corporate governance | | corporate governance/board of directors
+Why businesses fail | Business failure | fail/bankrupt
+Business in Africa | Economy of Africa | africa
