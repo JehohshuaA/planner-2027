@@ -1,4 +1,4 @@
-# Title | Wikipedia page (blank = same as title) | words a link's title must contain one of (blank = same as Wikipedia page)
+# Title | search phrase (blank = same as title) | words a video title should contain one of (blank = same as search phrase)
 [psychology] Psychology and human behavior | psychology explained
 Consciousness and automatic processes | Consciousness | conscious/automatic/unconscious
 Neuroplasticity | | neuroplastic/plasticity/rewire
@@ -23,29 +23,42 @@ Perception of reality | Perception | perception/reality
 Habit formation | Habit | habit
 Classical conditioning | | classical conditioning/pavlov
 Operant conditioning | | operant/skinner
-Maslow's hierarchy of needs | | maslow
 The Dunning-Kruger effect | Dunning–Kruger effect | dunning
-Confirmation bias | | confirmation bias
 The placebo effect | Placebo | placebo
-Growth mindset | Mindset | mindset
 Flow state | Flow (psychology) | flow
-Emotional intelligence | | emotional intelligence
-Cognitive load | | cognitive load
 Loss aversion | | loss aversion
-Imposter syndrome | Impostor syndrome | imposter/impostor
 The Milgram experiment | Milgram experiment | milgram/obedience
-The Stanford prison experiment | Stanford prison experiment | stanford prison
-Sleep and the brain | Neuroscience of sleep | sleep
-Stress and resilience | Psychological resilience | resilien/stress
-Procrastination | | procrastinat
 Why we dream | Dream | dream
 Psychology of money | Financial psychology | money
 Loneliness and connection | Loneliness | lonel
 Grief | | grief
-Trauma and recovery | Psychological trauma | trauma
 Freud and the unconscious | Sigmund Freud | freud
-Cognitive behavioral therapy | | cognitive behavio/cbt
-Self-determination theory | | self-determination/self determination
+[memory] Memory, logic and learning | explained
+Leibniz's characteristica universalis | Leibniz characteristica universalis | leibniz/characteristica
+Ramon Llull's Ars Magna | Ramon Llull Ars Magna | llull/lull/ars magna
+The art of memory and the method of loci | method of loci memory palace | memory palace/method of loci/art of memory/mind palace/memorize
+Giordano Bruno's memory wheels | Giordano Bruno art of memory wheels | bruno
+Commonplace books | commonplace book | commonplace
+Luhmann's Zettelkasten | Luhmann Zettelkasten method | zettelkasten/luhmann/slip box/slip-box
+The trivium and quadrivium | trivium and quadrivium liberal arts | trivium/quadrivium/liberal arts
+Progymnasmata | progymnasmata rhetoric exercises | progymnasmata
+Medieval disputatio | scholastic disputation medieval university | disputatio/disputation/scholastic/medieval universit
+The Socratic elenchus | Socratic elenchus method | socrat/elenchus
+Aristotle's Topics | Aristotle Topics dialectic Organon | topics/organon/aristotle
+Stoic logic | Stoic logic Chrysippus propositional | stoic logic/chrysippus/stoic
+Mohist logic | Mohism Mozi logic | mohis/mozi
+Nyāya epistemology | Nyaya epistemology pramana | nyaya/nyāya/pramana
+The Buddhist catuṣkoṭi | catuskoti tetralemma Nagarjuna | catu/tetralemma/nagarjuna/nāgārjuna/buddhist logic
+Jain syādvāda | Jainism syadvada anekantavada | syadvada/syādvāda/anekant/jain
+The Feynman technique | Feynman technique learning | feynman
+Spaced repetition | spaced repetition | spaced repetition/spacing effect/spaced
+Interleaving | interleaving practice learning | interleav
+The mnemonic major system | mnemonic major system memorize numbers | major system/memorize number/remember number/mnemonic
+The pegword system | peg system memory technique | peg/mnemonic
+Speed reading myths | does speed reading work myth | speed reading/speed-reading/read faster/speed read
+Lectio divina | lectio divina | lectio
+Talmudic study (chavruta) | chavruta Talmud study | chavruta/havruta/talmud
+Scholasticism | scholasticism medieval philosophy | scholastic/aquinas/medieval philosophy
 [economics] Economics and economic systems | economics explained
 Micro and macroeconomics | Macroeconomics | macro/micro
 Supply and demand | | supply and demand
@@ -70,13 +83,29 @@ The informal economy | Informal economy | informal economy/informal sector/shado
 Consumer behavior | Consumer behaviour | consumer
 Public goods and externalities | Externality | externalit/public good
 Scarcity | | scarcity
-Compound interest | | compound interest/compounding
 The 2008 financial crisis | 2008 financial crisis | 2008/financial crisis
 How central banks work | Central bank | central bank/federal reserve
-The stock market | Stock market | stock
 Creative destruction | | creative destruction
-The tragedy of the commons | Tragedy of the commons | tragedy of the commons/commons
 Cryptocurrency and blockchain | Blockchain | blockchain/crypto/bitcoin
+[systems] Systems and complexity | explained
+Exchequer tally sticks | tally sticks medieval England money | tally
+Hawala banking | hawala money transfer system | hawala
+Double-entry bookkeeping (Pacioli) | double entry bookkeeping Luca Pacioli history | double entry/double-entry/pacioli/bookkeeping
+Cybernetics | cybernetics Norbert Wiener | cybernetic/wiener
+Ashby's law of requisite variety | Ashby law of requisite variety | ashby/requisite variety
+Stafford Beer's Viable System Model | Viable System Model Stafford Beer | viable system/stafford beer
+Project Cybersyn | Project Cybersyn Chile Allende | cybersyn
+General systems theory | general systems theory Bertalanffy | systems theory/system theory/bertalanffy/systems thinking
+Second-order cybernetics | second order cybernetics Heinz von Foerster | second-order/second order/foerster/cybernetic
+Cellular automata | cellular automata Wolfram rule 30 | cellular automat/wolfram/rule 30/rule 110
+Conway's Game of Life | Conway's Game of Life | game of life/conway
+Emergence | emergence complexity explained | emergen
+Stigmergy | stigmergy ants termites | stigmergy/ants/ant colon/termite
+Swarm intelligence | swarm intelligence | swarm
+Mechanism design | mechanism design economics | mechanism design/auction/market design
+Schelling points | Schelling point focal point game theory | schelling/focal point
+Axelrod's prisoner's dilemma tournaments | Axelrod prisoner's dilemma tournament tit for tat | prisoner/axelrod/tit for tat/tit-for-tat
+Tragedy of the commons and Ostrom | Elinor Ostrom governing the commons | ostrom/commons
 [history] History and civilizations | history documentary
 Mesopotamia | | mesopotamia/sumer
 The Byzantine Empire | Byzantine Empire | byzantine/byzantium
@@ -92,8 +121,6 @@ The transatlantic slave trade | Atlantic slave trade | slave trade/slavery
 The Meiji Restoration | Meiji Restoration | meiji
 The unification of Germany | Unification of Germany | german/bismarck
 The history of world trade | International trade | trade
-Ancient Egypt | | egypt
-Ancient Greece | | greece/greek
 The Roman Republic | Roman Republic | roman/rome
 The fall of Rome | Fall of the Western Roman Empire | rome/roman
 The Mali Empire and Mansa Musa | Mansa Musa | mansa/mali
@@ -101,21 +128,30 @@ The Benin Empire and its bronzes | Benin Bronzes | benin
 The Inca Empire | Inca Empire | inca
 The Silk Road | Silk Road | silk road
 The Black Death | Black Death | black death/plague
-The Crusades | Crusades | crusade
-The Renaissance | Renaissance | renaissance
-The French Revolution | French Revolution | french revolution
-The American Revolution | American Revolution | american revolution
-The Industrial Revolution | Industrial Revolution | industrial revolution
 The Scramble for Africa | Scramble for Africa | scramble/berlin conference
-World War I | | world war i/ww1/first world war/world war 1
-The Russian Revolution | Russian Revolution | russian revolution/bolshevik
-World War II | | world war ii/ww2/second world war/world war 2
-The Holocaust | The Holocaust | holocaust
-The Cold War | Cold War | cold war
 The partition of India | Partition of India | partition
 African independence movements | Decolonisation of Africa | decoloni/independence
-The civil rights movement | Civil rights movement | civil rights
-Apartheid and its end | Apartheid | apartheid/mandela
+[machines] Ancient technology and navigation | explained
+The Antikythera mechanism | The Antikythera mechanism | antikythera
+Heron's automata | Heron of Alexandria inventions automata | heron/hero of alexandria/automata
+Al-Jazari's machines | Al-Jazari elephant clock machines | jazari/elephant clock
+The Jacquard loom | Jacquard loom punch cards | jacquard
+Babbage's Analytical Engine | Babbage Analytical Engine | babbage/analytical engine
+Ada Lovelace's notes | Ada Lovelace notes first program | lovelace
+Roman concrete | Roman concrete | roman concrete/concrete
+Damascus and wootz steel | Damascus steel wootz | damascus/wootz
+Greek fire | Greek fire Byzantine weapon | greek fire
+Qanats | qanat Iran underground water | qanat
+Yakhchāls | yakhchal Persian ice house desert | yakhch/ice house/ice in the desert/ice in the/ice
+Stepwells | stepwells India | stepwell/step well/vav
+Chinampas | chinampas Aztec floating gardens | chinampa/floating garden
+Terra preta | terra preta Amazon dark earth biochar | terra preta/dark earth/biochar
+Polynesian wayfinding | Polynesian wayfinding navigation | wayfind/polynesian/navigat
+Marshall Islands stick charts | Marshall Islands stick charts | stick chart/marshall
+Viking sunstones | Viking sunstone navigation | sunstone/viking
+Medieval portolan charts | portolan charts medieval maps | portolan/medieval map/nautical chart
+Gothic cathedral engineering | Gothic cathedral engineering flying buttress | gothic/cathedral/buttress
+Japanese joinery | Japanese joinery wood joints | joinery/japanese wood/japanese carpent/wood joint
 [geopolitics] Geopolitics and international relations | geopolitics explained
 Political geography | | political geography/geography/borders
 Nation-states and sovereignty | Nation state | nation-state/nation state/sovereign/nation
@@ -142,11 +178,20 @@ Refugees | Refugee | refugee
 Economic interdependence | Economic interdependence | interdependence/globalization/globalisation
 The security dilemma | Security dilemma | security dilemma
 The African Union and ECOWAS | African Union | african union/ecowas
-China's Belt and Road Initiative | Belt and Road Initiative | belt and road
 Semiconductors and chip wars | Semiconductor industry | chip/semiconductor
 Water conflicts | Water conflict | water
-Cyberwarfare | | cyber
-Arctic geopolitics | Arctic cooperation and politics | arctic
+[scripts] Scripts, codes and symbols | explained
+The Ifá odù system | Ifa odu divination system | ifa/ifá/odu
+Geomancy | geomancy divination history sixteen figures | geomancy/geomantic
+I Ching hexagrams | I Ching hexagrams explained | i ching/hexagram/yijing
+Quipu | quipu khipu Inca knots | quipu/khipu/knot
+Nsibidi | Nsibidi script Nigeria | nsibidi
+Adinkra symbols | Adinkra symbols Ghana | adinkra
+Ogham | Ogham alphabet Ireland | ogham
+Rongorongo | Rongorongo Easter Island script | rongorongo/easter island
+Linear A | Linear A Minoan script undeciphered | linear a/minoan
+The Voynich manuscript | Voynich manuscript | voynich
+The ventriloquism of oracles | ventriloquism history oracle Delphi Pythia | oracle/ventriloqu/delphi/pythia
 [politics] Politics and government | political science explained
 Political ideologies | Ideology | ideolog/political spectrum
 Democracy and authoritarianism | Authoritarianism | authoritarian/democra
@@ -171,17 +216,11 @@ Election campaigns | Political campaign | campaign/election
 Decentralization | | decentrali
 Accountability | Accountability | accountab
 Propaganda and public opinion | Propaganda | propaganda/public opinion
-The welfare state | Welfare state | welfare
 The social contract | Social contract | social contract
-Liberalism | | liberalism
-Conservatism | | conservatism/conservative
 Socialism and communism | Socialism | socialis/communis
 Anarchism | | anarch
-Fascism | | fascis
-Feminism and politics | Feminism | feminis
 Machiavelli and The Prince | The Prince | machiavelli
 Hannah Arendt and totalitarianism | The Origins of Totalitarianism | arendt/totalitarian
-Freedom of speech | | free speech/freedom of speech
 Nonviolent resistance | | nonviolen/non-violen
 Misinformation and fake news | Misinformation | misinformation/fake news/disinformation
 [language] Language and literature | explained
@@ -199,180 +238,147 @@ How languages evolve | Evolution of languages | language
 Media and communication | Mass communication | communication/media
 Modern poetry | Modernist poetry | poetry/poem
 Chinua Achebe and Things Fall Apart | Things Fall Apart | achebe/things fall apart
-The history of English | History of English | english
 The origins of writing | History of writing | writing/cuneiform/alphabet
-The hero's journey | Hero's journey | hero
-Rhetoric and persuasion | Rhetoric | rhetoric/persua
 Magical realism | Magic realism | magical realism/magic realism
 Endangered languages | Endangered language | language
+Pāṇini's Aṣṭādhyāyī | Panini Ashtadhyayi Sanskrit grammar | panini/pāṇini/ashtadhyayi
+Pingala's Chandaḥśāstra | Pingala Chandahshastra binary Sanskrit prosody | pingala/chanda
+Wilkins' philosophical language | John Wilkins philosophical language real character | wilkins/philosophical language/universal language
+Semiotics (Peirce's triad) | Peirce semiotics sign icon index symbol | semiotic/peirce
+Korzybski's general semantics | Korzybski general semantics map is not the territory | korzybski/general semantics/map is not/territory
+Lojban and Loglan | Lojban logical language | lojban/loglan
+Esperanto's design logic | Esperanto constructed language how it works | esperanto
+Toki Pona | Toki Pona language | toki pona
+The Sapir–Whorf hypothesis | Sapir Whorf hypothesis | sapir/whorf/linguistic relativity/language shape/language affect
+Linguistic relativity in Guugu Yimithirr | Guugu Yimithirr cardinal directions language | guugu/cardinal direction/linguistic relativity/language shape
+The Pirahã language debate | Piraha language Everett Chomsky | pirah/everett
+Whistled languages | whistled language Silbo Gomero | whistl/silbo
+Talking drums | talking drum Yoruba language drums | talking drum/drum
 [ai] Artificial intelligence | explained
-What is artificial intelligence? | Artificial intelligence | artificial intelligence/ai
-A short history of AI | History of artificial intelligence | history of ai/history of artificial/ai winter/history
 The Turing test | Turing test | turing
-Machine learning basics | Machine learning | machine learning
-Neural networks | Neural network (machine learning) | neural network
 How backpropagation works | Backpropagation | backprop
-Gradient descent | | gradient descent
-Deep learning | | deep learning
 Reinforcement learning | | reinforcement learning
 The transformer and attention | Transformer (deep learning) | transformer/attention
 Large language models | Large language model | language model/llm
 How AI models are trained | Fine-tuning (deep learning) | train/fine-tun
-Prompt engineering | | prompt
 AI hallucinations | Hallucination (artificial intelligence) | hallucinat
-Retrieval-augmented generation | | retrieval/rag
 AI agents | AI agent | agent
 Diffusion models and AI images | Diffusion model | diffusion
-Computer vision | | computer vision
-Recommendation algorithms | Recommender system | recommend
 AlphaGo and game-playing AI | AlphaGo | alphago
 AlphaFold and protein folding | AlphaFold | alphafold/protein
-Self-driving cars | Self-driving car | self-driving/autonomous/driverless
-Robotics and AI | Robotics | robot
 AI alignment | | alignment
 AI safety and existential risk | AI safety | ai safety/risk
-Algorithmic bias | | bias
 Interpretability and the black box | Explainable artificial intelligence | interpretab/explainable/black box
-Deepfakes | Deepfake | deepfake
 AI and jobs | Technological unemployment | job/work/automation
-AI regulation | Regulation of artificial intelligence | regulat/ai act
 AI and copyright | Artificial intelligence and copyright | copyright
-AI in medicine | Artificial intelligence in healthcare | medic/health/doctor
-AI in education | Artificial intelligence in education | educat/school/teach/learning
 The energy cost of AI | Environmental impact of artificial intelligence | energy/electricity/environment/power
 Scaling laws and AI chips | Neural scaling law | scaling/gpu/chip
-Open source AI | Open-source artificial intelligence | open source/open-source/open weight
 Artificial general intelligence | | general intelligence/agi
+[maths] Mathematics, old and strange | explained
+Babylonian sexagesimal mathematics | Babylonian mathematics base 60 | babylon/sexagesimal/base 60/base-60
+Plimpton 322 | Plimpton 322 tablet | plimpton
+Egyptian unit fractions | Egyptian fractions | egyptian fraction/unit fraction/egyptian math
+The Rhind Papyrus | Rhind mathematical papyrus | rhind/egyptian math/papyrus
+The Kerala school of mathematics | Kerala school of mathematics Madhava | kerala/madhava
+The Vedic sulba sutras | Sulba Sutras geometry Baudhayana | sulba/shulba/baudhayana/vedic
+The Maya Long Count | Maya Long Count calendar explained | long count/maya/mayan
+Yorùbá vigesimal counting | Yoruba number system counting base 20 | yoruba/vigesimal/base 20
+Sona sand drawings | sona sand drawings Angola Chokwe mathematics | sona/sand drawing/ethnomath/african math
+Ethiopian multiplication | Ethiopian multiplication Russian peasant | ethiopian/russian peasant/peasant/egyptian multiplication
+Napier's bones | Napier's bones | napier
+Slide rules | slide rule how it works | slide rule
+Abacus and soroban mental arithmetic | soroban abacus mental arithmetic anzan | abacus/soroban/anzan
+Zeno's paradoxes | Zeno's paradoxes | zeno
+Gödel's incompleteness theorems | Godel incompleteness theorem | gödel/godel/incompleteness
+Cantor's diagonal argument | Cantor diagonal argument infinity | cantor/diagonal/infinit
+Kolmogorov complexity | Kolmogorov complexity | kolmogorov
+Information theory (Shannon) | Claude Shannon information theory | information theory/shannon
+Zipf's law | Zipf's law | zipf
+Benford's law | Benford's law | benford
+Simpson's paradox | Simpson's paradox | simpson
+Bayesian reasoning | Bayes theorem reasoning | bayes
+Fermi estimation | Fermi estimation problem | fermi
+Dimensional analysis | dimensional analysis | dimensional analysis
+The square-cube law | square cube law Galileo scaling | square-cube/square cube/scaling/size/galileo
+Fractals | fractals Mandelbrot | fractal/mandelbrot
+Penrose and girih tiles | Penrose tiling girih tiles | penrose/girih/quasicrystal/pattern
 [religion] Religion and belief | explained
-What is religion? | Religion | religion
 Judaism | | judaism/jewish
-Christianity: origins and growth | History of Christianity | christian
 Islam: beliefs and practice | Islam | islam
 Hinduism | | hindu
 Buddhism | | buddhis/buddha
 Sikhism | | sikh
 Taoism | | tao/dao
-Confucianism | | confuci
-Yoruba religion and Ifá | Yoruba religion | yoruba/ifa/ifá/orisha
 Zoroastrianism | | zoroast
 How the Bible was put together | Development of the Christian biblical canon | bible/canon
 The Dead Sea Scrolls | Dead Sea Scrolls | dead sea
 The historical Jesus | Historical Jesus | jesus
-Paul the Apostle | Paul the Apostle | paul
-The early church | Early Christianity | early church/early christian
 The Council of Nicaea | First Council of Nicaea | nicaea/nicene
-The Trinity | Trinity | trinity/trinitarian
 Augustine of Hippo | Augustine of Hippo | augustine
-Martin Luther | | luther
 John Calvin and Reformed theology | John Calvin | calvin/reformed
-Pentecostalism | | pentecostal
 Christianity in Africa | Christianity in Africa | africa
 The prophets of Israel | Prophets in Judaism | prophet
 The Psalms as poetry | Psalms | psalm
-The parables of Jesus | Parables of Jesus | parable
-The Sermon on the Mount | Sermon on the Mount | sermon on the mount/beatitudes
-The Book of Revelation | Book of Revelation | revelation
-The life of Muhammad | Muhammad | muhammad
-Sunni and Shia Islam | Shia–Sunni relations | sunni/shia/shiite
 The problem of evil | Problem of evil | evil/theodicy
 Arguments for God's existence | Existence of God | god/cosmological/ontological
-Faith and science | Relationship between religion and science | science/faith
-Secularism | | secular
-Atheism and agnosticism | Atheism | atheis/agnostic
-C. S. Lewis and Mere Christianity | Mere Christianity | lewis/mere christianity
+[philosophy] Philosophy and thinking | philosophy explained
+Free will and determinism | Free will | free will/determinism
+Stoicism (Epictetus, Seneca) | Stoicism Epictetus Seneca | stoic/epictetus/seneca
+Ubuntu philosophy | Ubuntu African philosophy | ubuntu
+Kemetic Ma'at | Ma'at ancient Egypt goddess principle | ma'at/maat/ma’at
+Hermeneutics | hermeneutics Gadamer | hermeneutic/gadamer
+Phenomenology | phenomenology Husserl | phenomenolog/husserl
+Dialectics | Hegel dialectic | dialectic/hegel
+Pyrrhonian skepticism | Pyrrhonism skepticism Sextus Empiricus | pyrrho/skeptic/scepti/sextus
+The sorites paradox | sorites paradox heap vagueness | sorites/heap/vagueness
+The ship of Theseus | Ship of Theseus | theseus
+Newcomb's problem | Newcomb's paradox | newcomb
+[harmony] Music, pattern and beauty | explained
+Alchemy as proto-chemistry | alchemy history chemistry | alchem
+Hermeticism | Hermeticism Hermes Trismegistus | hermetic/hermes
+Pythagorean harmonics | Pythagorean tuning harmony ratios | pythagor
+The music of the spheres | music of the spheres Kepler | music of the spheres/harmony of the/spheres/kepler
+Just intonation | just intonation tuning | just intonation/temperament/tuning
+Tuvan throat singing | Tuvan throat singing | throat sing/tuvan/overtone
+Gamelan tuning | gamelan tuning slendro pelog | gamelan/slendro
+Islamic geometric patterns | Islamic geometric patterns | islamic/geometric pattern/geometric design
+Sacred geometry | sacred geometry explained history | sacred geometry
+Golden ratio myths | golden ratio myth | golden ratio
+Vitruvian proportions | Vitruvian Man proportions Vitruvius | vitruvi
+Kintsugi | kintsugi | kintsugi
+Wabi-sabi | wabi-sabi | wabi
+Ma (negative space) | Ma Japanese concept negative space | ma:/ma (/"ma"/‘ma’/ ma /negative space/empty space/japanese concept
+Ikigai | ikigai meaning | ikigai
 [science] Science and nature | explained
-The Big Bang | Big Bang | big bang
-Black holes | Black hole | black hole
 Einstein's relativity | Theory of relativity | relativity
 Quantum mechanics | | quantum
-Evolution by natural selection | Natural selection | evolution/natural selection
-DNA and genetics | DNA | dna/gene
-CRISPR and gene editing | CRISPR gene editing | crispr
-How vaccines work | Vaccine | vaccin/immun
 The human microbiome | Human microbiome | microbiome/gut
-Climate change | | climate
-Plate tectonics | | tectonic
 Entropy and thermodynamics | Entropy | entropy/thermodynamic
-Dark matter and dark energy | Dark matter | dark matter/dark energy
-The periodic table | Periodic table | periodic table
-Nuclear energy | Nuclear power | nuclear
-The immune system | Immune system | immun
-How the brain works | Human brain | brain
-Mass extinctions | Extinction event | extinction
-The search for alien life | Fermi paradox | fermi/alien
-Space exploration | | space
-The scientific method | Scientific method | scientific method/science
-Antibiotic resistance | Antimicrobial resistance | antibiotic/superbug
 Animal intelligence | Animal cognition | animal
-[philosophy] Philosophy and thinking | philosophy explained
-Stoicism | | stoic
-Socrates and the Socratic method | Socratic method | socrat
-Plato's allegory of the cave | Allegory of the cave | cave/plato
-Aristotle's virtue ethics | Virtue ethics | virtue/aristotle
-Existentialism | | existential
-Utilitarianism | | utilitarian
-Kant and the categorical imperative | Categorical imperative | kant/categorical
-Nietzsche | Friedrich Nietzsche | nietzsche
-Free will and determinism | Free will | free will/determinism
-Descartes and doubt | Cogito, ergo sum | descartes/cogito
-The trolley problem | Trolley problem | trolley
-The ship of Theseus | Ship of Theseus | theseus
-Ubuntu philosophy | Ubuntu philosophy | ubuntu
-Logical fallacies | Fallacy | fallac
-Occam's razor and mental models | Occam's razor | occam/ockham/mental model
-[random] Random knowledge | explained
-How the internet works | Internet | internet
-How GPS works | Global Positioning System | gps
-Why we have time zones | Time zone | time zone
-The history of coffee | History of coffee | coffee
-Why we have leap years | Leap year | leap/calendar
-How planes fly | Lift (force) | plane/lift/fly/wing
-The Rosetta Stone | Rosetta Stone | rosetta
-The Library of Alexandria | Library of Alexandria | alexandria
-The Antikythera mechanism | Antikythera mechanism | antikythera
-The Great Pyramid's construction | Egyptian pyramid construction techniques | pyramid
-Roman concrete | Roman concrete | concrete
-The golden ratio | Golden ratio | golden ratio/fibonacci
-Prime numbers | Prime number | prime
-The Monty Hall problem | Monty Hall problem | monty hall
-Cryptography and secret codes | Cryptography | cryptograph/encryption/cipher/enigma
-The history of zero | 0 | zero
-How music affects us | Music psychology | music
-The psychology of colour | Color psychology | color/colour
-The Olympic Games | Olympic Games | olympic
-The shipping container | Containerization | container
-The Tulip mania | Tulip mania | tulip
-Memory palaces | Method of loci | memory palace/method of loci/memory
-The butterfly effect | Butterfly effect | butterfly effect/chaos
-Afrobeat and Fela Kuti | Fela Kuti | fela/afrobeat
 [business] Business and entrepreneurship | business explained
 What makes a business work | Business model | business model
-Entrepreneurship | | entrepreneur
-The lean startup | Lean startup | lean startup/mvp/minimum viable
 Product-market fit | Product-market fit | product-market fit/product market fit/product/market fit
-Value propositions | Value proposition | value proposition
 Competitive advantage and moats | Competitive advantage | competitive advantage/moat
-Porter's five forces | Porter's five forces analysis | porter/five forces
-SWOT analysis | SWOT analysis | swot
 Disruptive innovation | Disruptive innovation | disrupti/innovator's dilemma
 Network effects | Network effect | network effect
-Economies of scale | | economies of scale/economy of scale
 Pricing strategy | Pricing strategies | pricing
-Branding | Brand | brand
-Marketing fundamentals | Marketing | marketing
 Sales and the art of selling | Sales | sales/selling/sell
 Negotiation | | negotiat
 Reading a balance sheet | Balance sheet | balance sheet/financial statement
-Cash flow and profit | Cash flow | cash flow/profit
 Unit economics | Customer lifetime value | unit economics/customer acquisition/lifetime value
 Fundraising and venture capital | Venture capital | venture capital/fundrais/vc
-Bootstrapping a business | Bootstrapping | bootstrap
-Leadership | | leader
 Building a company culture | Organizational culture | culture
-Managing people | Management | manage
-Project management | | project management
-Supply chains | Supply chain | supply chain
-Franchising | | franchis
-Corporate governance | | corporate governance/board of directors
 Why businesses fail | Business failure | fail/bankrupt
 Business in Africa | Economy of Africa | africa
+[random] Random knowledge | explained
+The history of zero | 0 | zero
+Chesterton's fence | Chesterton's fence | chesterton
+The Lindy effect | Lindy effect | lindy
+Occam's razor | Occam's razor | occam/ockham
+Hanlon's razor | Hanlon's razor | hanlon
+Goodhart's law | Goodhart's law | goodhart
+Gall's law | Gall's law complex systems | gall's law/gall’s/systemantics/complex system
+Campbell's law | Campbell's law metrics | campbell's law/campbell’s law/goodhart/metric
+Via negativa | via negativa Taleb subtraction | via negativa/negativa/subtract/apophatic
+Steelmanning | steelman argument | steelman/steel man/steel-man/straw man/strawman
+Cargo cult science | cargo cult science Feynman | cargo cult

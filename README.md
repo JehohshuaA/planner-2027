@@ -3,7 +3,7 @@
 One topic a day, the Bible twice, and your own to-dos, with a recap of the year.
 
 - **Today**: the day's chapters, topic, to-dos and anything overdue
-- **Topics**: 365 topics in 12 categories, in order or shuffled
+- **Topics**: 365 topics in 18 categories, in order or shuffled
 - **Bible**: Genesis to Revelation by July 2, then a second reading in a recommended order by December 31
 - **To-dos**: one-off, daily or weekly
 - **Recap**: streaks, totals and a calendar of the year
