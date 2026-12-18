@@ -1,0 +1,7115 @@
+{
+ "categories": [
+  {
+   "id": "psychology",
+   "name": "Psychology and human behavior"
+  },
+  {
+   "id": "economics",
+   "name": "Economics and economic systems"
+  },
+  {
+   "id": "history",
+   "name": "History and civilizations"
+  },
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics and international relations"
+  },
+  {
+   "id": "politics",
+   "name": "Politics and government"
+  },
+  {
+   "id": "language",
+   "name": "Language and literature"
+  },
+  {
+   "id": "ai",
+   "name": "Artificial intelligence"
+  },
+  {
+   "id": "religion",
+   "name": "Religion and belief"
+  },
+  {
+   "id": "science",
+   "name": "Science and nature"
+  },
+  {
+   "id": "philosophy",
+   "name": "Philosophy and thinking"
+  },
+  {
+   "id": "random",
+   "name": "Random knowledge"
+  },
+  {
+   "id": "business",
+   "name": "Business and entrepreneurship"
+  }
+ ],
+ "topics": [
+  {
+   "id": "consciousness-and-automatic-processes",
+   "title": "Consciousness and automatic processes",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Consciousness: Crash Course Psychology #8",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=jReX7qKU2yc"
+    },
+    {
+     "title": "Psychologist Explains the Unconscious Mind & the Self",
+     "by": "Medical Mindset",
+     "url": "https://www.youtube.com/watch?v=2B66g2DBmMc"
+    },
+    {
+     "title": "What Is Freud's Concept of the Unconscious Mind?",
+     "by": "Modern Psychoanalyst",
+     "url": "https://www.youtube.com/watch?v=YNmMLHN2d20"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Consciousness",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    {
+     "title": "Consciousness",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Consciousness"
+    }
+   ]
+  },
+  {
+   "id": "neuroplasticity",
+   "title": "Neuroplasticity",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "2-Minute Neuroscience: Neuroplasticity",
+     "by": "Neuroscientifically Challenged",
+     "url": "https://www.youtube.com/watch?v=BFKoCAB6e6w"
+    },
+    {
+     "title": "Neuroplasticity Explained - How Your Brain Learns, Adapts & Rewires Itself",
+     "by": "PsychoTech™ | Dr Subodh Kumar",
+     "url": "https://www.youtube.com/watch?v=YY4YloRKU70"
+    },
+    {
+     "title": "The Power of NEUROPLASTICITY: How the Brain Can Change Itself | A Psychiatrist Explains",
+     "by": "Dr. Rege",
+     "url": "https://www.youtube.com/watch?v=XBHCCBXA8Qk"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Brain Plasticity In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/brain-plasticity.html"
+    },
+    {
+     "title": "Thinking Beyond the Brain: Why Neuroplasticity is Overhyped",
+     "by": "Ness Labs",
+     "url": "https://nesslabs.com/neuroplasticity"
+    }
+   ]
+  },
+  {
+   "id": "information-processing",
+   "title": "Information processing",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Information Processing Theory (Explained in 3 Minutes)",
+     "by": "Social Science Explainer",
+     "url": "https://www.youtube.com/watch?v=CbVqIRj_gPk"
+    },
+    {
+     "title": "Information Processing Model of Memory",
+     "by": "Katie Turnbull",
+     "url": "https://www.youtube.com/watch?v=HpPpryE9Blc"
+    },
+    {
+     "title": "Just the Facts :Information Processing Model",
+     "by": "ONlit-org",
+     "url": "https://www.youtube.com/watch?v=x-NJae1Sxr0"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Information Processing Theory",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/information-processing.html"
+    },
+    {
+     "title": "Luck Meets Perseverance: The Creation of IBM’s Competitive Advantage",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/ibm-competitive-advantage/"
+    }
+   ]
+  },
+  {
+   "id": "emotion-and-reasoning",
+   "title": "Emotion and reasoning",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Why Rational Thinking Will Always Be Driven by Our Emotions",
+     "by": "Inside Personal Growth",
+     "url": "https://www.youtube.com/watch?v=kmPzkXaUz-E"
+    },
+    {
+     "title": "Do You Always Make Rational Decisions? | Emotions vs Logic",
+     "by": "MR. BRAIN",
+     "url": "https://www.youtube.com/watch?v=vFlwZ2Jtd0k"
+    },
+    {
+     "title": "The Effects of Emotions on Decision Making",
+     "by": "SPARK Neuro",
+     "url": "https://www.youtube.com/watch?v=KM7FEG2wKco"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Emotion",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/emotion/"
+    },
+    {
+     "title": "Ingroups and Outgroups: How Social Identity Influences People",
+     "by": "Effectiviology",
+     "url": "https://effectiviology.com/ingroup-outgroup/"
+    }
+   ]
+  },
+  {
+   "id": "memory-and-attention",
+   "title": "Memory and attention",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "How We Make Memories: Crash Course Psychology #13",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=bSycdIx-C48"
+    },
+    {
+     "title": "Remembering and Forgetting: Crash Course Psychology #14",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=HVWbrNls-Kw"
+    },
+    {
+     "title": "Psychology: Consciousness, Attention, & Drugs | MCAT Crash Course",
+     "by": "Inspira Advantage",
+     "url": "https://www.youtube.com/watch?v=nryAhJ_B3Ys"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Memory Stages In Psychology: Encoding Storage & Retrieval",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/memory.html"
+    },
+    {
+     "title": "Selective Attention Theory: Broadbent & Treisman's Attenuation Model",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/attention-models.html"
+    }
+   ]
+  },
+  {
+   "id": "cognitive-biases",
+   "title": "Cognitive biases",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "9 Cognitive Biases Explained In 9 Minutes",
+     "by": "FST Study",
+     "url": "https://www.youtube.com/watch?v=DqnXCKK-4Nc"
+    },
+    {
+     "title": "Why Your Brain Loves Bad Decisions: 5 Cognitive Biases, Explained With Studies",
+     "by": "Why You Do That",
+     "url": "https://www.youtube.com/watch?v=4kwan-Utwu4"
+    },
+    {
+     "title": "How Our Mind Tricks Us: 13 Common Cognitive Biases & How To Outsmart Them!",
+     "by": "PM Problems",
+     "url": "https://www.youtube.com/watch?v=JQTOaKenWEg"
+    }
+   ],
+   "reads": [
+    {
+     "title": "What Is Cognitive Bias? Types & Examples",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/cognitive-bias.html"
+    },
+    {
+     "title": "Debiasing: How to Reduce Cognitive Biases in Yourself and in Others",
+     "by": "Effectiviology",
+     "url": "https://effectiviology.com/cognitive-debiasing-how-to-debias/"
+    }
+   ]
+  },
+  {
+   "id": "conformity-and-groupthink",
+   "title": "Conformity and groupthink",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "How Group Think Works (The Asch Experiment)",
+     "by": "kubaniski",
+     "url": "https://www.youtube.com/watch?v=RS3SGftU_Fg"
+    },
+    {
+     "title": "What Is Conformity? | The Asch Experiment and the Power of the Group",
+     "by": "The Psychology of William James",
+     "url": "https://www.youtube.com/watch?v=2FWfadaU4d8"
+    },
+    {
+     "title": "The Asch Experiment",
+     "by": "cooolway",
+     "url": "https://www.youtube.com/watch?v=iRh5qy09nNw"
+    }
+   ],
+   "reads": [
+    {
+     "title": "What Is Groupthink In Psychology? Definition & Examples",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/groupthink.html"
+    },
+    {
+     "title": "Conformity",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/conformity.html"
+    }
+   ]
+  },
+  {
+   "id": "social-proof-and-peer-pressure",
+   "title": "Social proof and peer pressure",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Social Proof: Following the Crowd - Behavioral Economics Series | Academy 4 Social Change",
+     "by": "Academy 4 Social Civics",
+     "url": "https://www.youtube.com/watch?v=n5EBEicC_kc"
+    },
+    {
+     "title": "The mystery behind social proof",
+     "by": "Afomic ",
+     "url": "https://www.youtube.com/watch?v=FDZ_gG3axYs"
+    },
+    {
+     "title": "What is Peer Pressure? (Easiest Explanation)",
+     "by": "Social Science Explainer",
+     "url": "https://www.youtube.com/watch?v=mMjWuuZuOn0"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Social Proof: Why We Look to Others For What We Should Think and Do",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/mental-model-social-proof/"
+    },
+    {
+     "title": "Social proof",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Social_proof"
+    }
+   ]
+  },
+  {
+   "id": "the-bystander-effect",
+   "title": "The bystander effect",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Bystander Effect Explained - (Diffusion of Responsibility)",
+     "by": "Engineering Made Easy",
+     "url": "https://www.youtube.com/watch?v=qwomZvdvZvU"
+    },
+    {
+     "title": "The bystander effect and why it happens: psychologist",
+     "by": "CTV News",
+     "url": "https://www.youtube.com/watch?v=WKBJ6eyByIQ"
+    },
+    {
+     "title": "What is the Bystander Effect? (Easy Explanation)",
+     "by": "Social Science Explainer",
+     "url": "https://www.youtube.com/watch?v=mCDhsojQI8o"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Bystander Effect In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/bystander-effect.html"
+    },
+    {
+     "title": "The Murder of Kitty Genovese and The Bystander Effect",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/video-the-bystander-effect-the-murder-of-kitty-genovese/"
+    }
+   ]
+  },
+  {
+   "id": "attribution-and-attachment",
+   "title": "Attribution and attachment",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The Attachment Theory: How Childhood Affects Life",
+     "by": "Sprouts",
+     "url": "https://www.youtube.com/watch?v=WjOowWxOXCg"
+    },
+    {
+     "title": "Attribution Theory (Explained in 3 Minutes)",
+     "by": "Helpful Professor Explains!",
+     "url": "https://www.youtube.com/watch?v=a-iL8QYm08U"
+    },
+    {
+     "title": "What Is Attachment Theory? | What is, How To...",
+     "by": "Fearne Cotton's Happy Place",
+     "url": "https://www.youtube.com/watch?v=RFLVxMVT6Fc"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Attachment Theory In Psychology Explained",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/attachment.html"
+    },
+    {
+     "title": "Attribution Theory",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/attribution-theory.html"
+    }
+   ]
+  },
+  {
+   "id": "social-conditioning",
+   "title": "Social conditioning",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Socialization: Crash Course Sociology #14",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=K-RvJQxqVQc"
+    },
+    {
+     "title": "Socialization Process | Sociology ",
+     "by": "Sociologylearners",
+     "url": "https://www.youtube.com/watch?v=dYn7Sj8_-4M"
+    },
+    {
+     "title": "What Is Socialization | Major Types Of Socialization | Urdu Hindi Sociology Lectures | Societyopedia",
+     "by": "Societyopedia",
+     "url": "https://www.youtube.com/watch?v=yOyw-9pU05s"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Albert Bandura's Social Learning Theory In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/bandura.html"
+    },
+    {
+     "title": "Classical vs Operant Conditioning",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/classical-vs-operant-conditioning.html"
+    }
+   ]
+  },
+  {
+   "id": "personality",
+   "title": "Personality",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The Big Five Personality Traits",
+     "by": "Sprouts",
+     "url": "https://www.youtube.com/watch?v=IB1FVbo8TSs"
+    },
+    {
+     "title": "The Big Five Personality Traits Explained",
+     "by": "PSYCHIANT - Learn Psychology",
+     "url": "https://www.youtube.com/watch?v=NclNS-rwSaI"
+    },
+    {
+     "title": "Big 5 Personality Traits (Easiest Explanation)",
+     "by": "Helpful Professor Explains!",
+     "url": "https://www.youtube.com/watch?v=3SRCLSaE9IQ"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Big 5 Personality Traits: The 5-Factor Model of Personality",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/big-five-personality.html"
+    },
+    {
+     "title": "Theories of Personality: Hans Eysenck, Cattell & Allport",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/personality-theories.html"
+    }
+   ]
+  },
+  {
+   "id": "social-identity",
+   "title": "Social identity",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Social Identity Theory: The Science of \"Us vs. Them\"",
+     "by": "Opinion Science",
+     "url": "https://www.youtube.com/watch?v=kGd_4En1z34"
+    },
+    {
+     "title": "Social Identity Theory",
+     "by": "Mr Ting",
+     "url": "https://www.youtube.com/watch?v=asbfThj-f4Q"
+    },
+    {
+     "title": "Tajfel's Social Identity Theory and Prejudice",
+     "by": "Psychology on Demand",
+     "url": "https://www.youtube.com/watch?v=y7RYjAbnFUM"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Social Identity Theory (Tajfel & Turner, 1979)",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/social-identity-theory.html"
+    },
+    {
+     "title": "Ingroups and Outgroups: How Social Identity Influences People",
+     "by": "Effectiviology",
+     "url": "https://effectiviology.com/ingroup-outgroup/"
+    }
+   ]
+  },
+  {
+   "id": "cognitive-dissonance",
+   "title": "Cognitive dissonance",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Cognitive Dissonance Explained Simply",
+     "by": "PsychGuru",
+     "url": "https://www.youtube.com/watch?v=cziOImY71FI"
+    },
+    {
+     "title": "A Lesson In Cognitive Dissonance",
+     "by": "Jason Bentley Jones",
+     "url": "https://www.youtube.com/watch?v=korGK0yGIDo"
+    },
+    {
+     "title": "Cognitive Dissonance | When People's Beliefs Are Inconsistent",
+     "by": "MindfulThinks",
+     "url": "https://www.youtube.com/watch?v=keuJs7KJzlA"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Cognitive Dissonance In Psychology: Definition and Examples",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/cognitive-dissonance.html"
+    },
+    {
+     "title": "Cognitive Dissonance and Change Blindness",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/cognitive-dissonance-and-change-blindness/"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-and-social-psychology",
+   "title": "Behavioral and social psychology",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Social Thinking: Crash Course Psychology #37",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=h6HLDV0T5Q8"
+    },
+    {
+     "title": "Behaviourism Explained - Classical & Operant Conditioning (Pavlov & Skinner)",
+     "by": "Mister Simplify",
+     "url": "https://www.youtube.com/watch?v=KVHUP-cEUBg"
+    },
+    {
+     "title": "Psychology - The Behaviorist Approach",
+     "by": "Cognito",
+     "url": "https://www.youtube.com/watch?v=V2_pPxgUpX0"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Behaviorism In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/behaviorism.html"
+    },
+    {
+     "title": "Social Psychology: Definition, Theories, Scope, & Examples",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/social-psychology.html"
+    }
+   ]
+  },
+  {
+   "id": "decision-making",
+   "title": "Decision making",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The psychology behind irrational decisions - Sara Garofalo",
+     "by": "TED-Ed",
+     "url": "https://www.youtube.com/watch?v=V2EMuoM5IX4"
+    },
+    {
+     "title": "Are we in control of our decisions? | Dan Ariely",
+     "by": "TED",
+     "url": "https://www.youtube.com/watch?v=9X68dm92HVI"
+    },
+    {
+     "title": "The paradox of choice | Barry Schwartz | TED",
+     "by": "TED",
+     "url": "https://www.youtube.com/watch?v=VO6XEQIsCoM"
+    }
+   ],
+   "reads": [
+    {
+     "title": "List of Cognitive Biases and Heuristics",
+     "by": "thedecisionlab.com",
+     "url": "https://thedecisionlab.com/biases"
+    },
+    {
+     "title": "What Type of Decision Maker Are You?",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/what-type-of-decision-maker-are-you/"
+    }
+   ]
+  },
+  {
+   "id": "learned-helplessness",
+   "title": "Learned helplessness",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "What is “Learned Helplessness” in Psychology | Martin Seligman Learned Helplessness",
+     "by": "PsycAcademy",
+     "url": "https://www.youtube.com/watch?v=zUuH8DzNasM"
+    },
+    {
+     "title": "Learned Helplessness: Martin Seligman's Concept Explained",
+     "by": "PsycAcademy",
+     "url": "https://www.youtube.com/watch?v=NLe658Z8Uag"
+    },
+    {
+     "title": "Learned Helplessness — The Cruel Experiment That Cracked the Code on Happiness",
+     "by": "The Human Mind",
+     "url": "https://www.youtube.com/watch?v=8bW4TM28smQ"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Learned Helplessness",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/learned-helplessness.html"
+    },
+    {
+     "title": "Learned helplessness",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Learned_helplessness"
+    }
+   ]
+  },
+  {
+   "id": "social-influence",
+   "title": "Social influence",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Social Influence: Crash Course Psychology #38",
+     "by": "CrashCourse",
+     "url": "https://www.youtube.com/watch?v=UGxGDdQnC1Y"
+    },
+    {
+     "title": "Influence: The Psychology of Persuasion",
+     "by": "StoneRiverElearning",
+     "url": "https://www.youtube.com/watch?v=wI3dsv3nzlo"
+    },
+    {
+     "title": "3 Persuasion Methods: Compliance, Identification, and Internalization",
+     "by": "How Communication Works",
+     "url": "https://www.youtube.com/watch?v=fPz2KDOfVrI"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Conformity",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/conformity.html"
+    },
+    {
+     "title": "Obedience in Social Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/obedience.html"
+    }
+   ]
+  },
+  {
+   "id": "intrinsic-and-extrinsic-motivation",
+   "title": "Intrinsic and extrinsic motivation",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Why Paying People Can Kill Motivation | Intrinsic vs Extrinsic Motivation Explained",
+     "by": "Mark Agnew",
+     "url": "https://www.youtube.com/watch?v=qQlMBUy2hdM"
+    },
+    {
+     "title": "Extrinsic Vs. Intrinsic Motivation | Life Coach Training",
+     "by": "CreativeMind",
+     "url": "https://www.youtube.com/watch?v=36AF04wAnMs"
+    },
+    {
+     "title": "Becoming More Self-Motivated: Extrinsic vs Intrinsic Motivation",
+     "by": "Kyle Pearce",
+     "url": "https://www.youtube.com/watch?v=dyDBvjr-cow"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Extrinsic vs. Intrinsic Motivation",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/differences-between-extrinsic-and-intrinsic-motivation.html"
+    },
+    {
+     "title": "Self-Determination Theory Of Motivation",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/self-determination-theory.html"
+    }
+   ]
+  },
+  {
+   "id": "perception-of-reality",
+   "title": "Perception of reality",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Your Brain Hallucinates Your Conscious Reality | Anil Seth | TED",
+     "by": "TED",
+     "url": "https://www.youtube.com/watch?v=lyu7v7nWzfo"
+    },
+    {
+     "title": "Anil Seth: How your brain invents your \"self\" | TED",
+     "by": "TED",
+     "url": "https://www.youtube.com/watch?v=z7_LwuuPsAE"
+    },
+    {
+     "title": "Anil Seth: Is our reality just a hallucination that we all agree on? | WIRED Live",
+     "by": "Uncanny Valley by WIRED",
+     "url": "https://www.youtube.com/watch?v=pHsNnCQdPwc"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Visual Perception Theory In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/perception-theories.html"
+    },
+    {
+     "title": "Perception",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Perception"
+    }
+   ]
+  },
+  {
+   "id": "habit-formation",
+   "title": "Habit formation",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The Science of Making & Breaking Habits",
+     "by": "Andrew Huberman",
+     "url": "https://www.youtube.com/watch?v=Wcs2PFz5q6g"
+    },
+    {
+     "title": "Habits 101: The Neuroscience Behind Routine",
+     "by": "BrainFacts.org",
+     "url": "https://www.youtube.com/watch?v=mzRTry8G_cw"
+    },
+    {
+     "title": "How do habits form in your brain? The cue to reward loop.",
+     "by": "Habit Seed",
+     "url": "https://www.youtube.com/watch?v=sJqKqF4B43g"
+    }
+   ],
+   "reads": [
+    {
+     "title": "How to Build a New Habit: This is Your Strategy Guide",
+     "by": "jamesclear.com",
+     "url": "https://jamesclear.com/habit-guide"
+    },
+    {
+     "title": "How Long Does it Actually Take to Form a New Habit? (Backed by Science)",
+     "by": "jamesclear.com",
+     "url": "https://jamesclear.com/new-habit"
+    }
+   ]
+  },
+  {
+   "id": "classical-conditioning",
+   "title": "Classical conditioning",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Pavlov’s Classical Conditioning",
+     "by": "Sprouts",
+     "url": "https://www.youtube.com/watch?v=jd7Jdug5SRc"
+    },
+    {
+     "title": "Classical Conditioning Explained",
+     "by": "Psych Explained",
+     "url": "https://www.youtube.com/watch?v=U8J4KvBjoJE"
+    },
+    {
+     "title": "What is Classical Conditioning?",
+     "by": "BRAINPSYCHLOPEDIA",
+     "url": "https://www.youtube.com/watch?v=4YD1VIduhEs"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Classical Conditioning",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/classical-conditioning.html"
+    },
+    {
+     "title": "Classical vs Operant Conditioning",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/classical-vs-operant-conditioning.html"
+    }
+   ]
+  },
+  {
+   "id": "operant-conditioning",
+   "title": "Operant conditioning",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Skinner’s Operant Conditioning: Rewards & Punishments",
+     "by": "Sprouts",
+     "url": "https://www.youtube.com/watch?v=ne6o-uPJarA"
+    },
+    {
+     "title": "What Is Operant Conditioning? | B.F. Skinner and the Psychology of Reward",
+     "by": "The Psychology of William James",
+     "url": "https://www.youtube.com/watch?v=_Uo4b7leoEA"
+    },
+    {
+     "title": "Operant Conditioning:  Explained",
+     "by": "B2Bwhiteboard",
+     "url": "https://www.youtube.com/watch?v=vtrZWizxdZk"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Operant Conditioning In Psychology: B.F. Skinner Theory",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/operant-conditioning.html"
+    },
+    {
+     "title": "Classical vs Operant Conditioning",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/classical-vs-operant-conditioning.html"
+    }
+   ]
+  },
+  {
+   "id": "maslow-s-hierarchy-of-needs",
+   "title": "Maslow's hierarchy of needs",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Why Maslow's Hierarchy Of Needs Matters",
+     "by": "The School of Life",
+     "url": "https://www.youtube.com/watch?v=L0PKWTta7lU"
+    },
+    {
+     "title": "Maslow's Hierarchy of Needs Explained (And the Pyramid Myth)",
+     "by": "The PAPER MIND",
+     "url": "https://www.youtube.com/watch?v=ySMGHrwrDKQ"
+    },
+    {
+     "title": "Maslow's Hierarchy of Needs (Explained in 4 Minutes)",
+     "by": "Helpful Professor Explains!",
+     "url": "https://www.youtube.com/watch?v=9DJQuWEQhFg"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Maslow's Hierarchy of Needs",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/maslow.html"
+    },
+    {
+     "title": "Maslow's hierarchy of needs",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+    }
+   ]
+  },
+  {
+   "id": "the-dunning-kruger-effect",
+   "title": "The Dunning-Kruger effect",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The Dunning-Kruger Effect (Explained in 3 Minutes)",
+     "by": "Helpful Professor Explains!",
+     "url": "https://www.youtube.com/watch?v=h6MYgs0kyzI"
+    },
+    {
+     "title": "The Dunning Kruger Effect",
+     "by": "Sprouts",
+     "url": "https://www.youtube.com/watch?v=4FGnb2lgPBA"
+    },
+    {
+     "title": "What is Dunning–Kruger Effect | Explained in 2 min",
+     "by": "Productivity Guy",
+     "url": "https://www.youtube.com/watch?v=w3PMzNuL41M"
+    }
+   ],
+   "reads": [
+    {
+     "title": "The Dunning–Kruger effect: you don't know what you don't know",
+     "by": "Ness Labs",
+     "url": "https://nesslabs.com/dunning-kruger-effect"
+    },
+    {
+     "title": "Dunning–Kruger effect",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect"
+    }
+   ]
+  },
+  {
+   "id": "confirmation-bias",
+   "title": "Confirmation bias",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The Most Common Cognitive Bias",
+     "by": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=vKA4w2O61Xo"
+    },
+    {
+     "title": "Confirmation Bias - Definition & Examples (3 Minute Explanation)",
+     "by": "Helpful Professor Explains!",
+     "url": "https://www.youtube.com/watch?v=7gOQ2cbywn4"
+    },
+    {
+     "title": "Confirmation Bias Explained: 3 Examples and 3 Checks to Catch It",
+     "by": "Allen Stafford — Think Sharper",
+     "url": "https://www.youtube.com/watch?v=vDN62xSTXfU"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Confirmation Bias",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/confirmation-bias.html"
+    },
+    {
+     "title": "Confirmation Bias And the Power of Disconfirming Evidence",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/confirmation-bias/"
+    }
+   ]
+  },
+  {
+   "id": "the-placebo-effect",
+   "title": "The placebo effect",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "The power of the placebo effect - Emma Bryce",
+     "by": "TED-Ed",
+     "url": "https://www.youtube.com/watch?v=z03FQGlGgo0"
+    },
+    {
+     "title": "Placebo Effect ~ How it works by Lissa Rankin, MD at TEDxAmericanRiviera",
+     "by": "Deborah D'Aquino",
+     "url": "https://www.youtube.com/watch?v=dunb_We6ePo"
+    },
+    {
+     "title": "TEDMED 2014: Ted Kaptchuk",
+     "by": "TEDMED",
+     "url": "https://www.youtube.com/watch?v=bbu6DolnUfM"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Nocebo",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nocebo"
+    },
+    {
+     "title": "Placebo",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Placebo"
+    }
+   ]
+  },
+  {
+   "id": "growth-mindset",
+   "title": "Growth mindset",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "What Having a \"Growth Mindset\" Actually Means by Carol Dweck | Harvard Business Review",
+     "by": "Emeritus",
+     "url": "https://www.youtube.com/watch?v=UTtOTKNwWrE"
+    },
+    {
+     "title": "Carol Dweck's Growth Mindset Explained in 10 Minutes",
+     "by": "Marko Čeki",
+     "url": "https://www.youtube.com/watch?v=x-bHvIibQpw"
+    },
+    {
+     "title": "Carol Dweck's mindset theory (growth mindset vs fixed mindset)",
+     "by": "Dr. Yu-Ling Lee",
+     "url": "https://www.youtube.com/watch?v=T-Rt7O2jYe4"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Carol Dweck: A Summary of The Two Mindsets",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/carol-dweck-mindset/"
+    },
+    {
+     "title": "From fixed mindset to growth mindset: the complete guide",
+     "by": "Ness Labs",
+     "url": "https://nesslabs.com/growth-mindset"
+    }
+   ]
+  },
+  {
+   "id": "flow-state",
+   "title": "Flow state",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Flow Theory by Mihaly Csikszentmihalyi (1975)",
+     "by": "WiserEveryDay",
+     "url": "https://www.youtube.com/watch?v=oGJi7i1Ife0"
+    },
+    {
+     "title": "What is Flow?",
+     "by": "Happiness com",
+     "url": "https://www.youtube.com/watch?v=1zLaYx7YPVc"
+    },
+    {
+     "title": "Mihaly Csikszentmihalyi: Flow",
+     "by": "Moonshots Podcast: Habits of Success",
+     "url": "https://www.youtube.com/watch?v=LejrfMcCHPI"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Interview with Jim Lau, founder of Flowing • Ness Labs",
+     "by": "Ness Labs",
+     "url": "https://nesslabs.com/flow"
+    },
+    {
+     "title": "Mihaly Csikszentmihalyi",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi"
+    }
+   ]
+  },
+  {
+   "id": "emotional-intelligence",
+   "title": "Emotional intelligence",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Daniel Goleman: The 4 domains of emotional intelligence | Daniel Goleman for Big Think+",
+     "by": "Big Think",
+     "url": "https://www.youtube.com/watch?v=erfgEHHfFkU"
+    },
+    {
+     "title": "What is Emotional Intelligence and How Can You Develop it? (Goleman's 5 Component Model)",
+     "by": "The Right Questions",
+     "url": "https://www.youtube.com/watch?v=lBUjfJJEqSM"
+    },
+    {
+     "title": "Goleman’s Theory of Emotional Intelligence",
+     "by": "Trainer Bubble",
+     "url": "https://www.youtube.com/watch?v=5eKgBZ3f4bI"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Emotional Intelligence (EQ): Components and Examples",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/emotional-intelligence.html"
+    },
+    {
+     "title": "Daniel Goleman",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Daniel_Goleman"
+    }
+   ]
+  },
+  {
+   "id": "cognitive-load",
+   "title": "Cognitive load",
+   "cat": "psychology",
+   "videos": [
+    {
+     "title": "Cognitive Load Theory (Definition & Easiest Explanation)",
+     "by": "Social Science Explainer",
+     "url": "https://www.youtube.com/watch?v=aCQkYcow7UM"
+    },
+    {
+     "title": "What is Cognitive Load? (Explanation + Practical Examples)",
+     "by": "The L&D Academy",
+     "url": "https://www.youtube.com/watch?v=EX3ppZMDOgk"
+    },
+    {
+     "title": "Cognitive Load Theory 1 - An introduction",
+     "by": "3 Minute Ed Theory",
+     "url": "https://www.youtube.com/watch?v=KbzmM30NXNQ"
+    }
+   ],
+   "reads": [
+    {
+     "title": "Working memory",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Working_memory"
+    },
+    {
+     "title": "Debiasing: How to Reduce Cognitive Biases in Yourself and in Others",
+     "by": "Effectiviology",
+     "url": "https://effectiviology.com/cognitive-debiasing-how-to-debias/"
+    }
+   ]
+  },
+  {
+   "id": "loss-aversion",
+   "title": "Loss aversion",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Loss aversion",
+     "by": "thedecisionlab.com",
+     "url": "https://thedecisionlab.com/biases/loss-aversion"
+    },
+    {
+     "title": "Loss aversion",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Loss_aversion"
+    }
+   ]
+  },
+  {
+   "id": "imposter-syndrome",
+   "title": "Imposter syndrome",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Impostor syndrome",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Impostor_syndrome"
+    }
+   ]
+  },
+  {
+   "id": "the-milgram-experiment",
+   "title": "The Milgram experiment",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Milgram Experiment | Summary | Results",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/milgram.html"
+    },
+    {
+     "title": "Milgram experiment",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Milgram_experiment"
+    }
+   ]
+  },
+  {
+   "id": "the-stanford-prison-experiment",
+   "title": "The Stanford prison experiment",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Stanford Prison Experiment: Zimbardo's Famous Study",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/zimbardo.html"
+    },
+    {
+     "title": "Stanford prison experiment",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stanford_prison_experiment"
+    }
+   ]
+  },
+  {
+   "id": "sleep-and-the-brain",
+   "title": "Sleep and the brain",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Brain Basics: Understanding Sleep",
+     "by": "ninds.nih.gov",
+     "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+    },
+    {
+     "title": "Neuroscience of sleep",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Neuroscience_of_sleep"
+    }
+   ]
+  },
+  {
+   "id": "stress-and-resilience",
+   "title": "Stress and resilience",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Stress (biology)",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stress_(biology)"
+    },
+    {
+     "title": "Psychological resilience",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Psychological_resilience"
+    }
+   ]
+  },
+  {
+   "id": "procrastination",
+   "title": "Procrastination",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Why Procrastinators Procrastinate",
+     "by": "waitbutwhy.com",
+     "url": "https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html"
+    },
+    {
+     "title": "Procrastination: A Scientific Guide on How to Stop Procrastinating",
+     "by": "jamesclear.com",
+     "url": "https://jamesclear.com/procrastination"
+    }
+   ]
+  },
+  {
+   "id": "why-we-dream",
+   "title": "Why we dream",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Science Behind Dreaming",
+     "by": "scientificamerican.com",
+     "url": "https://www.scientificamerican.com/article/the-science-behind-dreaming/"
+    },
+    {
+     "title": "Rapid eye movement sleep",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep"
+    }
+   ]
+  },
+  {
+   "id": "psychology-of-money",
+   "title": "Psychology of money",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Psychology of Money",
+     "by": "collabfund.com",
+     "url": "https://collabfund.com/blog/the-psychology-of-money/"
+    },
+    {
+     "title": "Behavioral economics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Behavioral_economics"
+    }
+   ]
+  },
+  {
+   "id": "loneliness-and-connection",
+   "title": "Loneliness and connection",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Loneliness and Social Connections",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/social-connections-and-loneliness"
+    },
+    {
+     "title": "Loneliness or solitude: the case for being alone",
+     "by": "Ness Labs",
+     "url": "https://nesslabs.com/loneliness"
+    }
+   ]
+  },
+  {
+   "id": "grief",
+   "title": "Grief",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Five stages of grief",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Five_stages_of_grief"
+    },
+    {
+     "title": "Grief",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grief"
+    }
+   ]
+  },
+  {
+   "id": "trauma-and-recovery",
+   "title": "Trauma and recovery",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Coping With Traumatic Events",
+     "by": "nimh.nih.gov",
+     "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events"
+    },
+    {
+     "title": "Psychological trauma",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Psychological_trauma"
+    }
+   ]
+  },
+  {
+   "id": "freud-and-the-unconscious",
+   "title": "Freud and the unconscious",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Freud, Sigmund",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/freud/"
+    },
+    {
+     "title": "Freud's Theory of the Unconscious Mind: The Iceberg Analogy",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/unconscious-mind.html"
+    }
+   ]
+  },
+  {
+   "id": "cognitive-behavioral-therapy",
+   "title": "Cognitive behavioral therapy",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Cognitive Behavioral Therapy (CBT)",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/cognitive-therapy.html"
+    },
+    {
+     "title": "Cognitive behavioral therapy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy"
+    }
+   ]
+  },
+  {
+   "id": "self-determination-theory",
+   "title": "Self-determination theory",
+   "cat": "psychology",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Self-Determination Theory Of Motivation",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/self-determination-theory.html"
+    },
+    {
+     "title": "Self-determination theory",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Self-determination_theory"
+    }
+   ]
+  },
+  {
+   "id": "micro-and-macroeconomics",
+   "title": "Micro and macroeconomics",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Microeconomics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Microeconomics"
+    },
+    {
+     "title": "Macroeconomics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Macroeconomics"
+    }
+   ]
+  },
+  {
+   "id": "supply-and-demand",
+   "title": "Supply and demand",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Economic equilibrium",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economic_equilibrium"
+    },
+    {
+     "title": "Mental Model: Supply and Demand",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/mental-model-supply-and-demand/"
+    }
+   ]
+  },
+  {
+   "id": "inflation-and-deflation",
+   "title": "Inflation and deflation",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Deflation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Deflation"
+    },
+    {
+     "title": "Inflation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inflation"
+    }
+   ]
+  },
+  {
+   "id": "interest-rates-and-opportunity-cost",
+   "title": "Interest rates and opportunity cost",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Interest rate",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Interest_rate"
+    },
+    {
+     "title": "Opportunity cost",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Opportunity_cost"
+    }
+   ]
+  },
+  {
+   "id": "market-structures",
+   "title": "Market structures",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Perfect competition",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Perfect_competition"
+    },
+    {
+     "title": "Market structure",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Market_structure"
+    }
+   ]
+  },
+  {
+   "id": "fiscal-and-monetary-policy",
+   "title": "Fiscal and monetary policy",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Fiscal policy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fiscal_policy"
+    },
+    {
+     "title": "Monetary policy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Monetary_policy"
+    }
+   ]
+  },
+  {
+   "id": "gdp-and-economic-growth",
+   "title": "GDP and economic growth",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is economic growth? And why is it so important?",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/what-is-economic-growth"
+    },
+    {
+     "title": "Economic growth",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economic_growth"
+    }
+   ]
+  },
+  {
+   "id": "recessions-and-economic-cycles",
+   "title": "Recessions and economic cycles",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Recession",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Recession"
+    },
+    {
+     "title": "Business cycle",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Business_cycle"
+    }
+   ]
+  },
+  {
+   "id": "income-inequality",
+   "title": "Income inequality",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Economic Inequality",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/economic-inequality"
+    },
+    {
+     "title": "Economic inequality",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economic_inequality"
+    }
+   ]
+  },
+  {
+   "id": "the-global-economy",
+   "title": "The global economy",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Trade and Globalization",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/trade-and-globalization"
+    },
+    {
+     "title": "World economy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/World_economy"
+    }
+   ]
+  },
+  {
+   "id": "comparative-economic-systems",
+   "title": "Comparative economic systems",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Capitalism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Capitalism"
+    },
+    {
+     "title": "Economic system",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economic_system"
+    }
+   ]
+  },
+  {
+   "id": "classical-and-keynesian-economics",
+   "title": "Classical and Keynesian economics",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Classical economics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Classical_economics"
+    },
+    {
+     "title": "Keynesian economics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Keynesian_economics"
+    }
+   ]
+  },
+  {
+   "id": "behavioral-economics",
+   "title": "Behavioral economics",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Behavioral Economics",
+     "by": "thedecisionlab.com",
+     "url": "https://thedecisionlab.com/reference-guide/economics/behavioral-economics"
+    },
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "by": "behavioraleconomics.com",
+     "url": "https://www.behavioraleconomics.com/resources/introduction-behavioral-economics/"
+    }
+   ]
+  },
+  {
+   "id": "game-theory",
+   "title": "Game theory",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Game Theory",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/game-theory/"
+    },
+    {
+     "title": "Greek Gods and Game Theory",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/greek-gods-and-game-theory/"
+    }
+   ]
+  },
+  {
+   "id": "monopolies-and-oligopolies",
+   "title": "Monopolies and oligopolies",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Different Meanings of Monopoly",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-different-meanings-of-monopoly/"
+    },
+    {
+     "title": "What's So Bad About A Monopoly?",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-new-old-antitrust-movement/"
+    }
+   ]
+  },
+  {
+   "id": "purchasing-power",
+   "title": "Purchasing power",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Purchasing power",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Purchasing_power"
+    },
+    {
+     "title": "Purchasing power parity",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Purchasing_power_parity"
+    }
+   ]
+  },
+  {
+   "id": "labor-economics",
+   "title": "Labor economics",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Unemployment",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Unemployment"
+    },
+    {
+     "title": "Labour economics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Labour_economics"
+    }
+   ]
+  },
+  {
+   "id": "economic-development",
+   "title": "Economic development",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Extreme poverty: How far have we come, and how far do we still have to go?",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/extreme-poverty-in-brief"
+    },
+    {
+     "title": "Poverty",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/poverty"
+    }
+   ]
+  },
+  {
+   "id": "international-monetary-systems",
+   "title": "International monetary systems",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Creation of the Bretton Woods System",
+     "by": "federalreservehistory.org",
+     "url": "https://www.federalreservehistory.org/essays/bretton-woods-created"
+    },
+    {
+     "title": "International monetary system",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/International_monetary_system"
+    }
+   ]
+  },
+  {
+   "id": "the-informal-economy",
+   "title": "The informal economy",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Understanding the Informal Economy",
+     "by": "wiego.org",
+     "url": "https://www.wiego.org/informal-economy/"
+    },
+    {
+     "title": "Informal economy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Informal_economy"
+    }
+   ]
+  },
+  {
+   "id": "consumer-behavior",
+   "title": "Consumer behavior",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Consumerism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Consumerism"
+    },
+    {
+     "title": "Consumer behaviour",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Consumer_behaviour"
+    }
+   ]
+  },
+  {
+   "id": "public-goods-and-externalities",
+   "title": "Public goods and externalities",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Public Goods",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/public-goods/"
+    },
+    {
+     "title": "An Introduction to The Tragedy Of The Commons",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/the-tragedy-of-the-commons/"
+    }
+   ]
+  },
+  {
+   "id": "scarcity",
+   "title": "Scarcity",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Scarcity: Having too Little Means a Lot",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/scarcity/"
+    },
+    {
+     "title": "Post-scarcity",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Post-scarcity"
+    }
+   ]
+  },
+  {
+   "id": "compound-interest",
+   "title": "Compound interest",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Continuous Improvement: How It Works and How to Master It",
+     "by": "jamesclear.com",
+     "url": "https://jamesclear.com/continuous-improvement"
+    },
+    {
+     "title": "Compound Interest Calculator",
+     "by": "investor.gov",
+     "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+    }
+   ]
+  },
+  {
+   "id": "the-2008-financial-crisis",
+   "title": "The 2008 financial crisis",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Great Recession",
+     "by": "federalreservehistory.org",
+     "url": "https://www.federalreservehistory.org/essays/great-recession-of-200709"
+    },
+    {
+     "title": "Subprime Mortgage Crisis",
+     "by": "federalreservehistory.org",
+     "url": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis"
+    }
+   ]
+  },
+  {
+   "id": "how-central-banks-work",
+   "title": "How central banks work",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Fed Explained",
+     "by": "federalreserve.gov",
+     "url": "https://www.federalreserve.gov/aboutthefed/the-fed-explained.htm"
+    },
+    {
+     "title": "Central bank",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Central_bank"
+    }
+   ]
+  },
+  {
+   "id": "the-stock-market",
+   "title": "The stock market",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How Stock Markets Work",
+     "by": "investor.gov",
+     "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work"
+    },
+    {
+     "title": "Stocks",
+     "by": "finra.org",
+     "url": "https://www.finra.org/investors/investing/investment-products/stocks"
+    }
+   ]
+  },
+  {
+   "id": "creative-destruction",
+   "title": "Creative destruction",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Joseph Schumpeter",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Schumpeter"
+    },
+    {
+     "title": "Creative destruction",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Creative_destruction"
+    }
+   ]
+  },
+  {
+   "id": "the-tragedy-of-the-commons",
+   "title": "The tragedy of the commons",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Making sure you're not a bot!",
+     "by": "climateandcapitalism.com",
+     "url": "http://climateandcapitalism.com/2008/08/25/debunking-the-tragedy-of-the-commons/"
+    },
+    {
+     "title": "The Tragedy of \"The Tragedy of the Commons\"",
+     "by": "blogs.scientificamerican.com",
+     "url": "https://blogs.scientificamerican.com/voices/the-tragedy-of-the-tragedy-of-the-commons/"
+    }
+   ]
+  },
+  {
+   "id": "cryptocurrency-and-blockchain",
+   "title": "Cryptocurrency and blockchain",
+   "cat": "economics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Blockchain?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/blockchain"
+    },
+    {
+     "title": "What is Ethereum? (A Complete Guide)",
+     "by": "ethereum.org",
+     "url": "https://ethereum.org/en/what-is-ethereum/"
+    }
+   ]
+  },
+  {
+   "id": "mesopotamia",
+   "title": "Mesopotamia",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Mesopotamia: Civilization, Map, Religion, Gods, Ur",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-middle-east/mesopotamia"
+    },
+    {
+     "title": "Mesopotamia",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mesopotamia"
+    }
+   ]
+  },
+  {
+   "id": "the-byzantine-empire",
+   "title": "The Byzantine Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Byzantine Empire: Definition, Religion & Byzantium",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-middle-east/byzantine-empire"
+    },
+    {
+     "title": "Byzantine Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Byzantine_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-ottoman-empire",
+   "title": "The Ottoman Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Ottoman Empire",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/middle-east/ottoman-empire"
+    },
+    {
+     "title": "Ottoman Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-mongol-empire",
+   "title": "The Mongol Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Genghis Khan",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+    },
+    {
+     "title": "Mongol Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mongol_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-persian-empire",
+   "title": "The Persian Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Persian Empire",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-middle-east/persian-empire"
+    },
+    {
+     "title": "Achaemenid Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-gupta-empire",
+   "title": "The Gupta Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Chandragupta II",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+    },
+    {
+     "title": "Gupta Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-han-dynasty",
+   "title": "The Han dynasty",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Han Dynasty",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-china/han-dynasty"
+    },
+    {
+     "title": "Han dynasty",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Han_dynasty"
+    }
+   ]
+  },
+  {
+   "id": "the-aztec-civilization",
+   "title": "The Aztec civilization",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Aztecs: Empire, Culture & Facts",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-americas/aztecs"
+    },
+    {
+     "title": "How Aztecs Reacted to Colonial Epidemics",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/how-aztecs-reacted-to-colonial-epidemics/"
+    }
+   ]
+  },
+  {
+   "id": "the-maya-civilization",
+   "title": "The Maya civilization",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Mayan Civilization: Calendar, Pyramids & Ruins| HISTORY",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-americas/maya"
+    },
+    {
+     "title": "Maya civilization",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maya_civilization"
+    }
+   ]
+  },
+  {
+   "id": "the-protestant-reformation",
+   "title": "The Protestant Reformation",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Reformation",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/reformation/reformation"
+    },
+    {
+     "title": "Reformation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Reformation"
+    }
+   ]
+  },
+  {
+   "id": "the-transatlantic-slave-trade",
+   "title": "The transatlantic slave trade",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Middle Passage",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Middle_Passage"
+    },
+    {
+     "title": "Atlantic slave trade",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+    }
+   ]
+  },
+  {
+   "id": "the-meiji-restoration",
+   "title": "The Meiji Restoration",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Asia for Educators",
+     "by": "afe.easia.columbia.edu",
+     "url": "http://afe.easia.columbia.edu/special/japan_1750_meiji.htm"
+    },
+    {
+     "title": "Meiji Restoration",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+    }
+   ]
+  },
+  {
+   "id": "the-unification-of-germany",
+   "title": "The unification of Germany",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Otto von Bismarck",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
+    },
+    {
+     "title": "Unification of Germany",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+    }
+   ]
+  },
+  {
+   "id": "the-history-of-world-trade",
+   "title": "The history of world trade",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Trade and Globalization",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/trade-and-globalization"
+    },
+    {
+     "title": "International trade",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/International_trade"
+    }
+   ]
+  },
+  {
+   "id": "ancient-egypt",
+   "title": "Ancient Egypt",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Ancient Egypt: Civilization, Empire & Culture",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-egypt/ancient-egypt"
+    },
+    {
+     "title": "Ancient Egypt",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Egypt"
+    }
+   ]
+  },
+  {
+   "id": "ancient-greece",
+   "title": "Ancient Greece",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Ancient Greece",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/ancient-greece/ancient-greece"
+    },
+    {
+     "title": "Ancient Civilizations: Ancient Greece",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/resource-library-ancient-greece/"
+    }
+   ]
+  },
+  {
+   "id": "the-roman-republic",
+   "title": "The Roman Republic",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Collections: How to Roman Republic 101, Part I: SPQR",
+     "by": "acoup.blog",
+     "url": "https://acoup.blog/2023/07/21/collections-how-to-roman-republic-101-part-i-spqr/"
+    },
+    {
+     "title": "Roman Republic",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_Republic"
+    }
+   ]
+  },
+  {
+   "id": "the-fall-of-rome",
+   "title": "The fall of Rome",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Collections: Rome: Decline and Fall? Part I: Words",
+     "by": "acoup.blog",
+     "url": "https://acoup.blog/2022/01/14/collections-rome-decline-and-fall-part-i-words/"
+    },
+    {
+     "title": "Sack of Rome (410)",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+    }
+   ]
+  },
+  {
+   "id": "the-mali-empire-and-mansa-musa",
+   "title": "The Mali Empire and Mansa Musa",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Mansa Musa (Musa I of Mali)",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/mansa-musa-musa-i-mali/"
+    },
+    {
+     "title": "The Mali Empire",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/mali-empire/"
+    }
+   ]
+  },
+  {
+   "id": "the-benin-empire-and-its-bronzes",
+   "title": "The Benin Empire and its bronzes",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Kingdom of Benin",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/kingdom-benin/"
+    },
+    {
+     "title": "The Benin Bronzes and the Cultural History of Museums",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-benin-bronzes-and-the-cultural-history-of-museums/"
+    }
+   ]
+  },
+  {
+   "id": "the-inca-empire",
+   "title": "The Inca Empire",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Inca: Empire, Religion & Civilization",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/south-america/inca"
+    },
+    {
+     "title": "Inca Empire",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+    }
+   ]
+  },
+  {
+   "id": "the-silk-road",
+   "title": "The Silk Road",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Silk Road",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/silk-road/"
+    },
+    {
+     "title": "Inventing Silk Roads",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/inventing-silk-roads/"
+    }
+   ]
+  },
+  {
+   "id": "the-black-death",
+   "title": "The Black Death",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Black Death: Plague Causes, Symptoms & Impact",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/middle-ages/black-death"
+    },
+    {
+     "title": "Black Death",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Black_Death"
+    }
+   ]
+  },
+  {
+   "id": "the-crusades",
+   "title": "The Crusades",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Crusades: Definition, Religious Wars & Facts",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/middle-ages/crusades"
+    },
+    {
+     "title": "Crusades",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Crusades"
+    }
+   ]
+  },
+  {
+   "id": "the-renaissance",
+   "title": "The Renaissance",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Renaissance Period: Timeline, Art & Facts",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/renaissance/renaissance"
+    },
+    {
+     "title": "Renaissance",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Renaissance"
+    }
+   ]
+  },
+  {
+   "id": "the-french-revolution",
+   "title": "The French Revolution",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "French Revolution: Timeline, Causes, Key Figures & Events",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/france/french-revolution"
+    },
+    {
+     "title": "Why the French Revolution’s “Rational” Calendar Wasn’t",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/why-the-french-revolutions-rational-calendar-wasnt/"
+    }
+   ]
+  },
+  {
+   "id": "the-american-revolution",
+   "title": "The American Revolution",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Revolutionary War",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/american-revolution/american-revolution-history"
+    },
+    {
+     "title": "Overview of the American Revolutionary War",
+     "by": "battlefields.org",
+     "url": "https://www.battlefields.org/learn/articles/overview-american-revolutionary-war"
+    }
+   ]
+  },
+  {
+   "id": "the-industrial-revolution",
+   "title": "The Industrial Revolution",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Industrial Revolution: Definition, Inventions & Dates",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/industrial-revolution/industrial-revolution"
+    },
+    {
+     "title": "Collections: Why No Roman Industrial Revolution?",
+     "by": "acoup.blog",
+     "url": "https://acoup.blog/2022/08/26/collections-why-no-roman-industrial-revolution/"
+    }
+   ]
+  },
+  {
+   "id": "the-scramble-for-africa",
+   "title": "The Scramble for Africa",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "BBC - History - British History in depth: Slavery and the 'Scramble for Africa'",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/history/british/abolition/scramble_for_africa_article_01.shtml"
+    },
+    {
+     "title": "Inventing Silk Roads",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/inventing-silk-roads/"
+    }
+   ]
+  },
+  {
+   "id": "world-war-i",
+   "title": "World War I",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "World War I: Summary, Causes & Facts",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/world-war-i/world-war-i-history"
+    },
+    {
+     "title": "World War I",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/World_War_I"
+    }
+   ]
+  },
+  {
+   "id": "the-russian-revolution",
+   "title": "The Russian Revolution",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Russian Revolution: Causes, Timeline & Bolsheviks",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/russia/russian-revolution"
+    },
+    {
+     "title": "The Birth of the Soviet Union and the Death of the Russian Revolution",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-birth-of-the-soviet-union-and-the-death-of-the-russian-revolution/"
+    }
+   ]
+  },
+  {
+   "id": "world-war-ii",
+   "title": "World War II",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "World War II: Causes, Timeline, Key Battles, Facts & Legacy",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/world-war-ii/world-war-ii-history"
+    },
+    {
+     "title": "World War II",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/World_War_II"
+    }
+   ]
+  },
+  {
+   "id": "the-holocaust",
+   "title": "The Holocaust",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Introduction to the Holocaust: What was the Holocaust?",
+     "by": "encyclopedia.ushmm.org",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+    },
+    {
+     "title": "Thematic and Chronological Narrative",
+     "by": "yadvashem.org",
+     "url": "https://www.yadvashem.org/holocaust/about.html"
+    }
+   ]
+  },
+  {
+   "id": "the-cold-war",
+   "title": "The Cold War",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Cold War: Summary, Events, Dates, Start & End",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/cold-war/cold-war-history"
+    },
+    {
+     "title": "Cold War",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cold_War"
+    }
+   ]
+  },
+  {
+   "id": "the-partition-of-india",
+   "title": "The partition of India",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Radcliffe Line",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Radcliffe_Line"
+    },
+    {
+     "title": "Partition of India",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+    }
+   ]
+  },
+  {
+   "id": "african-independence-movements",
+   "title": "African independence movements",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Milestones in the History of U.S. Foreign Relations",
+     "by": "history.state.gov",
+     "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa"
+    },
+    {
+     "title": "Decolonisation of Africa",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Decolonisation_of_Africa"
+    }
+   ]
+  },
+  {
+   "id": "the-civil-rights-movement",
+   "title": "The civil rights movement",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Civil Rights Movement: Timeline, Events & Leaders",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/black-history/civil-rights-movement"
+    },
+    {
+     "title": "Civil Rights Era (1950–1963) - The Civil Rights Act of 1964: A Long Struggle for Freedom | Exhibitions",
+     "by": "loc.gov",
+     "url": "https://www.loc.gov/exhibits/civil-rights-act/civil-rights-era.html"
+    }
+   ]
+  },
+  {
+   "id": "apartheid-and-its-end",
+   "title": "Apartheid and its end",
+   "cat": "history",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Apartheid: Definition, History & South Africa",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/africa/apartheid"
+    },
+    {
+     "title": "Biography of Nelson Mandela",
+     "by": "nelsonmandela.org",
+     "url": "https://www.nelsonmandela.org/biography"
+    }
+   ]
+  },
+  {
+   "id": "political-geography",
+   "title": "Political geography",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Border",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/border/"
+    },
+    {
+     "title": "Political geography",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Political_geography"
+    }
+   ]
+  },
+  {
+   "id": "nation-states-and-sovereignty",
+   "title": "Nation-states and sovereignty",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Sovereignty",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/sovereignty/"
+    },
+    {
+     "title": "Nation state",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nation_state"
+    }
+   ]
+  },
+  {
+   "id": "geopolitical-power",
+   "title": "Geopolitical power",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "E-International Relations",
+     "by": "e-ir.info",
+     "url": "https://www.e-ir.info/2016/12/23/introducing-realism-in-international-relations-theory/"
+    },
+    {
+     "title": "Geopolitics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Geopolitics"
+    }
+   ]
+  },
+  {
+   "id": "the-un-wto-and-imf",
+   "title": "The UN, WTO and IMF",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "WTO | Understanding the WTO - what is the World Trade Organization?",
+     "by": "wto.org",
+     "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact1_e.htm"
+    },
+    {
+     "title": "International Monetary Fund",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-and-foreign-policy",
+   "title": "Diplomacy and foreign policy",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Discover Diplomacy",
+     "by": "diplomacy.state.gov",
+     "url": "https://diplomacy.state.gov/discover-diplomacy/"
+    },
+    {
+     "title": "Milestones",
+     "by": "history.state.gov",
+     "url": "https://history.state.gov/milestones"
+    }
+   ]
+  },
+  {
+   "id": "international-trade",
+   "title": "International trade",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Trade and Globalization",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/trade-and-globalization"
+    },
+    {
+     "title": "International trade",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/International_trade"
+    }
+   ]
+  },
+  {
+   "id": "soft-power-and-hard-power",
+   "title": "Soft power and hard power",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Soft Power: The Means to Success in World Politics",
+     "by": "foreignaffairs.com",
+     "url": "https://www.foreignaffairs.com/reviews/capsule-review/2004-05-01/soft-power-means-success-world-politics"
+    },
+    {
+     "title": "Soft power",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Soft_power"
+    }
+   ]
+  },
+  {
+   "id": "military-alliances",
+   "title": "Military alliances",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is NATO?",
+     "by": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/backgrounder/what-nato"
+    },
+    {
+     "title": "Military alliance",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Military_alliance"
+    }
+   ]
+  },
+  {
+   "id": "territorial-disputes",
+   "title": "Territorial disputes",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Territorial Disputes in the South China Sea",
+     "by": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea"
+    },
+    {
+     "title": "Territorial dispute",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Territorial_dispute"
+    }
+   ]
+  },
+  {
+   "id": "natural-resources-and-energy",
+   "title": "Natural resources and energy",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Energy Production and Consumption",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/energy-production-consumption"
+    },
+    {
+     "title": "Energy",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/energy"
+    }
+   ]
+  },
+  {
+   "id": "economic-sanctions",
+   "title": "Economic sanctions",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Are Economic Sanctions?",
+     "by": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/backgrounder/what-are-economic-sanctions"
+    },
+    {
+     "title": "Ethics of Economic Sanctions",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://www.iep.utm.edu/eth-ec-s/"
+    }
+   ]
+  },
+  {
+   "id": "shifts-in-global-power",
+   "title": "Shifts in global power",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Thucydides Trap: Are the U.S. and China Headed for War?",
+     "by": "belfercenter.org",
+     "url": "https://www.belfercenter.org/publication/thucydides-trap-are-us-and-china-headed-war"
+    },
+    {
+     "title": "Polarity (international relations)",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Polarity_(international_relations)"
+    }
+   ]
+  },
+  {
+   "id": "realism-and-liberalism",
+   "title": "Realism and liberalism",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Political Realism in International Relations",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/realism-intl-relations/"
+    },
+    {
+     "title": "E-International Relations",
+     "by": "e-ir.info",
+     "url": "https://www.e-ir.info/2018/02/18/introducing-liberalism-in-international-relations-theory/"
+    }
+   ]
+  },
+  {
+   "id": "borders-and-sea-routes",
+   "title": "Borders and sea routes",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Strait of Hormuz is the world's most important oil transit chokepoint",
+     "by": "eia.gov",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=61002"
+    },
+    {
+     "title": "Sea lane",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sea_lane"
+    }
+   ]
+  },
+  {
+   "id": "the-thucydides-trap",
+   "title": "The Thucydides trap",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Thucydides Trap: Are the U.S. and China Headed for War?",
+     "by": "belfercenter.org",
+     "url": "https://www.belfercenter.org/publication/thucydides-trap-are-us-and-china-headed-war"
+    },
+    {
+     "title": "Can the US and China Avoid the Thucydides Trap?",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/can-the-u-s-and-china-avoid-the-thucydides-trap/"
+    }
+   ]
+  },
+  {
+   "id": "strategic-chokepoints",
+   "title": "Strategic chokepoints",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "International - Analysis",
+     "by": "eia.gov",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+     "title": "Choke point",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Choke_point"
+    }
+   ]
+  },
+  {
+   "id": "nuclear-deterrence",
+   "title": "Nuclear deterrence",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Nuclear Weapons",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/nuclear-weapons"
+    },
+    {
+     "title": "Nuclear Weapons: Who Has What at a Glance",
+     "by": "armscontrol.org",
+     "url": "https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+    }
+   ]
+  },
+  {
+   "id": "regional-hegemony",
+   "title": "Regional hegemony",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "E-International Relations",
+     "by": "e-ir.info",
+     "url": "https://www.e-ir.info/2016/12/23/introducing-realism-in-international-relations-theory/"
+    },
+    {
+     "title": "Regional hegemony",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Regional_hegemony"
+    }
+   ]
+  },
+  {
+   "id": "the-global-south",
+   "title": "The Global South",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Global South is on the rise – but what exactly is the Global South?",
+     "by": "theconversation.com",
+     "url": "https://theconversation.com/the-global-south-is-on-the-rise-but-what-exactly-is-the-global-south-207959"
+    },
+    {
+     "title": "Global North and Global South",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Global_North_and_Global_South"
+    }
+   ]
+  },
+  {
+   "id": "multilateralism",
+   "title": "Multilateralism",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "International Day of Multilateralism and Diplomacy for Peace",
+     "by": "un.org",
+     "url": "https://www.un.org/en/observances/multilateralism-for-peace-day"
+    },
+    {
+     "title": "Multilateralism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Multilateralism"
+    }
+   ]
+  },
+  {
+   "id": "international-law",
+   "title": "International law",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Uphold International Law",
+     "by": "un.org",
+     "url": "https://www.un.org/en/our-work/uphold-international-law"
+    },
+    {
+     "title": "The Court",
+     "by": "icj-cij.org",
+     "url": "https://www.icj-cij.org/court"
+    }
+   ]
+  },
+  {
+   "id": "refugees",
+   "title": "Refugees",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Migration",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/migration"
+    },
+    {
+     "title": "Refugee",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Refugee"
+    }
+   ]
+  },
+  {
+   "id": "economic-interdependence",
+   "title": "Economic interdependence",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Globalization?",
+     "by": "piie.com",
+     "url": "https://www.piie.com/microsites/globalization/what-is-globalization"
+    },
+    {
+     "title": "Economic interdependence",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economic_interdependence"
+    }
+   ]
+  },
+  {
+   "id": "the-security-dilemma",
+   "title": "The security dilemma",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "E-International Relations",
+     "by": "e-ir.info",
+     "url": "https://www.e-ir.info/2016/12/23/introducing-realism-in-international-relations-theory/"
+    },
+    {
+     "title": "Can the US and China Avoid the Thucydides Trap?",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/can-the-u-s-and-china-avoid-the-thucydides-trap/"
+    }
+   ]
+  },
+  {
+   "id": "the-african-union-and-ecowas",
+   "title": "The African Union and ECOWAS",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "About the African Union",
+     "by": "au.int",
+     "url": "https://au.int/en/overview"
+    },
+    {
+     "title": "The African Union",
+     "by": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/backgrounder/african-union"
+    }
+   ]
+  },
+  {
+   "id": "china-s-belt-and-road-initiative",
+   "title": "China's Belt and Road Initiative",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "China’s Massive Belt and Road Initiative",
+     "by": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/backgrounder/chinas-massive-belt-and-road-initiative"
+    },
+    {
+     "title": "Inventing Silk Roads",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/inventing-silk-roads/"
+    }
+   ]
+  },
+  {
+   "id": "semiconductors-and-chip-wars",
+   "title": "Semiconductors and chip wars",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is a Semiconductor?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/semiconductors"
+    },
+    {
+     "title": "Semiconductor industry",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_industry"
+    }
+   ]
+  },
+  {
+   "id": "water-conflicts",
+   "title": "Water conflicts",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Water Use and Stress",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/water-use-stress"
+    },
+    {
+     "title": "Water and Peace Initiative",
+     "by": "pacinst.org",
+     "url": "https://pacinst.org/water-conflict-chronology/"
+    }
+   ]
+  },
+  {
+   "id": "cyberwarfare",
+   "title": "Cyberwarfare",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Think Topics",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/cyberattack"
+    },
+    {
+     "title": "Cyber Threats and Response",
+     "by": "cisa.gov",
+     "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+    }
+   ]
+  },
+  {
+   "id": "arctic-geopolitics",
+   "title": "Arctic geopolitics",
+   "cat": "geopolitics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Arctic Council",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arctic_Council"
+    },
+    {
+     "title": "Arctic cooperation and politics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arctic_cooperation_and_politics"
+    }
+   ]
+  },
+  {
+   "id": "political-ideologies",
+   "title": "Political ideologies",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Ideology",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/ideology/"
+    },
+    {
+     "title": "Ideology",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ideology"
+    }
+   ]
+  },
+  {
+   "id": "democracy-and-authoritarianism",
+   "title": "Democracy and authoritarianism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Democracy",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/democracy"
+    },
+    {
+     "title": "What We Talk About When We Talk About Authoritarianism",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/what-we-talk-about-when-we-talk-about-authoritarianism/"
+    }
+   ]
+  },
+  {
+   "id": "institutions-and-separation-of-powers",
+   "title": "Institutions and separation of powers",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "separation of powers",
+     "by": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/wex/separation_of_powers"
+    },
+    {
+     "title": "Separation of powers",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Separation_of_powers"
+    }
+   ]
+  },
+  {
+   "id": "constitutional-law",
+   "title": "Constitutional law",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Constitutionalism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/constitutionalism/"
+    },
+    {
+     "title": "constitutional law",
+     "by": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/wex/constitutional_law"
+    }
+   ]
+  },
+  {
+   "id": "legislative-executive-and-judicial-branches",
+   "title": "Legislative, executive and judicial branches",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Branches of the U.S. government",
+     "by": "usa.gov",
+     "url": "https://www.usa.gov/branches-of-government"
+    },
+    {
+     "title": "Separation of powers",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Separation_of_powers"
+    }
+   ]
+  },
+  {
+   "id": "electoral-systems",
+   "title": "Electoral systems",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Electoral Systems —",
+     "by": "aceproject.org",
+     "url": "https://aceproject.org/ace-en/topics/es/default"
+    },
+    {
+     "title": "Voting Methods",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/voting-methods/"
+    }
+   ]
+  },
+  {
+   "id": "public-policy",
+   "title": "Public policy",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "public policy",
+     "by": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/wex/public_policy"
+    },
+    {
+     "title": "Public policy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Public_policy"
+    }
+   ]
+  },
+  {
+   "id": "political-economy",
+   "title": "Political economy",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Wealth of Nations",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations"
+    },
+    {
+     "title": "Political economy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Political_economy"
+    }
+   ]
+  },
+  {
+   "id": "corruption-and-governance",
+   "title": "Corruption and governance",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Corruption",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/corruption"
+    },
+    {
+     "title": "What is corruption?",
+     "by": "transparency.org",
+     "url": "https://www.transparency.org/en/what-is-corruption"
+    }
+   ]
+  },
+  {
+   "id": "civil-liberties-and-human-rights",
+   "title": "Civil liberties and human rights",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Universal Declaration of Human Rights",
+     "by": "un.org",
+     "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+     "title": "Human Rights",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/human-rights"
+    }
+   ]
+  },
+  {
+   "id": "political-representation",
+   "title": "Political representation",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Political Representation",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/political-representation/"
+    },
+    {
+     "title": "Political representation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Political_representation"
+    }
+   ]
+  },
+  {
+   "id": "federal-and-unitary-states",
+   "title": "Federal and unitary states",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Federalism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/federalism/"
+    },
+    {
+     "title": "Federalism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Federalism"
+    }
+   ]
+  },
+  {
+   "id": "populism-and-nationalism",
+   "title": "Populism and nationalism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Nationalism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    {
+     "title": "What actually is populism? And why does it have a bad reputation?",
+     "by": "theconversation.com",
+     "url": "https://theconversation.com/what-actually-is-populism-and-why-does-it-have-a-bad-reputation-109874"
+    }
+   ]
+  },
+  {
+   "id": "polarization",
+   "title": "Polarization",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Political Polarization in the American Public",
+     "by": "pewresearch.org",
+     "url": "https://www.pewresearch.org/politics/2014/06/12/political-polarization-in-the-american-public/"
+    },
+    {
+     "title": "Political polarization",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Political_polarization"
+    }
+   ]
+  },
+  {
+   "id": "interest-groups-and-lobbying",
+   "title": "Interest groups and lobbying",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "lobbying",
+     "by": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/wex/lobbying"
+    },
+    {
+     "title": "The East India Company Invented Corporate Lobbying",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-east-india-company-invented-corporate-lobbying/"
+    }
+   ]
+  },
+  {
+   "id": "bureaucracy",
+   "title": "Bureaucracy",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Max Weber",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/weber/"
+    },
+    {
+     "title": "Bureaucracy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bureaucracy"
+    }
+   ]
+  },
+  {
+   "id": "judicial-review",
+   "title": "Judicial review",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "judicial review",
+     "by": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/wex/judicial_review"
+    },
+    {
+     "title": "Marbury v. Madison (1803)",
+     "by": "archives.gov",
+     "url": "https://www.archives.gov/milestone-documents/marbury-v-madison"
+    }
+   ]
+  },
+  {
+   "id": "political-legitimacy",
+   "title": "Political legitimacy",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Political Legitimacy",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/legitimacy/"
+    },
+    {
+     "title": "Political legitimacy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Political_legitimacy"
+    }
+   ]
+  },
+  {
+   "id": "civil-disobedience",
+   "title": "Civil disobedience",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Civil Disobedience",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/civil-disobedience/"
+    },
+    {
+     "title": "Civil disobedience",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Civil_disobedience"
+    }
+   ]
+  },
+  {
+   "id": "election-campaigns",
+   "title": "Election campaigns",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Voter Turnout Database",
+     "by": "idea.int",
+     "url": "https://www.idea.int/data-tools/data/voter-turnout-database"
+    },
+    {
+     "title": "Is Negative Political Campaigning Really So Bad?",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/negative-political-campaigning-really-bad/"
+    }
+   ]
+  },
+  {
+   "id": "decentralization",
+   "title": "Decentralization",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Subsidiarity",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Subsidiarity"
+    },
+    {
+     "title": "Decentralization",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Decentralization"
+    }
+   ]
+  },
+  {
+   "id": "accountability",
+   "title": "Accountability",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Transparency (behavior)",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Transparency_(behavior)"
+    },
+    {
+     "title": "What We Talk About When We Talk About Authoritarianism",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/what-we-talk-about-when-we-talk-about-authoritarianism/"
+    }
+   ]
+  },
+  {
+   "id": "propaganda-and-public-opinion",
+   "title": "Propaganda and public opinion",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Nazi Propaganda",
+     "by": "encyclopedia.ushmm.org",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda"
+    },
+    {
+     "title": "Propaganda",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Propaganda"
+    }
+   ]
+  },
+  {
+   "id": "the-welfare-state",
+   "title": "The welfare state",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Government Spending",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/government-spending"
+    },
+    {
+     "title": "Welfare state",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Welfare_state"
+    }
+   ]
+  },
+  {
+   "id": "the-social-contract",
+   "title": "The social contract",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Social Contract Theory",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/soc-cont/"
+    },
+    {
+     "title": "Contractarianism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/contractarianism/"
+    }
+   ]
+  },
+  {
+   "id": "liberalism",
+   "title": "Liberalism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Liberalism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+     "title": "Liberalism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Liberalism"
+    }
+   ]
+  },
+  {
+   "id": "conservatism",
+   "title": "Conservatism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Conservatism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    {
+     "title": "Conservatism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Conservatism"
+    }
+   ]
+  },
+  {
+   "id": "socialism-and-communism",
+   "title": "Socialism and communism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Socialism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+     "title": "Socialism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Socialism"
+    }
+   ]
+  },
+  {
+   "id": "anarchism",
+   "title": "Anarchism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Anarchism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    {
+     "title": "Anarchism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anarchism"
+    }
+   ]
+  },
+  {
+   "id": "fascism",
+   "title": "Fascism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Fascism",
+     "by": "encyclopedia.ushmm.org",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/fascism-1"
+    },
+    {
+     "title": "Fascism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fascism"
+    }
+   ]
+  },
+  {
+   "id": "feminism-and-politics",
+   "title": "Feminism and politics",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Feminist Political Philosophy",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+     "title": "Feminist Philosophy",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+    }
+   ]
+  },
+  {
+   "id": "machiavelli-and-the-prince",
+   "title": "Machiavelli and The Prince",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Niccolò Machiavelli",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    {
+     "title": "Machiavelli, Niccolò",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/machiave/"
+    }
+   ]
+  },
+  {
+   "id": "hannah-arendt-and-totalitarianism",
+   "title": "Hannah Arendt and totalitarianism",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Hannah Arendt",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/arendt/"
+    },
+    {
+     "title": "Arendt, Hannah",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/hannah-arendt/"
+    }
+   ]
+  },
+  {
+   "id": "freedom-of-speech",
+   "title": "Freedom of speech",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Freedom of Speech",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/freedom-speech/"
+    },
+    {
+     "title": "Freedom of speech",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Freedom_of_speech"
+    }
+   ]
+  },
+  {
+   "id": "nonviolent-resistance",
+   "title": "Nonviolent resistance",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Civil Resistance?",
+     "by": "nonviolent-conflict.org",
+     "url": "https://www.nonviolent-conflict.org/about/civil-resistance/"
+    },
+    {
+     "title": "Nonviolence",
+     "by": "kinginstitute.stanford.edu",
+     "url": "https://kinginstitute.stanford.edu/nonviolence"
+    }
+   ]
+  },
+  {
+   "id": "misinformation-and-fake-news",
+   "title": "Misinformation and fake news",
+   "cat": "politics",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Infodemic",
+     "by": "who.int",
+     "url": "https://www.who.int/health-topics/infodemic"
+    },
+    {
+     "title": "Misinformation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Misinformation"
+    }
+   ]
+  },
+  {
+   "id": "linguistics",
+   "title": "Linguistics",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Linguistics",
+     "by": "linguisticsociety.org",
+     "url": "https://www.linguisticsociety.org/what-linguistics"
+    },
+    {
+     "title": "Philosophy of Linguistics",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/linguistics/"
+    }
+   ]
+  },
+  {
+   "id": "sociolinguistics",
+   "title": "Sociolinguistics",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Do You Speak American . What Speech Do We Like Best? . Sociolinguistics . Sociolinguistics",
+     "by": "PBS",
+     "url": "https://www.pbs.org/speak/speech/sociolinguistics/sociolinguistics/"
+    },
+    {
+     "title": "Sociolinguistics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sociolinguistics"
+    }
+   ]
+  },
+  {
+   "id": "psycholinguistics",
+   "title": "Psycholinguistics",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Language processing in the brain",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Language_processing_in_the_brain"
+    },
+    {
+     "title": "Psycholinguistics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Psycholinguistics"
+    }
+   ]
+  },
+  {
+   "id": "language-acquisition",
+   "title": "Language acquisition",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Language Acquisition Theory In Psychology",
+     "by": "Simply Psychology",
+     "url": "https://www.simplypsychology.org/language.html"
+    },
+    {
+     "title": "Innateness and Language",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/innateness-language/"
+    }
+   ]
+  },
+  {
+   "id": "shakespeare",
+   "title": "Shakespeare",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Shakespeare's life",
+     "by": "folger.edu",
+     "url": "https://www.folger.edu/explore/shakespeares-life/"
+    },
+    {
+     "title": "Shakespedia",
+     "by": "shakespeare.org.uk",
+     "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/"
+    }
+   ]
+  },
+  {
+   "id": "postcolonial-literature",
+   "title": "Postcolonial literature",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Colonialism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+     "title": "Postcolonial literature",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Postcolonial_literature"
+    }
+   ]
+  },
+  {
+   "id": "literary-criticism",
+   "title": "Literary criticism",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Literary Theory",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/literary/"
+    },
+    {
+     "title": "Literary criticism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Literary_criticism"
+    }
+   ]
+  },
+  {
+   "id": "semantics",
+   "title": "Semantics",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Theories of Meaning",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/meaning/"
+    },
+    {
+     "title": "Semantics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Semantics"
+    }
+   ]
+  },
+  {
+   "id": "pragmatics",
+   "title": "Pragmatics",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Pragmatics",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/pragmatics/"
+    },
+    {
+     "title": "Pragmatics",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pragmatics"
+    }
+   ]
+  },
+  {
+   "id": "code-switching",
+   "title": "Code-switching",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How Code-Switching Explains The World",
+     "by": "npr.org",
+     "url": "https://www.npr.org/sections/codeswitch/2013/04/08/176064688/how-code-switching-explains-the-world"
+    },
+    {
+     "title": "Code-switching",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Code-switching"
+    }
+   ]
+  },
+  {
+   "id": "how-languages-evolve",
+   "title": "How languages evolve",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How languages evolve",
+     "by": "linguisticsociety.org",
+     "url": "https://www.linguisticsociety.org/resource/language-change"
+    },
+    {
+     "title": "The Birth of the Soviet Union and the Death of the Russian Revolution",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-birth-of-the-soviet-union-and-the-death-of-the-russian-revolution/"
+    }
+   ]
+  },
+  {
+   "id": "media-and-communication",
+   "title": "Media and communication",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Marshall McLuhan",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Marshall_McLuhan"
+    },
+    {
+     "title": "Mass media",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mass_media"
+    }
+   ]
+  },
+  {
+   "id": "modern-poetry",
+   "title": "Modern poetry",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "A Brief Guide to Modernism",
+     "by": "poets.org",
+     "url": "https://poets.org/text/brief-guide-modernism"
+    },
+    {
+     "title": "Modernist poetry",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Modernist_poetry"
+    }
+   ]
+  },
+  {
+   "id": "chinua-achebe-and-things-fall-apart",
+   "title": "Chinua Achebe and Things Fall Apart",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Chinua Achebe",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chinua_Achebe"
+    },
+    {
+     "title": "Things Fall Apart",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+    }
+   ]
+  },
+  {
+   "id": "the-history-of-english",
+   "title": "The history of English",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Oxford English Dictionary",
+     "by": "oed.com",
+     "url": "https://www.oed.com/discover/explore/english-in-time/"
+    },
+    {
+     "title": "History of English",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/History_of_English"
+    }
+   ]
+  },
+  {
+   "id": "the-origins-of-writing",
+   "title": "The origins of writing",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Cuneiform",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cuneiform"
+    },
+    {
+     "title": "History of writing",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/History_of_writing"
+    }
+   ]
+  },
+  {
+   "id": "the-hero-s-journey",
+   "title": "The hero's journey",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Joseph Campbell and the Hero’s Journey",
+     "by": "jcf.org",
+     "url": "https://www.jcf.org/learn/joseph-campbell-heros-journey"
+    },
+    {
+     "title": "Hero's journey",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hero%27s_journey"
+    }
+   ]
+  },
+  {
+   "id": "rhetoric-and-persuasion",
+   "title": "Rhetoric and persuasion",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Aristotle’s Rhetoric",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/"
+    },
+    {
+     "title": "Silva Rhetoricae: The Forest of Rhetoric",
+     "by": "rhetoric.byu.edu",
+     "url": "http://rhetoric.byu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "magical-realism",
+   "title": "Magical realism",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "One Hundred Years of Solitude",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"
+    },
+    {
+     "title": "Magical realism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Magical_realism"
+    }
+   ]
+  },
+  {
+   "id": "endangered-languages",
+   "title": "Endangered languages",
+   "cat": "language",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Endangered languages",
+     "by": "linguisticsociety.org",
+     "url": "https://www.linguisticsociety.org/content/what-endangered-language"
+    },
+    {
+     "title": "Endangered language",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Endangered_language"
+    }
+   ]
+  },
+  {
+   "id": "what-is-artificial-intelligence",
+   "title": "What is artificial intelligence?",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Artificial Intelligence (AI)?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/artificial-intelligence"
+    },
+    {
+     "title": "Artificial Intelligence",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/artificial-intelligence/"
+    }
+   ]
+  },
+  {
+   "id": "a-short-history-of-ai",
+   "title": "A short history of AI",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The brief history of artificial intelligence: the world has changed fast — what might be next?",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/brief-history-of-ai"
+    },
+    {
+     "title": "History of artificial intelligence",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+    }
+   ]
+  },
+  {
+   "id": "the-turing-test",
+   "title": "The Turing test",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Turing Test",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/turing-test/"
+    },
+    {
+     "title": "Turing test",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Turing_test"
+    }
+   ]
+  },
+  {
+   "id": "machine-learning-basics",
+   "title": "Machine learning basics",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Machine Learning?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/machine-learning"
+    },
+    {
+     "title": "Machine learning, explained",
+     "by": "mitsloan.mit.edu",
+     "url": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained"
+    }
+   ]
+  },
+  {
+   "id": "neural-networks",
+   "title": "Neural networks",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is a Neural Network?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/neural-networks"
+    },
+    {
+     "title": "Explained: Neural networks",
+     "by": "news.mit.edu",
+     "url": "https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414"
+    }
+   ]
+  },
+  {
+   "id": "how-backpropagation-works",
+   "title": "How backpropagation works",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Calculus on Computational Graphs: Backpropagation -- colah's blog",
+     "by": "colah.github.io",
+     "url": "https://colah.github.io/posts/2015-08-Backprop/"
+    },
+    {
+     "title": "What is Backpropagation?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/backpropagation"
+    }
+   ]
+  },
+  {
+   "id": "gradient-descent",
+   "title": "Gradient descent",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Gradient Descent?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/gradient-descent"
+    },
+    {
+     "title": "An overview of gradient descent optimization algorithms",
+     "by": "ruder.io",
+     "url": "https://www.ruder.io/optimizing-gradient-descent/"
+    }
+   ]
+  },
+  {
+   "id": "deep-learning",
+   "title": "Deep learning",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Deep Learning?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/deep-learning"
+    },
+    {
+     "title": "Neural Networks, Manifolds, and Topology -- colah's blog",
+     "by": "colah.github.io",
+     "url": "https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/"
+    }
+   ]
+  },
+  {
+   "id": "reinforcement-learning",
+   "title": "Reinforcement learning",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Deep Reinforcement Learning: Pong from Pixels",
+     "by": "karpathy.github.io",
+     "url": "https://karpathy.github.io/2016/05/31/rl/"
+    },
+    {
+     "title": "What is reinforcement learning?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/reinforcement-learning"
+    }
+   ]
+  },
+  {
+   "id": "the-transformer-and-attention",
+   "title": "The transformer and attention",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Illustrated Transformer",
+     "by": "jalammar.github.io",
+     "url": "https://jalammar.github.io/illustrated-transformer/"
+    },
+    {
+     "title": "What is a Transformer Model?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/transformer-model"
+    }
+   ]
+  },
+  {
+   "id": "large-language-models",
+   "title": "Large language models",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Large language models, explained with a minimum of math and jargon",
+     "by": "understandingai.org",
+     "url": "https://www.understandingai.org/p/large-language-models-explained-with"
+    },
+    {
+     "title": "What Are Large Language Models (LLMs)?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/large-language-models"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-models-are-trained",
+   "title": "How AI models are trained",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+     "by": "huggingface.co",
+     "url": "https://huggingface.co/blog/rlhf"
+    },
+    {
+     "title": "What is Fine-Tuning?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/fine-tuning"
+    }
+   ]
+  },
+  {
+   "id": "prompt-engineering",
+   "title": "Prompt engineering",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Prompt Engineering",
+     "by": "lilianweng.github.io",
+     "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/"
+    },
+    {
+     "title": "What Is Prompt Engineering?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/prompt-engineering"
+    }
+   ]
+  },
+  {
+   "id": "ai-hallucinations",
+   "title": "AI hallucinations",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Are AI Hallucinations?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/ai-hallucinations"
+    },
+    {
+     "title": "Extrinsic Hallucinations in LLMs",
+     "by": "lilianweng.github.io",
+     "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/"
+    }
+   ]
+  },
+  {
+   "id": "retrieval-augmented-generation",
+   "title": "Retrieval-augmented generation",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is RAG (Retrieval Augmented Generation)?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+    },
+    {
+     "title": "What Is Retrieval-Augmented Generation aka RAG?",
+     "by": "blogs.nvidia.com",
+     "url": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "title": "AI agents",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Building effective AI agents",
+     "by": "anthropic.com",
+     "url": "https://www.anthropic.com/engineering/building-effective-agents"
+    },
+    {
+     "title": "LLM Powered Autonomous Agents",
+     "by": "lilianweng.github.io",
+     "url": "https://lilianweng.github.io/posts/2023-06-23-agent/"
+    }
+   ]
+  },
+  {
+   "id": "diffusion-models-and-ai-images",
+   "title": "Diffusion models and AI images",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Illustrated Stable Diffusion",
+     "by": "jalammar.github.io",
+     "url": "https://jalammar.github.io/illustrated-stable-diffusion/"
+    },
+    {
+     "title": "What are Diffusion Models?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/diffusion-models"
+    }
+   ]
+  },
+  {
+   "id": "computer-vision",
+   "title": "Computer vision",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Computer Vision?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/computer-vision"
+    },
+    {
+     "title": "CS231n Deep Learning for Computer Vision",
+     "by": "cs231n.github.io",
+     "url": "https://cs231n.github.io/convolutional-networks/"
+    }
+   ]
+  },
+  {
+   "id": "recommendation-algorithms",
+   "title": "Recommendation algorithms",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is a Recommendation Engine?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/recommendation-engine"
+    },
+    {
+     "title": "Recommendations: what and why? | Machine Learning",
+     "by": "developers.google.com",
+     "url": "https://developers.google.com/machine-learning/recommendation/overview"
+    }
+   ]
+  },
+  {
+   "id": "alphago-and-game-playing-ai",
+   "title": "AlphaGo and game-playing AI",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "AlphaGo",
+     "by": "deepmind.google",
+     "url": "https://deepmind.google/research/alphago/"
+    },
+    {
+     "title": "AlphaGo",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/AlphaGo"
+    }
+   ]
+  },
+  {
+   "id": "alphafold-and-protein-folding",
+   "title": "AlphaFold and protein folding",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "AlphaFold",
+     "by": "deepmind.google",
+     "url": "https://deepmind.google/science/alphafold/"
+    },
+    {
+     "title": "Nobel Prize in Chemistry 2024",
+     "by": "nobelprize.org",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
+    }
+   ]
+  },
+  {
+   "id": "self-driving-cars",
+   "title": "Self-driving cars",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Self-Driving Car Technology for a Reliable Ride",
+     "by": "waymo.com",
+     "url": "https://waymo.com/waymo-driver/"
+    },
+    {
+     "title": "Automated Vehicle Safety",
+     "by": "nhtsa.gov",
+     "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicles-safety"
+    }
+   ]
+  },
+  {
+   "id": "robotics-and-ai",
+   "title": "Robotics and AI",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Think Topics",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/robotics"
+    },
+    {
+     "title": "What is a Robot?",
+     "by": "robotsguide.com",
+     "url": "https://robotsguide.com/learn/what-is-a-robot"
+    }
+   ]
+  },
+  {
+   "id": "ai-alignment",
+   "title": "AI alignment",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is AI Alignment?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/ai-alignment"
+    },
+    {
+     "title": "AI alignment",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/AI_alignment"
+    }
+   ]
+  },
+  {
+   "id": "ai-safety-and-existential-risk",
+   "title": "AI safety and existential risk",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The risks of advanced AI",
+     "by": "80000hours.org",
+     "url": "https://80000hours.org/problem-profiles/artificial-intelligence/"
+    },
+    {
+     "title": "Artificial intelligence is transforming our world",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/ai-impact"
+    }
+   ]
+  },
+  {
+   "id": "algorithmic-bias",
+   "title": "Algorithmic bias",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Algorithmic Bias?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/algorithmic-bias"
+    },
+    {
+     "title": "Machine Bias",
+     "by": "propublica.org",
+     "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    }
+   ]
+  },
+  {
+   "id": "interpretability-and-the-black-box",
+   "title": "Interpretability and the black box",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Explainable AI (XAI)?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/explainable-ai"
+    },
+    {
+     "title": "Explainable artificial intelligence",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence"
+    }
+   ]
+  },
+  {
+   "id": "deepfakes",
+   "title": "Deepfakes",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Think Topics",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/deepfake"
+    },
+    {
+     "title": "Deepfakes, explained",
+     "by": "mitsloan.mit.edu",
+     "url": "https://mitsloan.mit.edu/ideas-made-to-matter/deepfakes-explained"
+    }
+   ]
+  },
+  {
+   "id": "ai-and-jobs",
+   "title": "AI and jobs",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Automation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Automation"
+    },
+    {
+     "title": "Technological unemployment",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Technological_unemployment"
+    }
+   ]
+  },
+  {
+   "id": "ai-regulation",
+   "title": "AI regulation",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "High-level summary of the AI Act",
+     "by": "artificialintelligenceact.eu",
+     "url": "https://artificialintelligenceact.eu/high-level-summary/"
+    },
+    {
+     "title": "What is AI Governance?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/ai-governance"
+    }
+   ]
+  },
+  {
+   "id": "ai-and-copyright",
+   "title": "AI and copyright",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Copyright and Artificial Intelligence",
+     "by": "copyright.gov",
+     "url": "https://www.copyright.gov/ai/"
+    },
+    {
+     "title": "Fair Use: Training Generative AI",
+     "by": "creativecommons.org",
+     "url": "https://creativecommons.org/2023/02/17/fair-use-training-generative-ai/"
+    }
+   ]
+  },
+  {
+   "id": "ai-in-medicine",
+   "title": "AI in medicine",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Artificial Intelligence in Medicine?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/artificial-intelligence-medicine"
+    },
+    {
+     "title": "WHO issues first global report on Artificial Intelligence (AI) in health and six guiding principles for its design and use",
+     "by": "who.int",
+     "url": "https://www.who.int/news/item/28-06-2021-who-issues-first-global-report-on-ai-in-health-and-six-guiding-principles-for-its-design-and-use"
+    }
+   ]
+  },
+  {
+   "id": "ai-in-education",
+   "title": "AI in education",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Intelligent tutoring system",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system"
+    },
+    {
+     "title": "Artificial intelligence in education",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_education"
+    }
+   ]
+  },
+  {
+   "id": "the-energy-cost-of-ai",
+   "title": "The energy cost of AI",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Explained: Generative AI’s environmental impact",
+     "by": "news.mit.edu",
+     "url": "https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117"
+    },
+    {
+     "title": "Executive summary - Energy and AI",
+     "by": "iea.org",
+     "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+    }
+   ]
+  },
+  {
+   "id": "scaling-laws-and-ai-chips",
+   "title": "Scaling laws and AI chips",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Scaling up: how increasing inputs has made artificial intelligence more capable",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/scaling-up-ai"
+    },
+    {
+     "title": "The Scaling Hypothesis · Gwern.net",
+     "by": "gwern.net",
+     "url": "https://gwern.net/scaling-hypothesis"
+    }
+   ]
+  },
+  {
+   "id": "open-source-ai",
+   "title": "Open source AI",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Open Source AI Definition",
+     "by": "opensource.org",
+     "url": "https://opensource.org/ai/open-source-ai-definition"
+    },
+    {
+     "title": "Ethics and Society Newsletter #3: Ethical Openness at Hugging Face",
+     "by": "huggingface.co",
+     "url": "https://huggingface.co/blog/ethics-soc-3"
+    }
+   ]
+  },
+  {
+   "id": "artificial-general-intelligence",
+   "title": "Artificial general intelligence",
+   "cat": "ai",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is Artificial General Intelligence (AGI)?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/artificial-general-intelligence"
+    },
+    {
+     "title": "The AI Revolution: The Road to Superintelligence",
+     "by": "waitbutwhy.com",
+     "url": "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html"
+    }
+   ]
+  },
+  {
+   "id": "what-is-religion",
+   "title": "What is religion?",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Concept of Religion",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/concept-religion/"
+    },
+    {
+     "title": "Religion",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Religion"
+    }
+   ]
+  },
+  {
+   "id": "judaism",
+   "title": "Judaism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Judaism",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/judaism/"
+    },
+    {
+     "title": "Judaism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Judaism"
+    }
+   ]
+  },
+  {
+   "id": "christianity-origins-and-growth",
+   "title": "Christianity: origins and growth",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Christianity",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/religion/history-of-christianity"
+    },
+    {
+     "title": "Christianity: origins and growth",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/christianity/"
+    }
+   ]
+  },
+  {
+   "id": "islam-beliefs-and-practice",
+   "title": "Islam: beliefs and practice",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Islam: beliefs and practice",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/islam/"
+    },
+    {
+     "title": "Islam: Founding, Five Pillars, Prayer Times & Definition",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/religion/islam"
+    }
+   ]
+  },
+  {
+   "id": "hinduism",
+   "title": "Hinduism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Hinduism: Origins, Beliefs, Gods & Symbols",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/religion/hinduism"
+    },
+    {
+     "title": "Hinduism",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/hinduism/"
+    }
+   ]
+  },
+  {
+   "id": "buddhism",
+   "title": "Buddhism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Buddha",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+     "title": "Buddhism",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/buddhism/"
+    }
+   ]
+  },
+  {
+   "id": "sikhism",
+   "title": "Sikhism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Sikhism",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/sikhism/"
+    },
+    {
+     "title": "Sikhism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sikhism"
+    }
+   ]
+  },
+  {
+   "id": "taoism",
+   "title": "Taoism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Daoist Philosophy",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/daoismdaoist-philosophy/"
+    },
+    {
+     "title": "Daoism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/daoism/"
+    }
+   ]
+  },
+  {
+   "id": "confucianism",
+   "title": "Confucianism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Confucius",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+     "title": "Confucius",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/confucius/"
+    }
+   ]
+  },
+  {
+   "id": "yoruba-religion-and-ifa",
+   "title": "Yoruba religion and Ifá",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Ifa divination system",
+     "by": "ich.unesco.org",
+     "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+    },
+    {
+     "title": "Yoruba religion",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yoruba_religion"
+    }
+   ]
+  },
+  {
+   "id": "zoroastrianism",
+   "title": "Zoroastrianism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Zoroastrianism",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/zoroastrian/"
+    },
+    {
+     "title": "Zoroastrianism",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/religion/zoroastrianism"
+    }
+   ]
+  },
+  {
+   "id": "how-the-bible-was-put-together",
+   "title": "How the Bible was put together",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Bible",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/religion/bible"
+    },
+    {
+     "title": "Biblical canon",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Biblical_canon"
+    }
+   ]
+  },
+  {
+   "id": "the-dead-sea-scrolls",
+   "title": "The Dead Sea Scrolls",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Dead Sea Scrolls",
+     "by": "deadseascrolls.org.il",
+     "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction"
+    },
+    {
+     "title": "The Dead Sea Scrolls: Still Unscrolling",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/dead-sea-scrolls-still-unscrolling/"
+    }
+   ]
+  },
+  {
+   "id": "the-historical-jesus",
+   "title": "The historical Jesus",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Jesus Many Faces | From Jesus To Christ | FRONTLINE",
+     "by": "PBS",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/"
+    },
+    {
+     "title": "Was Jesus A Real Person: Facts, Historical Records",
+     "by": "History.com",
+     "url": "https://www.history.com/articles/was-jesus-real-historical-evidence"
+    }
+   ]
+  },
+  {
+   "id": "paul-the-apostle",
+   "title": "Paul the Apostle",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Paul's Mission And Letters | From Jesus To Christ - The First Christians | FRONTLINE",
+     "by": "PBS",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/first/missions.html"
+    },
+    {
+     "title": "Paul the Apostle",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+    }
+   ]
+  },
+  {
+   "id": "the-early-church",
+   "title": "The early church",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The First Christians | From Jesus To Christ - The First Christians | FRONTLINE",
+     "by": "PBS",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/first/"
+    },
+    {
+     "title": "Early Christianity",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Early_Christianity"
+    }
+   ]
+  },
+  {
+   "id": "the-council-of-nicaea",
+   "title": "The Council of Nicaea",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Council of Nicea",
+     "by": "christianhistoryinstitute.org",
+     "url": "https://christianhistoryinstitute.org/study/module/nicea"
+    },
+    {
+     "title": "First Council of Nicaea",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+    }
+   ]
+  },
+  {
+   "id": "the-trinity",
+   "title": "The Trinity",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Trinity",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/trinity/"
+    },
+    {
+     "title": "Trinity",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/trinity/"
+    }
+   ]
+  },
+  {
+   "id": "augustine-of-hippo",
+   "title": "Augustine of Hippo",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Augustine of Hippo",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+     "title": "Augustine",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/augustine/"
+    }
+   ]
+  },
+  {
+   "id": "martin-luther",
+   "title": "Martin Luther",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Martin Luther",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/luther/"
+    },
+    {
+     "title": "Martin Luther: 95 Theses",
+     "by": "History.com",
+     "url": "https://www.history.com/topics/reformation/martin-luther-and-the-95-theses"
+    }
+   ]
+  },
+  {
+   "id": "john-calvin-and-reformed-theology",
+   "title": "John Calvin and Reformed theology",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "John Calvin: The Religious Reformer Who Influenced Capitalism",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/john-calvin-religious-reformer-influenced-capitalism/"
+    },
+    {
+     "title": "John Calvin",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/John_Calvin"
+    }
+   ]
+  },
+  {
+   "id": "pentecostalism",
+   "title": "Pentecostalism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Spirit and Power – A 10-Country Survey of Pentecostals",
+     "by": "pewresearch.org",
+     "url": "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/"
+    },
+    {
+     "title": "BBC - Religions",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/christianity/subdivisions/pentecostal_1.shtml"
+    }
+   ]
+  },
+  {
+   "id": "christianity-in-africa",
+   "title": "Christianity in Africa",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Dictionary of African Christian Biography",
+     "by": "dacb.org",
+     "url": "https://dacb.org/"
+    },
+    {
+     "title": "Tolerance and Tension: Islam and Christianity in Sub-Saharan Africa",
+     "by": "pewresearch.org",
+     "url": "https://www.pewresearch.org/religion/2010/04/15/executive-summary-islam-and-christianity-in-sub-saharan-africa/"
+    }
+   ]
+  },
+  {
+   "id": "the-prophets-of-israel",
+   "title": "The prophets of Israel",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Nevi'im",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nevi'im"
+    },
+    {
+     "title": "Prophets in Judaism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Prophets_in_Judaism"
+    }
+   ]
+  },
+  {
+   "id": "the-psalms-as-poetry",
+   "title": "The Psalms as poetry",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Book of Psalms",
+     "by": "bibleproject.com",
+     "url": "https://bibleproject.com/guides/book-of-psalms/"
+    },
+    {
+     "title": "Psalms as the Ultimate Self-Help Tool",
+     "by": "myjewishlearning.com",
+     "url": "https://www.myjewishlearning.com/article/psalms/"
+    }
+   ]
+  },
+  {
+   "id": "the-parables-of-jesus",
+   "title": "The parables of Jesus",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Parable of the Good Samaritan",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Parable_of_the_Good_Samaritan"
+    },
+    {
+     "title": "Parables of Jesus",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Parables_of_Jesus"
+    }
+   ]
+  },
+  {
+   "id": "the-sermon-on-the-mount",
+   "title": "The Sermon on the Mount",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Beatitudes",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beatitudes"
+    },
+    {
+     "title": "Sermon on the Mount",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sermon_on_the_Mount"
+    }
+   ]
+  },
+  {
+   "id": "the-book-of-revelation",
+   "title": "The Book of Revelation",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Book Of Revelation | Apocalypse! FRONTLINE",
+     "by": "PBS",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/apocalypse/revelation/"
+    },
+    {
+     "title": "Book of Revelation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Revelation"
+    }
+   ]
+  },
+  {
+   "id": "the-life-of-muhammad",
+   "title": "The life of Muhammad",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Muhammad: Legacy of a Prophet",
+     "by": "PBS",
+     "url": "https://www.pbs.org/muhammad/"
+    },
+    {
+     "title": "Muhammad",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Muhammad"
+    }
+   ]
+  },
+  {
+   "id": "sunni-and-shia-islam",
+   "title": "Sunni and Shia Islam",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "BBC - Religions",
+     "by": "BBC",
+     "url": "https://www.bbc.co.uk/religion/religions/islam/subdivisions/sunnishia_1.shtml"
+    },
+    {
+     "title": "Islam's Sunni-Shia Divide, Explained",
+     "by": "History.com",
+     "url": "https://www.history.com/articles/sunni-shia-divide-islam-muslim"
+    }
+   ]
+  },
+  {
+   "id": "the-problem-of-evil",
+   "title": "The problem of evil",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Logical Problem of Evil",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/evil-log/"
+    },
+    {
+     "title": "The Problem of Evil",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/evil/"
+    }
+   ]
+  },
+  {
+   "id": "arguments-for-god-s-existence",
+   "title": "Arguments for God's existence",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Cosmological Argument",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+    },
+    {
+     "title": "Ontological Arguments",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+    }
+   ]
+  },
+  {
+   "id": "faith-and-science",
+   "title": "Faith and science",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Religion and Science",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/religion-science/"
+    },
+    {
+     "title": "Relationship between science and religion",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Relationship_between_science_and_religion"
+    }
+   ]
+  },
+  {
+   "id": "secularism",
+   "title": "Secularism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Being Christian in Western Europe",
+     "by": "pewresearch.org",
+     "url": "https://www.pewresearch.org/religion/2018/05/29/being-christian-in-western-europe/"
+    },
+    {
+     "title": "Secularism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Secularism"
+    }
+   ]
+  },
+  {
+   "id": "atheism-and-agnosticism",
+   "title": "Atheism and agnosticism",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Atheism and Agnosticism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+    },
+    {
+     "title": "Atheism",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/atheism/"
+    }
+   ]
+  },
+  {
+   "id": "c-s-lewis-and-mere-christianity",
+   "title": "C. S. Lewis and Mere Christianity",
+   "cat": "religion",
+   "videos": [],
+   "reads": [
+    {
+     "title": "C. S. Lewis",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/C._S._Lewis"
+    },
+    {
+     "title": "Mere Christianity",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mere_Christianity"
+    }
+   ]
+  },
+  {
+   "id": "the-big-bang",
+   "title": "The Big Bang",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Overview",
+     "by": "NASA",
+     "url": "https://science.nasa.gov/universe/overview/"
+    },
+    {
+     "title": "Big Bang",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Big_Bang"
+    }
+   ]
+  },
+  {
+   "id": "black-holes",
+   "title": "Black holes",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Black Holes",
+     "by": "NASA",
+     "url": "https://science.nasa.gov/universe/black-holes/"
+    },
+    {
+     "title": "Black hole",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Black_hole"
+    }
+   ]
+  },
+  {
+   "id": "einstein-s-relativity",
+   "title": "Einstein's relativity",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Einstein's Theory of General Relativity",
+     "by": "space.com",
+     "url": "https://www.space.com/17661-theory-general-relativity.html"
+    },
+    {
+     "title": "Absolute and Relational Space and Motion: Post-Newtonian Theories",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/spacetime-theories/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-mechanics",
+   "title": "Quantum mechanics",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Quantum Mechanics",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/qm/"
+    },
+    {
+     "title": "What Is Quantum Physics?",
+     "by": "scienceexchange.caltech.edu",
+     "url": "https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics"
+    }
+   ]
+  },
+  {
+   "id": "evolution-by-natural-selection",
+   "title": "Evolution by natural selection",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Evolution 101",
+     "by": "evolution.berkeley.edu",
+     "url": "https://evolution.berkeley.edu/evolution-101/"
+    },
+    {
+     "title": "Natural Selection",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/natural-selection/"
+    }
+   ]
+  },
+  {
+   "id": "dna-and-genetics",
+   "title": "DNA and genetics",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Deoxyribonucleic Acid (DNA) Fact Sheet",
+     "by": "genome.gov",
+     "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+    },
+    {
+     "title": "What is DNA?: MedlinePlus Genetics",
+     "by": "medlineplus.gov",
+     "url": "https://medlineplus.gov/genetics/understanding/basics/dna/"
+    }
+   ]
+  },
+  {
+   "id": "crispr-and-gene-editing",
+   "title": "CRISPR and gene editing",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What are genome editing and CRISPR-Cas9?: MedlinePlus Genetics",
+     "by": "medlineplus.gov",
+     "url": "https://medlineplus.gov/genetics/understanding/genomicresearch/genomeediting/"
+    },
+    {
+     "title": "Questions and Answers about CRISPR",
+     "by": "broadinstitute.org",
+     "url": "https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr"
+    }
+   ]
+  },
+  {
+   "id": "how-vaccines-work",
+   "title": "How vaccines work",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How do vaccines work?",
+     "by": "who.int",
+     "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work"
+    },
+    {
+     "title": "Vaccination",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/vaccination"
+    }
+   ]
+  },
+  {
+   "id": "the-human-microbiome",
+   "title": "The human microbiome",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Microbiome • The Nutrition Source",
+     "by": "nutritionsource.hsph.harvard.edu",
+     "url": "https://nutritionsource.hsph.harvard.edu/microbiome/"
+    },
+    {
+     "title": "Human microbiome",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Human_microbiome"
+    }
+   ]
+  },
+  {
+   "id": "climate-change",
+   "title": "Climate change",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Climate Change?",
+     "by": "NASA",
+     "url": "https://science.nasa.gov/climate-change/what-is-climate-change/"
+    },
+    {
+     "title": "What Is Climate Change?",
+     "by": "un.org",
+     "url": "https://www.un.org/en/climatechange/what-is-climate-change"
+    }
+   ]
+  },
+  {
+   "id": "plate-tectonics",
+   "title": "Plate tectonics",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Plate Tectonics",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/plate-tectonics/"
+    },
+    {
+     "title": "This Dynamic Earth--Contents [USGS]",
+     "by": "pubs.usgs.gov",
+     "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html"
+    }
+   ]
+  },
+  {
+   "id": "entropy-and-thermodynamics",
+   "title": "Entropy and thermodynamics",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Entropy? A Measure of Just How Little We Really Know.",
+     "by": "quantamagazine.org",
+     "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/"
+    },
+    {
+     "title": "Why the French Revolution’s “Rational” Calendar Wasn’t",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/why-the-french-revolutions-rational-calendar-wasnt/"
+    }
+   ]
+  },
+  {
+   "id": "dark-matter-and-dark-energy",
+   "title": "Dark matter and dark energy",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Dark Matter",
+     "by": "NASA",
+     "url": "https://science.nasa.gov/dark-matter/"
+    },
+    {
+     "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe",
+     "by": "NASA",
+     "url": "https://science.nasa.gov/dark-energy/"
+    }
+   ]
+  },
+  {
+   "id": "the-periodic-table",
+   "title": "The periodic table",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How Far Does the Periodic Table Go?",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/how-far-does-the-periodic-table-go/"
+    },
+    {
+     "title": "The Ever-Evolving Periodic Table of Elements",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/ever-evolving-periodic-table-elements/"
+    }
+   ]
+  },
+  {
+   "id": "nuclear-energy",
+   "title": "Nuclear energy",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Nuclear Energy",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/nuclear-energy"
+    },
+    {
+     "title": "NUCLEAR 101: How Does a Nuclear Reactor Work?",
+     "by": "energy.gov",
+     "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work"
+    }
+   ]
+  },
+  {
+   "id": "the-immune-system",
+   "title": "The immune system",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Your Immune System: What You Need To Know",
+     "by": "my.clevelandclinic.org",
+     "url": "https://my.clevelandclinic.org/health/body/21196-immune-system"
+    },
+    {
+     "title": "Immune system",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Immune_system"
+    }
+   ]
+  },
+  {
+   "id": "how-the-brain-works",
+   "title": "How the brain works",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Brain Basics: Know Your Brain",
+     "by": "ninds.nih.gov",
+     "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain"
+    },
+    {
+     "title": "Human brain",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Human_brain"
+    }
+   ]
+  },
+  {
+   "id": "mass-extinctions",
+   "title": "Mass extinctions",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "There have been five mass extinctions in Earth's history",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/mass-extinctions"
+    },
+    {
+     "title": "Mass Extinctions",
+     "by": "National Geographic",
+     "url": "https://education.nationalgeographic.org/resource/mass-extinctions/"
+    }
+   ]
+  },
+  {
+   "id": "the-search-for-alien-life",
+   "title": "The search for alien life",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Fermi Paradox",
+     "by": "waitbutwhy.com",
+     "url": "https://waitbutwhy.com/2014/05/fermi-paradox.html"
+    },
+    {
+     "title": "The Fermi Paradox",
+     "by": "seti.org",
+     "url": "https://www.seti.org/fermi-paradox-0"
+    }
+   ]
+  },
+  {
+   "id": "space-exploration",
+   "title": "Space exploration",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Space Exploration and Satellites",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/space-exploration-satellites"
+    },
+    {
+     "title": "NASA History",
+     "by": "nasa.gov",
+     "url": "https://www.nasa.gov/history/"
+    }
+   ]
+  },
+  {
+   "id": "the-scientific-method",
+   "title": "The scientific method",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Scientific Method",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/scientific-method/"
+    },
+    {
+     "title": "How science works",
+     "by": "undsci.berkeley.edu",
+     "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/"
+    }
+   ]
+  },
+  {
+   "id": "antibiotic-resistance",
+   "title": "Antibiotic resistance",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Antimicrobial resistance",
+     "by": "who.int",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+    },
+    {
+     "title": "Antibiotic usage in livestock per kilogram of meat",
+     "by": "Our World in Data",
+     "url": "https://ourworldindata.org/antibiotic-resistance-from-livestock"
+    }
+   ]
+  },
+  {
+   "id": "animal-intelligence",
+   "title": "Animal intelligence",
+   "cat": "science",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Animal Cognition",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/cognition-animal/"
+    },
+    {
+     "title": "Minds, Animal",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/animal-mind/"
+    }
+   ]
+  },
+  {
+   "id": "stoicism",
+   "title": "Stoicism",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Stoicism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+     "title": "What Is Stoicism? A Definition & 9 Stoic Exercises To Get You Started",
+     "by": "dailystoic.com",
+     "url": "https://dailystoic.com/what-is-stoicism-a-definition-3-stoic-exercises-to-get-you-started/"
+    }
+   ]
+  },
+  {
+   "id": "socrates-and-the-socratic-method",
+   "title": "Socrates and the Socratic method",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Socrates",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+     "title": "Socrates",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/socrates/"
+    }
+   ]
+  },
+  {
+   "id": "plato-s-allegory-of-the-cave",
+   "title": "Plato's allegory of the cave",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Plato: The Republic",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/republic/"
+    },
+    {
+     "title": "Plato’s Middle Period Metaphysics and Epistemology",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+    }
+   ]
+  },
+  {
+   "id": "aristotle-s-virtue-ethics",
+   "title": "Aristotle's virtue ethics",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Virtue Ethics",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+    },
+    {
+     "title": "Virtue Ethics",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/virtue/"
+    }
+   ]
+  },
+  {
+   "id": "existentialism",
+   "title": "Existentialism",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Existentialism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/existentialism/"
+    },
+    {
+     "title": "Existentialism",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/existent/"
+    }
+   ]
+  },
+  {
+   "id": "utilitarianism",
+   "title": "Utilitarianism",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Utilitarianism, Act and Rule",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/util-a-r/"
+    },
+    {
+     "title": "The History of Utilitarianism",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    }
+   ]
+  },
+  {
+   "id": "kant-and-the-categorical-imperative",
+   "title": "Kant and the categorical imperative",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Kant’s Moral Philosophy",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+     "title": "Kant, Immanuel: Metaphysics",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/kantmeta/"
+    }
+   ]
+  },
+  {
+   "id": "nietzsche",
+   "title": "Nietzsche",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Friedrich Nietzsche",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+     "title": "Nietzsche, Friedrich",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/nietzsch/"
+    }
+   ]
+  },
+  {
+   "id": "free-will-and-determinism",
+   "title": "Free will and determinism",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Free Will",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/freewill/"
+    },
+    {
+     "title": "Free Will",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/freewill/"
+    }
+   ]
+  },
+  {
+   "id": "descartes-and-doubt",
+   "title": "Descartes and doubt",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Descartes’ Epistemology",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    },
+    {
+     "title": "Descartes, Rene",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/descarte/"
+    }
+   ]
+  },
+  {
+   "id": "the-trolley-problem",
+   "title": "The trolley problem",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Doctrine of Double Effect",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/double-effect/"
+    },
+    {
+     "title": "Trolley problem",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trolley_problem"
+    }
+   ]
+  },
+  {
+   "id": "the-ship-of-theseus",
+   "title": "The ship of Theseus",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Identity Over Time",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/identity-time/"
+    },
+    {
+     "title": "Material Constitution",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/material-constitution/"
+    }
+   ]
+  },
+  {
+   "id": "ubuntu-philosophy",
+   "title": "Ubuntu philosophy",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Hunhu/Ubuntu in Traditional Southern African Thought",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/hunhu/"
+    },
+    {
+     "title": "Ubuntu philosophy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy"
+    }
+   ]
+  },
+  {
+   "id": "logical-fallacies",
+   "title": "Logical fallacies",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Fallacies",
+     "by": "Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/fallacy/"
+    },
+    {
+     "title": "Logical Fallacies: What They Are and How to Counter Them",
+     "by": "Effectiviology",
+     "url": "https://effectiviology.com/guide-to-logical-fallacies/"
+    }
+   ]
+  },
+  {
+   "id": "occam-s-razor-and-mental-models",
+   "title": "Occam's razor and mental models",
+   "cat": "philosophy",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Mental Models: The Best Way to Make Intelligent Decisions (~100 Models Explained)",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/mental-models/"
+    },
+    {
+     "title": "How to Use Occam’s Razor Without Getting Cut",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/occams-razor/"
+    }
+   ]
+  },
+  {
+   "id": "how-the-internet-works",
+   "title": "How the internet works",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How does the Internet work? - Learn web development",
+     "by": "developer.mozilla.org",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+    },
+    {
+     "title": "Internet",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Internet"
+    }
+   ]
+  },
+  {
+   "id": "how-gps-works",
+   "title": "How GPS works",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How GPS works",
+     "by": "ciechanow.ski",
+     "url": "https://ciechanow.ski/gps/"
+    },
+    {
+     "title": "Global Positioning System",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+    }
+   ]
+  },
+  {
+   "id": "why-we-have-time-zones",
+   "title": "Why we have time zones",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Why Do We Have Time Zones?",
+     "by": "timeanddate.com",
+     "url": "https://www.timeanddate.com/time/time-zones-history.html"
+    },
+    {
+     "title": "How America Got its Time Zones",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/how-america-got-its-time-zones/"
+    }
+   ]
+  },
+  {
+   "id": "the-history-of-coffee",
+   "title": "The history of coffee",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "History of coffee",
+     "by": "ncausa.org",
+     "url": "https://www.ncausa.org/About-Coffee/History-of-Coffee"
+    },
+    {
+     "title": "History of coffee",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee"
+    }
+   ]
+  },
+  {
+   "id": "why-we-have-leap-years",
+   "title": "Why we have leap years",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Science of Leap Year",
+     "by": "airandspace.si.edu",
+     "url": "https://airandspace.si.edu/stories/editorial/science-leap-year"
+    },
+    {
+     "title": "Leap year",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Leap_year"
+    }
+   ]
+  },
+  {
+   "id": "how-planes-fly",
+   "title": "How planes fly",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Airfoil",
+     "by": "ciechanow.ski",
+     "url": "https://ciechanow.ski/airfoil/"
+    },
+    {
+     "title": "What is Lift? | Glenn Research Center",
+     "by": "www1.grc.nasa.gov",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+    }
+   ]
+  },
+  {
+   "id": "the-rosetta-stone",
+   "title": "The Rosetta Stone",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Jean-François Champollion Deciphers the Rosetta Stone",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/jean-francois-champollion-deciphers-the-rosetta-stone/"
+    },
+    {
+     "title": "Rosetta Stone",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+    }
+   ]
+  },
+  {
+   "id": "the-library-of-alexandria",
+   "title": "The Library of Alexandria",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "History of Information",
+     "by": "historyofinformation.com",
+     "url": "https://www.historyofinformation.com/detail.php?id=12"
+    },
+    {
+     "title": "What really happened to the Library of Alexandria?",
+     "by": "ed.ted.com",
+     "url": "https://ed.ted.com/lessons/what-really-happened-to-the-library-of-alexandria-elizabeth-cox"
+    }
+   ]
+  },
+  {
+   "id": "the-antikythera-mechanism",
+   "title": "The Antikythera mechanism",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Antikythera wreck",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Antikythera_wreck"
+    },
+    {
+     "title": "Antikythera mechanism",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    }
+   ]
+  },
+  {
+   "id": "the-great-pyramid-s-construction",
+   "title": "The Great Pyramid's construction",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Who Built the Pyramids?",
+     "by": "PBS",
+     "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+    },
+    {
+     "title": "Construction of the Egyptian pyramids",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Construction_of_the_Egyptian_pyramids"
+    }
+   ]
+  },
+  {
+   "id": "roman-concrete",
+   "title": "Roman concrete",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Riddle solved: Why was Roman concrete so durable?",
+     "by": "news.mit.edu",
+     "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    },
+    {
+     "title": "Roman concrete",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_concrete"
+    }
+   ]
+  },
+  {
+   "id": "the-golden-ratio",
+   "title": "The golden ratio",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Golden Ratio",
+     "by": "mathsisfun.com",
+     "url": "https://www.mathsisfun.com/numbers/golden-ratio.html"
+    },
+    {
+     "title": "Myths of maths: The golden ratio",
+     "by": "plus.maths.org",
+     "url": "https://plus.maths.org/content/myths-maths-golden-ratio"
+    }
+   ]
+  },
+  {
+   "id": "prime-numbers",
+   "title": "Prime numbers",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Why do people find these big primes?",
+     "by": "t5k.org",
+     "url": "https://t5k.org/notes/faq/why.html"
+    },
+    {
+     "title": "Prime Numbers Chart and Calculator",
+     "by": "mathsisfun.com",
+     "url": "https://www.mathsisfun.com/prime_numbers.html"
+    }
+   ]
+  },
+  {
+   "id": "the-monty-hall-problem",
+   "title": "The Monty Hall problem",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Understanding the Monty Hall Problem",
+     "by": "betterexplained.com",
+     "url": "https://betterexplained.com/articles/understanding-the-monty-hall-problem/"
+    },
+    {
+     "title": "Monty Hall problem",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+    }
+   ]
+  },
+  {
+   "id": "cryptography-and-secret-codes",
+   "title": "Cryptography and secret codes",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Cryptography?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/cryptography"
+    },
+    {
+     "title": "Tales from the History of Cryptography",
+     "by": "JSTOR Daily",
+     "url": "https://daily.jstor.org/tales-history-cryptography/"
+    }
+   ]
+  },
+  {
+   "id": "the-history-of-zero",
+   "title": "The history of zero",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Zero",
+     "by": "mathshistory.st-andrews.ac.uk",
+     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+    },
+    {
+     "title": "What Is the Origin of Zero?",
+     "by": "scientificamerican.com",
+     "url": "https://www.scientificamerican.com/article/what-is-the-origin-of-zer/"
+    }
+   ]
+  },
+  {
+   "id": "how-music-affects-us",
+   "title": "How music affects us",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Why is music good for the brain?",
+     "by": "health.harvard.edu",
+     "url": "https://www.health.harvard.edu/blog/why-is-music-good-for-the-brain-2020100721062"
+    },
+    {
+     "title": "Psychology of music",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Psychology_of_music"
+    }
+   ]
+  },
+  {
+   "id": "the-psychology-of-colour",
+   "title": "The psychology of colour",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Color",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/color/"
+    },
+    {
+     "title": "Color psychology",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Color_psychology"
+    }
+   ]
+  },
+  {
+   "id": "the-olympic-games",
+   "title": "The Olympic Games",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Welcome to the Ancient Olympic Games",
+     "by": "olympics.com",
+     "url": "https://www.olympics.com/ioc/ancient-olympic-games"
+    },
+    {
+     "title": "Digital resources need care, too",
+     "by": "penn.museum",
+     "url": "https://www.penn.museum/sites/olympics/olympicorigins.shtml"
+    }
+   ]
+  },
+  {
+   "id": "the-shipping-container",
+   "title": "The shipping container",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The History of the Shipping Container",
+     "by": "freightos.com",
+     "url": "https://www.freightos.com/the-history-of-the-shipping-container/"
+    },
+    {
+     "title": "Containerization",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Containerization"
+    }
+   ]
+  },
+  {
+   "id": "the-tulip-mania",
+   "title": "The Tulip mania",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Tulip mania: the classic story of a Dutch financial bubble is mostly wrong",
+     "by": "theconversation.com",
+     "url": "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413"
+    },
+    {
+     "title": "Tulip mania",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tulip_mania"
+    }
+   ]
+  },
+  {
+   "id": "memory-palaces",
+   "title": "Memory palaces",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Art of memory",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Art_of_memory"
+    },
+    {
+     "title": "Method of loci",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Method_of_loci"
+    }
+   ]
+  },
+  {
+   "id": "the-butterfly-effect",
+   "title": "The butterfly effect",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Butterfly Effect: How Tiny Actions Unleash Global Consequences",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/the-butterfly-effect/"
+    },
+    {
+     "title": "Chaos",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/chaos/"
+    }
+   ]
+  },
+  {
+   "id": "afrobeat-and-fela-kuti",
+   "title": "Afrobeat and Fela Kuti",
+   "cat": "random",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Afrobeat and Fela Kuti",
+     "by": "felakuti.com",
+     "url": "https://felakuti.com/us/about"
+    },
+    {
+     "title": "Fela Kuti",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fela_Kuti"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-business-work",
+   "title": "What makes a business work",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Steve Blank What’s A Startup? First Principles.",
+     "by": "steveblank.com",
+     "url": "https://steveblank.com/2010/01/25/whats-a-startup-first-principles/"
+    },
+    {
+     "title": "Business Model Canvas",
+     "by": "strategyzer.com",
+     "url": "https://www.strategyzer.com/library/the-business-model-canvas"
+    }
+   ]
+  },
+  {
+   "id": "entrepreneurship",
+   "title": "Entrepreneurship",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How to Start a Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/start.html"
+    },
+    {
+     "title": "How to Get Startup Ideas",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupideas.html"
+    }
+   ]
+  },
+  {
+   "id": "the-lean-startup",
+   "title": "The lean startup",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Steve Blank Lean LaunchPad",
+     "by": "steveblank.com",
+     "url": "https://steveblank.com/category/lean-launchpad/"
+    },
+    {
+     "title": "Lean startup",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lean_startup"
+    }
+   ]
+  },
+  {
+   "id": "product-market-fit",
+   "title": "Product-market fit",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Pmarchive · The only thing that matters",
+     "by": "pmarchive.com",
+     "url": "https://pmarchive.com/guide_to_startups_part4.html"
+    },
+    {
+     "title": "Rahul Vohra Shares Superhuman's Product Market Fit Framework",
+     "by": "review.firstround.com",
+     "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/"
+    }
+   ]
+  },
+  {
+   "id": "value-propositions",
+   "title": "Value propositions",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Value Proposition Canvas",
+     "by": "strategyzer.com",
+     "url": "https://www.strategyzer.com/library/the-value-proposition-canvas"
+    },
+    {
+     "title": "Value proposition",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Value_proposition"
+    }
+   ]
+  },
+  {
+   "id": "competitive-advantage-and-moats",
+   "title": "Competitive advantage and moats",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Business Strategy - Institute For Strategy And Competitiveness",
+     "by": "isc.hbs.edu",
+     "url": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/default.aspx"
+    },
+    {
+     "title": "Luck Meets Perseverance: The Creation of IBM’s Competitive Advantage",
+     "by": "Farnam Street",
+     "url": "https://fs.blog/ibm-competitive-advantage/"
+    }
+   ]
+  },
+  {
+   "id": "porter-s-five-forces",
+   "title": "Porter's five forces",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Five Forces - Institute For Strategy And Competitiveness",
+     "by": "isc.hbs.edu",
+     "url": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx"
+    },
+    {
+     "title": "Porter's five forces analysis",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis"
+    }
+   ]
+  },
+  {
+   "id": "swot-analysis",
+   "title": "SWOT analysis",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "SWOT Analysis",
+     "by": "mindtools.com",
+     "url": "https://www.mindtools.com/amtbj63/swot-analysis"
+    },
+    {
+     "title": "SWOT Analysis: Examples and Templates [2026] • Asana",
+     "by": "asana.com",
+     "url": "https://asana.com/resources/swot-analysis"
+    }
+   ]
+  },
+  {
+   "id": "disruptive-innovation",
+   "title": "Disruptive innovation",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Disruptive Innovation Theory",
+     "by": "christenseninstitute.org",
+     "url": "https://www.christenseninstitute.org/theory/disruptive-innovation/"
+    },
+    {
+     "title": "Disruptive innovation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Disruptive_innovation"
+    }
+   ]
+  },
+  {
+   "id": "network-effects",
+   "title": "Network effects",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The Network Effects Manual: 16 Different Network Effects (and counting)",
+     "by": "nfx.com",
+     "url": "https://www.nfx.com/post/network-effects-manual"
+    },
+    {
+     "title": "Network effect",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Network_effect"
+    }
+   ]
+  },
+  {
+   "id": "economies-of-scale",
+   "title": "Economies of scale",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Mass production",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mass_production"
+    },
+    {
+     "title": "Economies of scale",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economies_of_scale"
+    }
+   ]
+  },
+  {
+   "id": "pricing-strategy",
+   "title": "Pricing strategy",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Camels and Rubber Duckies",
+     "by": "joelonsoftware.com",
+     "url": "https://www.joelonsoftware.com/2004/12/15/camels-and-rubber-duckies/"
+    },
+    {
+     "title": "Pricing strategy",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pricing_strategy"
+    }
+   ]
+  },
+  {
+   "id": "branding",
+   "title": "Branding",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "How To Build a Brand From Scratch (2027)",
+     "by": "shopify.com",
+     "url": "https://www.shopify.com/blog/how-to-build-a-brand"
+    },
+    {
+     "title": "Brand",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brand"
+    }
+   ]
+  },
+  {
+   "id": "marketing-fundamentals",
+   "title": "Marketing fundamentals",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Definitions of Marketing",
+     "by": "ama.org",
+     "url": "https://www.ama.org/the-definition-of-marketing-what-is-marketing/"
+    },
+    {
+     "title": "What is Marketing, and What's Its Purpose?",
+     "by": "blog.hubspot.com",
+     "url": "https://blog.hubspot.com/marketing/what-is-marketing"
+    }
+   ]
+  },
+  {
+   "id": "sales-and-the-art-of-selling",
+   "title": "Sales and the art of selling",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What is sales? Definition, process, roles, and strategies",
+     "by": "blog.hubspot.com",
+     "url": "https://blog.hubspot.com/sales/what-is-sales"
+    },
+    {
+     "title": "Startup pricing 101 : YC Startup Library",
+     "by": "ycombinator.com",
+     "url": "https://www.ycombinator.com/library/6h-how-to-get-your-first-customers"
+    }
+   ]
+  },
+  {
+   "id": "negotiation",
+   "title": "Negotiation",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Negotiation? Understanding the Seven Elements of Successful Negotiation",
+     "by": "pon.harvard.edu",
+     "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/what-is-negotiation/"
+    },
+    {
+     "title": "Negotiation",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Negotiation"
+    }
+   ]
+  },
+  {
+   "id": "reading-a-balance-sheet",
+   "title": "Reading a balance sheet",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "SEC.gov",
+     "by": "sec.gov",
+     "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide"
+    },
+    {
+     "title": "How to Read & Understand a Balance Sheet",
+     "by": "online.hbs.edu",
+     "url": "https://online.hbs.edu/blog/post/how-to-read-a-balance-sheet"
+    }
+   ]
+  },
+  {
+   "id": "cash-flow-and-profit",
+   "title": "Cash flow and profit",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Cash Flow vs. Profit: What's the Difference?",
+     "by": "online.hbs.edu",
+     "url": "https://online.hbs.edu/blog/post/cash-flow-vs-profit"
+    },
+    {
+     "title": "Cash flow",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cash_flow"
+    }
+   ]
+  },
+  {
+   "id": "unit-economics",
+   "title": "Unit economics",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters",
+     "by": "forentrepreneurs.com",
+     "url": "https://www.forentrepreneurs.com/saas-metrics-2/"
+    },
+    {
+     "title": "16 Startup Metrics",
+     "by": "a16z.com",
+     "url": "https://a16z.com/16-startup-metrics/"
+    }
+   ]
+  },
+  {
+   "id": "fundraising-and-venture-capital",
+   "title": "Fundraising and venture capital",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "A guide to seed fundraising : YC Startup Library",
+     "by": "ycombinator.com",
+     "url": "https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising"
+    },
+    {
+     "title": "How to Raise Money",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/fr.html"
+    }
+   ]
+  },
+  {
+   "id": "bootstrapping-a-business",
+   "title": "Bootstrapping a business",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "SaaS business model: How do SaaS businesses work?",
+     "by": "stripe.com",
+     "url": "https://stripe.com/guides/atlas/business-of-saas"
+    },
+    {
+     "title": "Bootstrapping",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bootstrapping"
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "title": "Leadership",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Leadership?",
+     "by": "ccl.org",
+     "url": "https://www.ccl.org/articles/leading-effectively-articles/what-is-leadership-a-definition/"
+    },
+    {
+     "title": "Leadership vs. Management: What’s the Difference?",
+     "by": "online.hbs.edu",
+     "url": "https://online.hbs.edu/blog/post/leadership-vs-management"
+    }
+   ]
+  },
+  {
+   "id": "building-a-company-culture",
+   "title": "Building a company culture",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Programming Your Culture",
+     "by": "a16z.com",
+     "url": "https://a16z.com/programming-your-culture/"
+    },
+    {
+     "title": "Building a Strong Organizational Culture",
+     "by": "shrm.org",
+     "url": "https://www.shrm.org/topics-tools/tools/toolkits/understanding-developing-organizational-culture"
+    }
+   ]
+  },
+  {
+   "id": "managing-people",
+   "title": "Managing people",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Peter Drucker",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Peter_Drucker"
+    },
+    {
+     "title": "Management",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Management"
+    }
+   ]
+  },
+  {
+   "id": "project-management",
+   "title": "Project management",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Best Project Management Tool for Project Execution",
+     "by": "atlassian.com",
+     "url": "https://www.atlassian.com/project-management"
+    },
+    {
+     "title": "Project management",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Project_management"
+    }
+   ]
+  },
+  {
+   "id": "supply-chains",
+   "title": "Supply chains",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "What Is Supply Chain Management?",
+     "by": "IBM",
+     "url": "https://www.ibm.com/think/topics/supply-chain-management"
+    },
+    {
+     "title": "Supply chain",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Supply_chain"
+    }
+   ]
+  },
+  {
+   "id": "franchising",
+   "title": "Franchising",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "A Consumer’s Guide to Buying a Franchise",
+     "by": "ftc.gov",
+     "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+    },
+    {
+     "title": "What is a Franchise",
+     "by": "franchise.org",
+     "url": "https://www.franchise.org/faqs/basics/what-is-a-franchise"
+    }
+   ]
+  },
+  {
+   "id": "corporate-governance",
+   "title": "Corporate governance",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Board of directors",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Board_of_directors"
+    },
+    {
+     "title": "Corporate governance",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Corporate_governance"
+    }
+   ]
+  },
+  {
+   "id": "why-businesses-fail",
+   "title": "Why businesses fail",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "The 18 Mistakes That Kill Startups",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupmistakes.html"
+    },
+    {
+     "title": "Business failure",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Business_failure"
+    }
+   ]
+  },
+  {
+   "id": "business-in-africa",
+   "title": "Business in Africa",
+   "cat": "business",
+   "videos": [],
+   "reads": [
+    {
+     "title": "Africa",
+     "by": "worldbank.org",
+     "url": "https://www.worldbank.org/en/region/afr/overview"
+    },
+    {
+     "title": "Economy of Africa",
+     "by": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Africa"
+    }
+   ]
+  }
+ ]
+}
