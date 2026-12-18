@@ -1,8 +1,375 @@
 # Topic | hand-picked articles, best first. Prefixes are expanded in pick.mjs.
+# Blogs
+Consciousness and automatic processes | https://practicalpie.com/automatic-processing-in-psychology/
+Social proof and peer pressure | https://nesslabs.com/social-proof
+Learned helplessness | https://nesslabs.com/overcoming-learned-helplessness
+Perception of reality | https://helpfulprofessor.com/perception-psychology-examples/
+The Dunning-Kruger effect | https://practicalpie.com/dunning-kruger-effect-definition-examples/
+The placebo effect | https://practicalpie.com/the-placebo-effect-examples-of-how-it-works-in-psychology/ ; https://helpfulprofessor.com/placebo-effect-examples/
+Flow state | https://practicalpie.com/flow-optimal-experience-in-psychology/
+Loss aversion | https://practicalpie.com/daniel-kahneman/
+The Milgram experiment | https://practicalpie.com/the-milgram-experiment/
+Why we dream | https://practicalpie.com/why-do-we-dream/
+Psychology of money | https://collabfund.com/blog/the-psychology-of-money/ ; https://collabfund.com/blog/the-art-and-science-of-spending-money/
+Grief | https://practicalpie.com/stages-of-grief/ ; https://www.themarginalian.org/tag/grief/
+Micro and macroeconomics | https://www.economicshelp.org/blog/6796/economics/difference-between-microeconomics-and-macroeconomics/ ; https://www.economicshelp.org/blog/141461/economics/branches-of-economics/
+Supply and demand | https://www.economicshelp.org/blog/167122/economics/
+Inflation and deflation | https://www.economicshelp.org/blog/315/inflation/inflation-advantages-and-disadvantages/ ; https://www.economicshelp.org/blog/978/economics/definition-of-deflation/
+Interest rates and opportunity cost | https://www.economicshelp.org/blog/2177/economics/opportunity-cost-definition/ ; https://www.economicshelp.org/blog/102/interest-rates/effect-of-interest-rates-on-savers-and-economy/
+Market structures | https://www.economicshelp.org/microessays/markets/ ; https://www.feedough.com/perfect-competition-definition-characteristics/
+Fiscal and monetary policy | https://www.economicshelp.org/blog/1850/economics/difference-between-monetary-and-fiscal-policy/ ; https://www.economicshelp.org/blog/2253/economics/monetary-policy-vs-fiscal-policy/
+GDP and economic growth | https://www.economicshelp.org/macroeconomics/economic-growth/
+Recessions and economic cycles | https://www.economicshelp.org/macroeconomics/economic-growth/cause-recession2/ ; https://www.economicshelp.org/blog/386/economics/causes-of-business-cycle/
+Income inequality | https://www.economicshelp.org/blog/3586/economics/pros-and-cons-of-inequality/
+The global economy | https://www.economicshelp.org/blog/401/trade/what-caused-globalization/
+Comparative economic systems | https://www.economicshelp.org/blog/glossary/capitalism-v-socialism/ ; https://www.economicshelp.org/blog/glossary/mixed-economy/
+Classical and Keynesian economics | https://www.economicshelp.org/keynesian-vs-classical-models-and-policies/ ; https://www.economicshelp.org/blog/6801/economics/keynesian-economics/
+Purchasing power | https://www.economicshelp.org/blog/1000/economics/purchasing-power-parity-ppp-for-exchange-rates/ ; https://www.economicshelp.org/blog/6328/economics/gdp-at-ppp-compared-to-gdp-in-us/
+Labor economics | https://www.economicshelp.org/blog/1737/economics/what-determines-pay/ ; https://www.economicshelp.org/blog/5563/economics/how-much-bargaining-power-do-workers-have/
+International monetary systems | https://www.economicshelp.org/blog/219798/economics/gold-standard-explained/
+The informal economy | https://www.wiego.org/blog/ ; https://helpfulprofessor.com/traditional-economy-examples/
+Consumer behavior | https://www.feedough.com/what-is-consumer-behaviour-ultimate-guide/ ; https://www.feedough.com/customer-vs-consumer-difference/
+Scarcity | https://helpfulprofessor.com/scarcity-examples/
+How central banks work | https://economicsmadeplain.com/central-banking-explained/ ; https://www.econlearn.org/blog/how-central-banks-work
+Creative destruction | https://www.economicshelp.org/blog/20255/economics/creative-destruction/ ; https://www.economicshelp.org/blog/184/concepts/cannibalise-and-creative-destruction/
+Mesopotamia | https://worldhistoryedu.com/timeline-of-ancient-mesopotamia/
+The Byzantine Empire | https://historyguild.org/the-late-byzantine-empire/
+The Ottoman Empire | https://historyguild.org/the-ottoman-empire/
+The Mongol Empire | https://www.historyhit.com/the-rise-and-fall-of-the-mongol-empire/ ; https://historyguild.org/the-mongol-empire/
+The Persian Empire | https://historyguild.org/the-persian-empire/
+The Gupta Empire | https://historyguild.org/the-gupta-empire/ ; https://www.studentsofhistory.com/the-gupta-empire ; https://theitihasa.com/articles/gupta-empire
+The Han dynasty | https://historyguild.org/the-han-dynasty/
+The Maya civilization | https://worldhistoryedu.com/maya-civilization-timeline/
+The Protestant Reformation | https://historyguild.org/protestantism/
+The transatlantic slave trade | https://worldhistoryedu.com/transatlantic-slave-trade/ ; https://worldhistoryedu.com/history-of-goree-island-and-the-role-it-played-in-the-transatlantic-slave-trade/
+The Meiji Restoration | https://worldhistoryedu.com/meiji-restoration-the-bloodless-revolution-that-restored-the-japanese-emperor/ ; https://historyguild.org/from-the-edo-period-to-meiji-restoration-in-japan/
+The unification of Germany | https://www.historyhit.com/1871-unification-germany/ ; https://historyguild.org/german-unification/
+The history of world trade | https://www.historyhit.com/gaming/the-history-of-trade-and-bartering-that-parallels-fallouts-bottle-caps/
+The Roman Republic | https://historyguild.org/the-roman-republic/
+The fall of Rome | https://worldhistoryedu.com/major-causes-of-the-fall-of-the-roman-empire/
+The Inca Empire | https://about-history.com/the-history-of-the-incas-and-their-empire/
+The Black Death | https://worldhistoryedu.com/the-black-death-questions-answers/
+The partition of India | https://www.historyhit.com/why-did-the-partition-of-india-happen/ ; https://worldhistoryedu.com/partition-india-history-causes-effects-facts/
+African independence movements | https://blackpast.org/global-african-history/1959-patrice-lumumba-african-unity-and-national-independence/
+Political geography | https://www.geographyrealm.com/rivers-as-borders/ ; https://www.geographyrealm.com/sub-branches-human-geography/
+Nation-states and sovereignty | https://warontherocks.com/the-illusion-of-sovereignty-how-international-law-and-big-tech-are-eroding-the-state/
+Geopolitical power | https://warontherocks.com/geopolitical-probing-and-american-power/
+The UN, WTO and IMF | https://www.economicshelp.org/blog/219746/economics/advantages-and-disadvantages-of-wto/
+International trade | https://www.economicshelp.org/trade2/benefits_free_trade/
+Soft power and hard power | https://helpfulprofessor.com/hard-power-vs-soft-power/
+Military alliances | https://warontherocks.com/entrapment-entanglement-and-the-debate-about-u-s-alliances/
+Territorial disputes | https://warontherocks.com/this-land-is-no-longer-your-land-a-primer-on-territorial-disputes/
+Shifts in global power | https://warontherocks.com/multipolarity-what-is-it-good-for/
+Borders and sea routes | https://geopoliticalfutures.com/command-of-the-sea/
+Strategic chokepoints | https://geopoliticalfutures.com/on-the-suez-canal-and-chokepoints/
+Regional hegemony | https://warontherocks.com/chinese-regional-hegemony-in-slow-motion/
+The Global South | https://geopoliticalfutures.com/make-some-room-for-the-global-south/
+Multilateralism | https://warontherocks.com/g20-summit-outcomes-multilateralism-survives/
+Refugees | https://www.geographyrealm.com/climate-refugees/
+Economic interdependence | https://helpfulprofessor.com/economic-globalization-examples-pros-cons/
+Semiconductors and chip wars | https://warontherocks.com/the-chip-wars-of-the-21st-century/
+Political ideologies | https://helpfulprofessor.com/examples-of-ideologies/
+Institutions and separation of powers | https://helpfulprofessor.com/separation-of-powers-examples/
+Legislative, executive and judicial branches | https://helpfulprofessor.com/checks-and-balances-examples/
+Public policy | https://helpfulprofessor.com/public-policy-examples/
+Political economy | https://1000wordphilosophy.com/2022/11/04/marx-theory-of-history/ ; https://helpfulprofessor.com/historical-lenses/
+Political representation | https://worldhistoryedu.com/constitution-of-the-roman-republic/
+Federal and unitary states | https://helpfulprofessor.com/dual-federalism-examples/
+Polarization | https://helpfulprofessor.com/group-polarization-examples/
+Bureaucracy | https://helpfulprofessor.com/bureaucracy-examples/
+Political legitimacy | https://1000wordphilosophy.com/2018/10/03/social-contract-theory/
+Civil disobedience | https://1000wordphilosophy.com/2025/04/10/civil-disobedience/
+Decentralization | https://www.cipe.org/blog/2022/05/11/primer-on-decentralization/ ; https://diamond-democracy.stanford.edu/speaking/speeches/why-decentralize-power-democracy ; https://capital-strategic-solutions.com/2025/04/the-advantages-and-disadvantages-of-decentralized-local-government-administration/
+Accountability | https://helpfulprofessor.com/accountability-examples/
+Propaganda and public opinion | https://fs.blog/illusory-truth-effect/
+Socialism and communism | https://1000wordphilosophy.com/2019/09/17/defining-capitalism-and-socialism/
+Anarchism | https://helpfulprofessor.com/anarchy-examples/
+Misinformation and fake news | https://fs.blog/illusory-truth-effect/ ; https://helpfulprofessor.com/misinformation-effect-examples/
+Sociolinguistics | https://literariness.org/2020/11/07/sociolinguistics/
+Psycholinguistics | https://www.cambridge.org/core/blog/2026/06/22/when-words-meet-the-mind-what-exactly-is-psycholinguistics/ ; https://literariness.org/2017/10/30/psycholinguistics-an-essay/
+Postcolonial literature | https://literariness.org/2019/03/08/postcolonial-novels-and-novelists/
+Literary criticism | https://literariness.org/2020/12/11/romantic-literary-criticism/
+Semantics | https://helpfulprofessor.com/semantics-examples/
+Pragmatics | https://helpfulprofessor.com/pragmatics-examples/
+Code-switching | https://helpfulprofessor.com/code-switching/
+Media and communication | https://helpfulprofessor.com/mass-communications-theories-list/ ; https://helpfulprofessor.com/types-of-communication/
+Modern poetry | https://literariness.org/2025/06/23/modernism-and-poetry/
+Chinua Achebe and Things Fall Apart | https://literariness.org/2019/03/24/analysis-of-chinua-achebes-novels/ ; https://interestingliterature.com/2024/12/things-fall-apart-centre-cannot-hold-meaning/
+The origins of writing | https://worldhistoryedu.com/cuneiform-writing-history-meaning-evolution-facts/ ; https://www.historyhit.com/how-the-phoenician-alphabet-revolutionised-language/
+Magical realism | https://bookriot.com/encanto-and-magical-realism/ ; https://literariness.org/2020/09/24/analysis-of-marquezs-one-hundred-years-of-solitude/ ; https://literariness.org/2017/10/24/postcolonial-magical-realism/
+Endangered languages | https://languagemagazine.com/one-world-many-voices-endangered-languages-and-cultural-heritage/
+The Turing test | http://lacker.io/ai/2020/07/06/giving-gpt-3-a-turing-test.html
+AlphaGo and game-playing AI | https://go-kifu.com/blog/alphago-move-37 ; https://deepmind.google/blog/10-years-of-alphago/
+AI alignment | https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/ ; https://ai-tldr.dev/learn/evaluation-safety/alignment-safety/what-is-ai-alignment/
+Interpretability and the black box | https://www.anthropic.com/research/tracing-thoughts-language-model ; https://learnmechinterp.com/topics/what-is-mech-interp/
+AI and jobs | https://slatestarcodex.com/2018/02/19/technological-unemployment-much-more-than-you-wanted-to-know/ ; https://www.economicshelp.org/blog/6717/economics/the-luddite-fallacy/
+Judaism | https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/origins-of-judaism/
+Sikhism | https://bhaktilipi.in/what-is-sikhism-simple-meaning-beginners/
+The Ifá odù system | https://worldhistoryedu.com/12-most-popular-yoruba-gods-and-goddesses/
+How the Bible was put together | https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/when-was-the-bible-written/
+The Council of Nicaea | https://worldhistoryedu.com/first-council-of-nicaea/
+John Calvin and Reformed theology | https://worldhistoryedu.com/john-calvin/
+The prophets of Israel | https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/who-was-isaiah/ ; https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/minor-prophets-bible-amos/
+The human microbiome | https://earthsky.org/human-world/meet-the-microbiome-learning-to-love-your-inner-cooties/
+Ubuntu philosophy | https://1000wordphilosophy.com/2019/09/08/the-african-ethic-of-ubuntu/
+The Antikythera mechanism | https://worldhistoryedu.com/origin-story-of-the-antikythera-mechanism-and-what-it-predicted/ ; https://www.themarginalian.org/2012/01/12/decoding-the-heavens/
+Roman concrete | https://www.historyhit.com/innovations-of-roman-architecture/
+The art of memory and the method of loci | https://fs.blog/memory-palace/ ; https://helpfulprofessor.com/method-of-loci-examples/ ; https://practicalpie.com/memory-palace/
+Disruptive innovation | https://www.feedough.com/disruptive-innovation/
+Network effects | https://www.feedough.com/network-effect/
+Pricing strategy | https://www.feedough.com/the-10-types-of-pricing-strategies/
+Negotiation | https://businessbookclub.substack.com/p/free-book-summary-getting-to-yes ; https://interviewing.io/blog/sabotage-salary-negotiation-before-even-start
+Why businesses fail | https://www.feedough.com/startup-failure-rate-how-many-startups-fail/
+Business in Africa | https://techpoint.africa/insight/old-narratives-shaping-african-tech/ ; https://founderssmith.com/blog/startup-myths-that-seriously-need-to-die-especially-for-african-founders/
+Information processing | https://practicalpie.com/information-processing-theory/
+Memory and attention | https://nesslabs.com/memory-bias ; https://nesslabs.com/improve-memory
+Conformity and groupthink | https://practicalpie.com/asch-line-study/
+Attribution and attachment | https://practicalpie.com/attachment-styles-theory/
+Social conditioning | https://practicalpie.com/social-learning-theory/
+Personality | https://practicalpie.com/overview-of-personality-theories/
+Behavioral and social psychology | https://helpfulprofessor.com/concepts-in-social-psychology/
+Social influence | https://helpfulprofessor.com/social-influence-theory/
+Intrinsic and extrinsic motivation | https://nesslabs.com/science-of-motivation
+Classical conditioning | https://practicalpie.com/classical-conditioning/
+Operant conditioning | https://practicalpie.com/operant-conditioning/
+Freud and the unconscious | https://practicalpie.com/sigmund-freud/
+The Mali Empire and Mansa Musa | https://worldhistoryedu.com/major-facts-and-accomplishments-of-mansa-musa-the-richest-man-to-ever-live/
+The Inca Empire | https://historyguild.org/the-inca/
+African independence movements | https://worldhistoryedu.com/overview-of-african-independence-and-the-first-presidents/ ; https://worldhistoryedu.com/african-countries-that-had-the-bloodiest-path-to-independence/
+The Mongol Empire | https://historyguild.org/the-mongol-empire/ ; https://worldhistoryedu.com/the-rise-and-fall-of-the-mongol-empire/
+The unification of Germany | https://historyguild.org/german-unification/ ; https://about-history.com/the-birth-of-german-unification/
+Diplomacy and foreign policy | https://www.diplomacy.edu/ufaq/what-is-diplomacy/
+Natural resources and energy | https://warontherocks.com/new-winners-new-losers-toward-a-new-energy-security/
+Economic sanctions | https://warontherocks.com/how-china-uses-economic-sanctions/
+Nuclear deterrence | https://warontherocks.com/michael-quinlan-was-right-the-enduring-relevance-of-nuclear-deterrence/
+International law | https://warontherocks.com/outlawing-war-did-it-work-better-than-we-thought/
+The African Union and ECOWAS | https://worldhistoryedu.com/overview-of-african-independence-and-the-first-presidents/
+Water conflicts | https://warontherocks.com/key-areas-where-water-scarcity-intensifies-risks-of-conflict/
+Constitutional law | https://worldhistoryedu.com/magna-carta-history-importance-and-facts/
+Electoral systems | https://worldhistoryedu.com/how-does-the-electoral-college-work/
+Civil liberties and human rights | https://helpfulprofessor.com/civil-liberties-examples/
+Judicial review | https://worldhistoryedu.com/10-landmark-u-s-supreme-court-decisions/
+The social contract | https://1000wordphilosophy.com/2018/10/03/social-contract-theory/
+Machiavelli and The Prince | https://worldhistoryedu.com/niccolo-machiavelli-biography-major-works-facts-accomplishments/
+Hannah Arendt and totalitarianism | https://1000wordphilosophy.com/2018/08/17/hannah-arendts-political-thought/
+Nonviolent resistance | https://worldhistoryedu.com/mahatma-gandhi-12-important-achievements/
+Linguistics | https://literariness.org/2018/11/21/introduction-to-linguistics/
+Shakespeare | https://interestingliterature.com/2014/04/five-fascinating-facts-about-shakespeare/
+Islam: beliefs and practice | https://worldhistoryedu.com/history-of-islam-how-and-when-did-islam-begin/
+Hinduism | https://worldhistoryedu.com/the-tridevi-of-hinduism/
+Buddhism | https://1000wordphilosophy.com/2023/02/25/no-self/
+Taoism | https://1000wordphilosophy.com/2019/06/03/wu-wei-acting-without-desire/
+Zoroastrianism | https://worldhistoryedu.com/zoroastrianism-history-definition-founder-beliefs/
+The historical Jesus | https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/did-jesus-exist/
+Augustine of Hippo | https://worldhistoryedu.com/saint-augustine-of-hippo-life-intellectual-and-spiritual-development/
+Christianity in Africa | https://worldhistoryedu.com/historical-origin-of-the-coptic-orthodox-church/
+The problem of evil | https://1000wordphilosophy.com/2014/04/07/the-problem-of-evil/
+Arguments for God's existence | https://1000wordphilosophy.com/2021/11/14/cosmological-arguments/
+Einstein's relativity | https://earthsky.org/human-world/may-29-1919-solar-eclipse-einstein-relativity/
+Quantum mechanics | https://earthsky.org/human-world/standard-model-of-particle-physics/
+Animal intelligence | https://earthsky.org/earth/crows-lifeform-of-the-week/
+Free will and determinism | https://1000wordphilosophy.com/2014/06/02/free-will-and-moral-responsibility/
+The ship of Theseus | https://1000wordphilosophy.com/2026/10/06/ship-of-theseus/
+Competitive advantage and moats | https://www.feedough.com/competitive-advantage-definition-types-examples/
+Corruption and governance | https://helpfulprofessor.com/legitimate-power-examples/
+Language acquisition | https://www.babbel.com/en/magazine/how-do-babies-learn-language
+AI and jobs | https://www.feedough.com/will-ai-replace-human-jobs/
+Grief | https://www.scientificamerican.com/article/grief-is-a-form-of-learning/
+Psycholinguistics | https://learn.socratica.com/en/topic/linguistics/psycholinguistics/cognitive-processes
+The 2008 financial crisis | https://www.economicshelp.org/blog/7501/economics/the-great-recession/
+Economic development | https://www.economicshelp.org/blog/145647/economics/global-inequality/
+Reading a balance sheet | https://online.hbs.edu/blog/post/how-to-read-a-balance-sheet
+# Blogs for the less common topics
+Leibniz's characteristica universalis | https://blog.apiad.net/p/origins-cs-1 ; https://blog.stephenwolfram.com/2013/05/dropping-in-on-gottfried-leibniz/ ; https://medium.com/brain-labs/leibnizs-dream-368d66a5123d
+Ramon Llull's Ars Magna | https://publicdomainreview.org/essay/let-us-calculate-leibniz-llull-and-the-computational-imagination ; https://dangerousminds.net/comments/the_13th_century_thinking_machine_of_ramon_llull/ ; https://nautil.us/the-perpetual-quest-for-a-truth-machine-702659
+Giordano Bruno's memory wheels | https://artofmemory.com/blog/giordano-brunos-memory-system/ ; https://medium.com/the-art-of-memory-review/the-wheel-and-the-serpent-the-cyclic-system-of-giordano-brunos-mnemonic-agents-bbbcf0d77452 ; https://borntobefree.net/2025/11/10/the-art-of-memory-and-cognitive-magic-giordano-brunos-revolutionary-system/
+Commonplace books | https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/ ; https://fs.blog/networked-knowledge-and-combinatorial-creativity/ ; https://blog.lascarpublishing.com/the-commonplace-book-a-400-year-old-system-for-keeping-what-you-learn/
+Luhmann's Zettelkasten | https://zettelkasten.de/introduction/ ; https://blog.viktomas.com/posts/slip-box/
+The trivium and quadrivium | https://classicalliberalarts.com/blog/seven-liberal-arts/ ; https://veritaspress.com/blog/the-seven-liberal-arts-and-classical-education ; https://scholarstudy.substack.com/p/the-liberal-arts-what-the-seven-classical
+Progymnasmata | https://www.classicaleducation.org.au/blog/progymnasmata-the-art-of-rhetoric ; https://stgb.substack.com/p/progymnasmata-refutation-and-confirmation ; https://modernclassicalrhetoric.weebly.com/progymnasmata.html
+Medieval disputatio | https://blog.cltexam.com/medieval-disputation-assessments-that-preserve-civilization/ ; https://foundhistory.substack.com/p/inefficient-by-design-how-medieval
+The Socratic elenchus | https://antigonejournal.com/2022/01/socrates-being-refuted/ ; http://www.garlikov.com/Soc_Meth.html ; https://fs.blog/socrates-search-for-wisdom/
+Aristotle's Topics | https://argumentree.com/blog/aristotle-topics/ ; https://iep.utm.edu/aristotle-logic/ ; https://plato.stanford.edu/entries/aristotle-logic/
+Stoic logic | https://iep.utm.edu/chrysippus/ ; https://plato.stanford.edu/entries/logic-ancient/
+Mohist logic | https://argumentree.com/blog/chinese-mohist-argumentation/ ; https://1000wordphilosophy.com/2022/08/01/the-ethics-of-mozi/
+Nyāya epistemology | https://worthypatterns.substack.com/p/indian-epistemology-part-1 ; https://eternalraga.com/en/eternal-gyan/philosophy-darshana/nyaya-logic ; https://iep.utm.edu/nyaya/
+The Buddhist catuṣkoṭi | https://aeon.co/essays/the-logic-of-buddhist-philosophy-goes-beyond-simple-truth ; https://buddhistuniversity.net/content/articles/logic-of-catuskoti_priest-graham ; https://iep.utm.edu/nagarjuna/
+Jain syādvāda | https://dharmadaily.in/articles/anekantavada-many-sidedness/ ; https://mydhyana.in/concept/anekantavada-syadvada-many-sided-truth ; https://thejainreligion.in/philosophy/anekantavada
+The Feynman technique | https://fs.blog/feynman-learning-technique/ ; https://nesslabs.com/feynman-technique ; https://fs.blog/mental-tools-richard-feynman/
+Spaced repetition | https://nesslabs.com/spaced-repetition ; https://borretti.me/article/effective-spaced-repetition ; https://ncase.me/remember/
+Interleaving | https://effectiviology.com/interleaving/ ; https://nesslabs.com/interleaving
+The mnemonic major system | https://artofmemory.com/blog/major-system/ ; https://www.magneticmemorymethod.com/major-system/ ; https://cosmicteapot.net/2021/04/19/how-to-remember-numbers-the-major-system/
+The pegword system | https://www.keytostudy.com/what-is-the-pegword-method-how-can-i-use-it/ ; https://helpfulprofessor.com/peg-word-system/ ; https://this.deakin.edu.au/study/hang-your-study-notes-on-the-peg-word-memory-aid/
+Speed reading myths | https://www.scotthyoung.com/blog/2015/01/19/speed-reading-redo/ ; https://daily.jstor.org/speed-reading-comprehension/ ; https://skeptoid.com/episodes/4229
+Lectio divina | https://www.soulshepherding.org/lectio-divina-guides/ ; https://www.thebibleseminary.edu/post/how-to-practice-lectio-divina ; https://georginaowino.com/lectio-divina-steps/
+Talmudic study (chavruta) | https://www.ancientjewreview.com/read/2019/8/7/chavruta-and-the-culture-of-partnered-learning ; https://www.myjewishlearning.com/article/havruta-learning-in-pairs/ ; https://www.chabadoflamorinda.com/learn/chavruta-learning-partner
+Scholasticism | https://philosophyme.co/schools/scholasticism/ ; https://www.philosophos.org/medieval-philosophy-scholasticism ; https://heterodoxology.com/2016/02/24/the-scholastic-imagination/
+Exchequer tally sticks | https://blog.habsi.net/tally-sticks-how-notched-hazel-rods-ran-medieval-england-s-money-and-accidentally-burned-down-parliament/ ; https://addiator.blogspot.com/2011/05/tally-sticks-and-burning-of-parliament.html ; https://www.core77.com/posts/67600/A-Medieval-British-Anti-Counterfeiting-System-Split-Tally-Sticks
+Hawala banking | https://priceonomics.com/hawala-the-working-mans-bitcoin/ ; https://faisalkhan.com/resources/magazine/international-finance-cross-border-payments/hawala-money-transfer-system ; https://remitroutes.com/what-is/hawala
+Double-entry bookkeeping (Pacioli) | https://www.medievalists.net/2010/12/luca-pacioli-the-father-of-accounting-education/ ; https://matheusportela.com/double-entry-bookkeeping-as-a-directed-graph
+Cybernetics | https://balticworlds.com/the-cybernetics-scare-and-the-origins-of-the-internet/ ; https://medium.com/@bellmar/a-software-engineers-guide-to-cybernetics-d57c7def1453 ; https://www.muslimheritage.com/al-jazari-cybernetics-robotics/
+Ashby's law of requisite variety | https://conikeec.substack.com/p/ashbys-law-of-requisite-variety ; https://marcusguest.medium.com/ashbys-law-of-requisite-variety-e9f1dc0c769b ; http://pespmc1.vub.ac.be/REQVAR.html
+Stafford Beer's Viable System Model | https://jessitron.com/2022/08/28/the-viable-systems-model-and-where-my-team-fits/ ; https://systemsplease.substack.com/p/your-problems-were-solved-in-1972 ; https://blog.block.science/applying-stafford-beers-viable-system-model-to-decentralized-organization/
+Project Cybersyn | https://99percentinvisible.org/episode/project-cybersyn/ ; https://www.damninteresting.com/nineteen-seventy-three/
+General systems theory | https://helpfulprofessor.com/systems-theory/ ; https://systemsthinkingalliance.org/glossary/gst/ ; https://www.panarchy.org/vonbertalanffy/systems.1968.html
+Second-order cybernetics | https://professorsynapse.substack.com/p/5-the-cybernetics-of-the-observer ; https://publish.obsidian.md/systemicwiki/Concepts/Second-order+cybernetics
+Cellular automata | https://www.johndcook.com/blog/2021/05/03/self-reproducing-cellular-automata/ ; https://natureofcode.com/cellular-automata/ ; https://www.johndcook.com/blog/2017/09/25/cellular-automata-with-random-initial-conditions/
+Conway's Game of Life | https://3quarksdaily.com/3quarksdaily/2026/07/conways-game-of-life-the-universe-and-everything.html ; https://plus.maths.org/games-life-and-game-life ; https://lcamtuf.substack.com/p/conways-game-of-life-in-real-life
+Emergence | https://www.christopherroosen.com/blog/2023/6/13/emergence-myth-of-the-ant-queen ; https://www.mindmax.me/mental-models/systems-thinking/emergence/
+Stigmergy | https://aethermug.com/posts/human-stigmergy ; https://ubiquity.acm.org/blog/why-cant-programmers-be-more-like-ants-or-a-lesson-in-stigmergy/ ; https://languagehat.com/stigmergy/
+Swarm intelligence | https://medium.com/@ayesha.siddiqa2197/the-science-of-swarms-how-insects-birds-and-robots-cooperate-in-large-groups-df4b404d7b68 ; https://mindhive.ai/uk/blog/swarm-intelligence-business-guide ; https://viso.ai/deep-learning/swarm-intelligence-the-intersection-of-nature-and-ai/
+Mechanism design | https://marginalrevolution.com/marginalrevolution/2007/10/what-is-mechani.html ; https://jeremykun.com/2012/10/27/mechanism-design/
+Schelling points | https://interconnected.org/home/2025/03/07/schelling ; https://www.lesswrong.com/posts/yJfBzcDL9fBHJfZ6P/nash-equilibria-and-schelling-points ; https://nav.al/schelling-point
+Axelrod's prisoner's dilemma tournaments | https://ncase.me/trust/ ; https://1000wordphilosophy.com/2014/04/24/the-prisoners-dilemma/ ; https://fs.blog/mental-model-prisoners-dilemma/
+Tragedy of the commons and Ostrom | https://www.onthecommons.org/magazine/elinor-ostroms-8-principles-managing-commmons ; https://aeon.co/essays/the-tragedy-of-the-commons-is-a-false-and-dangerous-myth ; https://fs.blog/tragedy-of-the-commons/
+Heron's automata | https://www.aquincum.hu/en/blog/alexandriai-heron-ii/ ; https://www.historyisnowmagazine.com/blog/2024/10/8/hero-of-alexandria-the-father-of-automation ; https://novoscriptorium.com/2019/07/12/heron-of-alexandria-c-10-85-ad-an-experimental-scientist-and-inventor-of-steam-turbines-wind-powered-machines-automatic-vending-machines/
+Al-Jazari's machines | https://www.medievalists.net/2025/07/a-medieval-clock-like-no-other-inside-al-jazaris-mechanical-marvel/ ; https://muslimheritage.com/al-jazari-legacy/
+The Jacquard loom | https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom ; https://spectrum.ieee.org/the-institute/ieee-history/the-jacquard-loom-a-driver-of-the-industrial-revolution ; https://hackaday.com/2015/06/04/jacquard-loom-becomes-a-display/
+Babbage's Analytical Engine | https://blog.jgc.org/2011/09/plan-28-analytical-engine-project-gets.html ; https://spectrum.ieee.org/charles-babbage-difference-engine ; https://daily.jstor.org/a-polymath-opines-charles-babbages-other-interests/
+Ada Lovelace's notes | https://blog.jgc.org/2011/09/lovelaces-leap.html ; https://daily.jstor.org/ada-lovelace-pioneer/ ; https://www.johndcook.com/blog/2018/08/20/ada-lovelace-and-bernoulli-numbers/
+Damascus and wootz steel | https://www.stagsteelknives.com/blogs/blog-posts/what-is-wootz-steel ; https://amusinghistory.com/damascus-steel-the-legendary-blade-that-time-forgot/ ; https://knifemakinghq.com/blog/damascus-steel-origin-where-did-it-come-from/
+Greek fire | https://www.medievalists.net/2022/12/greek-fire-chemical-weapon/ ; https://www.medievalists.net/2009/01/byzantine-greek-fire/
+Qanats | https://99percentinvisible.org/article/ancient-persian-qanats/ ; https://www.bbc.com/travel/article/20180918-the-ancient-tunnels-that-brought-water-to-iran ; https://www.atlasobscura.com/articles/qanats-iran
+Yakhchāls | https://eartharchitecture.org/?p=570 ; https://hackaday.com/2026/02/18/ancient-ice-production/
+Stepwells | https://www.archdaily.com/395363/india-s-forgotten-stepwells ; https://99percentinvisible.org/article/stepwells/ ; https://www.atlasobscura.com/places/chand-baori
+Chinampas | https://reasonstobecheerful.world/mexico-chinampas-floating-gardens-sustainable-farming/ ; https://www.atlasobscura.com/articles/chinampas-mexico-city
+Terra preta | https://news.mit.edu/2023/amazon-dark-earth-fertile-0920 ; https://www.permaculturenews.org/2010/05/25/back-to-the-future-terra-preta-ancient-carbon-farming-system-for-earth-healing-in-the-21st-century/
+Polynesian wayfinding | https://hackaday.com/2024/02/01/polynesian-wayfinding-traditions-let-humans-roam-the-pacific-ocean/ ; https://daily.jstor.org/pius-mau-piailug-master-navigator-of-micronesia/
+Marshall Islands stick charts | https://daily.jstor.org/marshall-islands-wave-charts/ ; https://www.messynessychic.com/2022/03/01/test-your-sense-of-direction-with-star-maps-and-stick-charts-of-polynesian-wayfinders/
+Viking sunstones | https://theconversation.com/did-the-vikings-use-crystal-sunstones-to-discover-america-53836 ; https://www.medievalists.net/2012/02/could-vikings-have-navigated-under-foggy-and-cloudy-conditions-by-skylight-polarization/
+Medieval portolan charts | https://bigthink.com/strange-maps/648-portolan-charts-too-accurate-to-be-medieval/ ; https://www.medievalists.net/2018/11/portolan-charts-from-the-late-thirteenth-century-to-1500/ ; https://www.medievalists.net/2011/08/the-appearance-of-lighthouses-on-portolan-charts-1300-1600-ad/
+Gothic cathedral engineering | https://99percentinvisible.org/article/flying-buttresses/ ; https://www.medievalists.net/2023/03/gothic-architecture/
+Japanese joinery | https://www.spoon-tamago.com/2016/10/04/animated-gifs-illustrating-the-art-of-japanese-wood-joinery/ ; https://www.openculture.com/2019/09/the-art-of-traditional-japanese-wood-joinery.html
+Geomancy | https://www.princeton.edu/~ezb/geomancy/geohome.html
+I Ching hexagrams | https://www.chinafile.com/library/nyrb-china-archive/what-i-ching ; https://daily.jstor.org/the-i-ching-in-america/
+Quipu | https://languagehat.com/decoding-the-khipus/ ; https://khipufieldguide.com/ ; https://languagehat.com/quipu/
+Nsibidi | https://languagehat.com/nsibidi-and-other-nigerian-writing-systems/ ; https://languagehat.com/nsibidi-and-bamum/
+Adinkra symbols | https://worldhistoryedu.com/adinkra-symbols-in-ghana/ ; https://www.adinkrasymbols.org/pages/what-are-adinkra-symbols/ ; https://www.adinkrasymbols.org/
+Ogham | https://www.atlasobscura.com/articles/ogham-ireland ; https://languagehat.com/ogham-on-the-web/ ; https://www.omniglot.com/writing/ogham.htm
+Rongorongo | https://languagehat.com/rongorongo/ ; https://www.omniglot.com/writing/rongorongo.htm
+Linear A | https://languagehat.com/solving-linear-a/ ; https://languagehat.com/linear-a-linked-to-linear-b/
+The Voynich manuscript | https://www.medievalists.net/2021/08/the-voynich-manuscript/ ; https://languagehat.com/voynich-redivivus/
+The ventriloquism of oracles | https://worldhistoryedu.com/what-was-the-oracle-of-delphi/ ; https://daily.jstor.org/ventriloquism/ ; https://publicdomainreview.org/essay/belly-speakers-machines-and-dummies/
+Pāṇini's Aṣṭādhyāyī | https://blog.granthika.co/panini/ ; https://www.cam.ac.uk/stories/solving-grammars-greatest-puzzle ; https://languagehat.com/panini/
+Pingala's Chandaḥśāstra | https://mathewcrawford.substack.com/p/pingala ; https://www.ancient-origins.net/history-famous-people/pingala
+Wilkins' philosophical language | http://www.alamut.com/subj/artiface/language/johnWilkins.html ; https://thonyc.wordpress.com/2010/01/01/john-wilkins-day/
+Semiotics (Peirce's triad) | https://vanseodesign.com/web-design/icon-index-symbol/ ; https://helpfulprofessor.com/semiotics/ ; https://languagelog.ldc.upenn.edu/nll/?p=64579
+Korzybski's general semantics | https://fs.blog/map-and-territory/ ; https://mattpmn.substack.com/p/what-korzybski-got-wrong-map-territory
+Lojban and Loglan | https://languagehat.com/lojban/ ; https://mw.lojban.org/index.php?title=Lojban&setlang=en-US ; https://www.omniglot.com/writing/lojban.htm
+Esperanto's design logic | https://www.martinrue.com/how-does-esperanto-sound/ ; https://blogs.bl.uk/european/2017/07/esperanto-as-an-asian-language.html ; https://www.babbel.com/en/magazine/what-is-esperanto-and-who-speaks-it
+Toki Pona | https://sive.rs/esperanto ; https://toki.increpare.com/ilo-sitelen/ ; https://www.theatlantic.com/technology/archive/2015/07/toki-pona-smallest-language/398363/
+The Sapir–Whorf hypothesis | https://languagehat.com/sapir-whorf-yet-again/ ; https://helpfulprofessor.com/sapir-whorf-hypothesis/ ; https://www.simplypsychology.org/sapir-whorf-hypothesis.html
+Linguistic relativity in Guugu Yimithirr | https://languagehat.com/guugu-yimidhirr-and-other-delights/ ; https://languagehat.com/sapir-whorf-in-gestures/ ; https://www.edge.org/conversation/lera_boroditsky-how-does-our-language-shape-the-way-we-think
+The Pirahã language debate | https://languagehat.com/piraha-update/ ; https://languagehat.com/piraha-and-whorf/ ; https://www.spiegel.de/international/spiegel/brazil-s-piraha-tribe-living-without-numbers-or-time-a-414291.html
+Whistled languages | https://languagehat.com/oh-whistle/ ; https://languagehat.com/yupik-whistling/
+Talking drums | https://languagehat.com/drum-language/ ; https://99percentinvisible.org/episode/talking-drums/ ; https://worldhistoryedu.com/talking-drum/
+Babylonian sexagesimal mathematics | https://daily.jstor.org/advanced-mathematics-of-ancient-babylon/ ; https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_numerals/
+Plimpton 322 | https://blogs.scientificamerican.com/roots-of-unity/dont-fall-for-babylonian-trigonometry-hype/ ; https://theconversation.com/written-in-stone-the-worlds-first-trigonometry-revealed-in-an-ancient-babylonian-tablet-81472 ; https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/
+Egyptian unit fractions | https://blog.plover.com/math/egyptian-fractions.html ; https://www.simonsfoundation.org/uncategorized/new-erdos-paper-solves-egyptian-fraction-problem/
+The Rhind Papyrus | https://thatsmaths.com/2014/04/03/the-rhind-papyrus/ ; https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/
+The Kerala school of mathematics | https://muslimheritage.com/kerala-math-transmission-europe/ ; https://theconversation.com/five-ways-ancient-india-changed-the-world-with-maths-84332
+The Vedic sulba sutras | https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/
+Yorùbá vigesimal counting | https://www.omniglot.com/language/numbers/yoruba.htm
+Sona sand drawings | https://www.dataisnature.com/?p=1800
+Ethiopian multiplication | https://www.uh.edu/engines/epi504.htm ; https://www.cut-the-knot.org/Curriculum/Algebra/PeasantMultiplication.shtml
+Napier's bones | https://blog.doublehelix.csiro.au/napiers-bones/ ; https://history-computer.com/napiers-bones-guide/ ; https://www.johndcook.com/blog/2014/10/05/john-napier/
+Slide rules | https://www.johndcook.com/blog/2022/04/10/why-a-slide-rule-works/ ; https://scottlocklin.wordpress.com/2021/06/20/why-everyone-should-learn-the-slide-rule/
+Abacus and soroban mental arithmetic | https://kottke.org/17/03/abacus-use-can-boost-math-skills-and-other-lessons-on-learning ; https://blog.charliemeyer.co/chatgpt-the-abacus-and-education/ ; http://www.ee.ryerson.ca/~elf/abacus/feynman.html
+Zeno's paradoxes | https://joeldavidhamkins.substack.com/p/zenos-paradox ; https://iep.utm.edu/zenos-paradoxes/
+Gödel's incompleteness theorems | https://1000wordphilosophy.com/2024/06/01/godel/ ; https://stopa.io/post/269
+Cantor's diagonal argument | https://www.cs.virginia.edu/~lat7h/blog/posts/124.html ; https://thonyc.wordpress.com/2012/01/07/infinity-did-not-drive-cantor-crazy/
+Kolmogorov complexity | https://jeremykun.com/2012/04/21/kolmogorov-complexity-a-primer/ ; https://www.johndcook.com/blog/2019/02/02/landau-kolmogorov/ ; https://theorangeduck.com/page/machine-learning-kolmogorov-complexity-squishy-bunnies
+Information theory (Shannon) | https://colah.github.io/posts/2015-09-Visual-Information/ ; https://www.bostonreview.net/articles/tom-rutledge-man-who-invented-information-theory/ ; https://blackhc.net/blog/2019/better-intuition-for-information-theory/
+Zipf's law | https://www.johndcook.com/blog/2023/07/25/a-note-on-zipfs-law/ ; https://plus.maths.org/content/mystery-zipf ; https://languagehat.com/zipfs-law-improved/
+Benford's law | https://www.johndcook.com/blog/benfords-law/ ; https://terrytao.wordpress.com/2009/07/03/benfords-law-zipfs-law-and-the-pareto-distribution/
+Simpson's paradox | https://www.forrestthewoods.com/blog/my_favorite_paradox/ ; https://setosa.io/simpsons/ ; https://vudlab.com/simpsons/
+Bayesian reasoning | https://1000wordphilosophy.com/2022/06/12/bayesianism/ ; https://fs.blog/bayes-theorem/
+Fermi estimation | https://www.lesswrong.com/posts/PsEppdvgRisz5xAHG/fermi-estimates ; https://brilliant.org/wiki/fermi-estimate/
+Dimensional analysis | https://cgad.ski/blog/what-is-dimensional-analysis.html ; https://gregorygundersen.com/blog/2023/02/11/dimensional-analysis/
+The square-cube law | https://fs.blog/biology-size-scale/ ; https://irl.cs.ucla.edu/papers/right-size.html
+Fractals | https://daily.jstor.org/fifty-years-of-fractals/ ; https://acko.net/blog/how-to-fold-a-julia-fractal/
+Penrose and girih tiles | https://plus.maths.org/content/trouble-five ; https://aperiodical.com/2023/03/an-aperiodic-monotile-exists/
+Stoicism (Epictetus, Seneca) | https://1000wordphilosophy.com/2025/03/28/stoicism/ ; https://fs.blog/seneca-epictetus-relationships/
+Kemetic Ma'at | https://egyptianmuseum.org/deities-maat ; https://worldhistoryedu.com/maat-egyptian-goddess/ ; https://arce.org/resource/ma-at/
+Hermeneutics | https://theconvivialsociety.substack.com/p/the-hermeneutical-imperative ; https://plato.stanford.edu/entries/hermeneutics/
+Phenomenology | https://1000wordphilosophy.com/2025/07/12/phenomenology/ ; https://aeon.co/essays/the-phenomenology-of-merleau-ponty-and-embodiment-in-the-world
+Dialectics | https://helpfulprofessor.com/hegelian-dialectic/ ; https://plato.stanford.edu/entries/hegel-dialectics/
+Pyrrhonian skepticism | https://1000wordphilosophy.com/2024/09/20/pyrrhonian-skepticism/ ; https://iep.utm.edu/pyrrho/
+The sorites paradox | https://1000wordphilosophy.com/2019/03/11/vagueness/ ; https://aeon.co/ideas/on-vagueness-when-is-a-heap-of-sand-not-a-heap-of-sand ; https://plato.stanford.edu/entries/sorites-paradox/
+Newcomb's problem | https://fakenous.substack.com/p/newcombs-paradox ; https://fakenous.net/?p=2578 ; https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality
+Alchemy as proto-chemistry | https://daily.jstor.org/when-did-alchemy-end/ ; https://daily.jstor.org/alchemists-workshop/
+Hermeticism | https://www.thecollector.com/hermeticism-hermes-trismegistus/ ; https://www.learnreligions.com/hermeticism-95697
+Pythagorean harmonics | https://www.johndcook.com/blog/2009/12/17/circle-of-fifths-and-number-theory/ ; https://plus.maths.org/content/magical-mathematics-music
+The music of the spheres | https://thonyc.wordpress.com/2023/02/04/disharmony-of-the-spheres/ ; https://thonyc.wordpress.com/2009/09/11/music-of-the-spheres/
+Just intonation | https://www.ethanhein.com/wp/2020/tuning-is-hard/ ; https://www.kylegann.com/tuning.html ; https://osar.fr/notes/justintonation/
+Tuvan throat singing | https://www.didgeproject.com/voice/tuvan-throat-singing-basics/ ; https://www.yorku.ca/yfile/2020/03/10/researchers-solve-mystery-of-tuvan-throat-singing/ ; https://www.alashensemble.com/about_tts.htm
+Gamelan tuning | https://sethares.engr.wisc.edu/gamelan.html
+Islamic geometric patterns | https://muslimheritage.com/geometry-art-islamic-culture/ ; https://www.sigd.org/resources/introduction-to-islamic-geometric-design/
+Sacred geometry | https://www.thecollector.com/sacred-geometry/
+Golden ratio myths | https://plus.maths.org/myths-maths-golden-ratio ; https://underpaintings.blogspot.com/2010/06/misconceptions-about-golden-ratio.html
+Vitruvian proportions | https://thonyc.wordpress.com/2017/04/05/a-renaissance-artist-engineer-icon-vitruvian-man/ ; https://leonardodavinci.stanford.edu/submissions/clabaugh/history/leonardo.html
+Kintsugi | https://traditionalkyoto.com/culture/kintsugi/ ; https://fellerts.no/projects/kintsugi.php
+Wabi-sabi | https://nesslabs.com/wabi-sabi ; https://traditionalkyoto.com/culture/wabi-sabi/
+Ma (negative space) | https://kyotojournal.org/culture-arts/ma-place-space-void/ ; https://wawaza.com/pages/when-less-is-more-the-concept-of-japanese-ma.html ; https://wawaza.com/blogs/when-less-is-more-the-concept-of-japanese-ma
+Ikigai | https://nesslabs.com/ikigai ; https://ikigaitribe.com/ikigai/ikigai-misunderstood/ ; https://theviewinside.me/what-is-your-ikigai/
+Chesterton's fence | https://fs.blog/chestertons-fence/ ; https://thoughtbot.com/blog/chestertons-fence ; https://abovethelaw.com/2014/01/the-fallacy-of-chestertons-fence/
+The Lindy effect | https://www.johndcook.com/blog/2012/12/17/the-lindy-effect/ ; https://www.johndcook.com/blog/2012/12/19/more-on-the-lindy-effect/
+Occam's razor | https://fs.blog/occams-razor/ ; https://effectiviology.com/occams-razor/ ; https://www.johndcook.com/blog/2011/01/12/occams-razor-bayes-theorem/
+Hanlon's razor | https://fs.blog/mental-model-hanlons-razor/ ; https://effectiviology.com/hanlons-razor/
+Goodhart's law | https://commoncog.com/goodharts-law-not-useful/ ; https://whyisthisinteresting.substack.com/p/why-is-this-interesting-the-goodharts
+Gall's law | https://ivanmontilla.com/blog/galls-law-and-how-i-ignored-it ; https://personalmba.com/galls-law/ ; https://lawsofsoftwareengineering.com/laws/galls-law/
+Campbell's law | https://www.nngroup.com/articles/campbells-law/ ; https://dianeravitch.net/2012/05/25/what-is-campbells-law/
+Via negativa | https://matt-rickard.com/learning-via-negativa ; https://fs.blog/via-negativa/ ; https://www.artofmanliness.com/character/advice/via-negativa-adding-to-your-life-by-subtracting/
+Steelmanning | https://themindcollection.com/steelmanning-how-to-discover-the-truth-by-helping-your-opponent/ ; https://constantrenewal.com/steel-man ; https://fs.blog/the-work-required-to-have-an-opinion/
+Cargo cult science | https://calteches.library.caltech.edu/51/2/CargoCult.htm ; https://www.righto.com/2025/01/its-time-to-abandon-cargo-cult-metaphor.html
+Grief | https://timegracespace.substack.com/p/bonds-forever-a-healthier-way-to ; https://thelossfoundation.org/stages-of-grief/continuing-bonds-theory-klass-silverman-nickman-overview/ ; https://laurabasscounseling.com/grief-and-loss/the-stages-of-grief-and-what-came-after/
+Giordano Bruno's memory wheels | https://aetherealmoods.substack.com/p/the-art-of-manipulating-phantasms ; https://mysticryst.com/blogs/the-mystic-journal/brunos-memory-palaces-hermetic-cosmology
+The mnemonic major system | https://www.memory-improvement-tips.com/remembering-numbers.html ; https://artofmemoryandlearning.com/the-major-system-and-its-alternatives/ ; https://cognitivetrain.com/major-system/
+Emergence | https://www.the-philosopher.co.uk/2026/02/the-arc-of-emergence-where-whole-is.html ; https://tylerayoung.com/2010/12/02/emergence-and-the-mind/
+Swarm intelligence | https://www.geeksforgeeks.org/blogs/introduction-to-swarm-intelligence/ ; https://www.vationventures.com/glossary/swarm-intelligence-definition-explanation-and-use-cases ; https://www.datacamp.com/tutorial/swarm-intelligence
+Mechanism design | https://alamrafiul.com/blogs/mechanism-design-engineering-games-desired-outcomes/ ; https://leonidhurwicz.org/mechanism-design/ ; https://vitalik.eth.limo/general/2018/04/20/radical_markets.html
+Tragedy of the commons and Ostrom | https://earthbound.report/2018/01/15/elinor-ostroms-8-rules-for-managing-the-commons/ ; https://www.rozsavage.com/elinor-ostrom-and-avoiding-the-tragedy-of-the-commons/
+Qanats | https://history-in-the-shadows.blogspot.com/2026/10/the-ancient-underground-rivers-that.html ; https://www.missedhistory.com/article/persian-qanats-underground-aqueducts ; https://persianheritage.org/articles/en/qanat-underground-water
+Stepwells | https://jatinchhabra.com/indian-stepwells/ ; https://archihunger.wordpress.com/2015/09/17/ancient-stepwells-of-india/
+Chinampas | https://mexicounexplained.com/chinampas-floating-gardens-of-ancient-mexico/ ; https://growperma.com/blog/chinampas-aztec-floating-gardens-and-modern-applications
+Terra preta | https://arthurspointfarm.com/pages/terra-preta-soils-what-they-do-and-don-t-prove ; https://nobumichitamura.substack.com/p/the-secret-life-of-the-amazons-dark ; https://biochartoday.com/blog/spill-the-enigma-of-terra-preta/
+Gothic cathedral engineering | https://www.richardturlingtonarchitectsinc.com/post/gothic-cathedrals ; https://www.historyprime.com/articles/medieval-world/gothic-cathedrals-medieval-architecture ; https://theartnewbie.com/art-history/gothic-art/gothic-architecture/
+Japanese joinery | https://zenechoes.blog/arts-culture/japanese-woodworking-joinery/ ; https://www.homestratosphere.com/japanese-joinery/ ; https://interestingengineering.com/culture/ancient-building-techniques-join-wood-without-glue-nails ; https://www.openculture.com/2020/03/see-how-traditional-japanese-carpenters-can-build-a-whole-building-using-no-nails-or-wood.html
+Geomancy | https://minorfracture.blog/2024/01/23/foundations-of-nonastrological-geomancy/ ; https://oraclesanctum.com/blog/the-16-geomantic-figures/ ; https://hermetic.com/caduceus/articles/2/2/medieval-methods-of-geomancy
+I Ching hexagrams | https://world.hey.com/jrsg/how-does-i-ching-work-70683a2d ; https://www.everythingifs.com/post/the-i-ching-explained
+The ventriloquism of oracles | https://www.gethistories.com/p/a-history-of-ventriloquism ; https://www.neatorama.com/2016/03/29/The-Demonic-Origins-of-Ventriloquism/ ; https://www.splicetoday.com/writing/ventriloquism-a-history
+Psycholinguistics | https://www.psychologytoday.com/us/basics/psycholinguistics ; https://www.simplypsychology.org/language.html ; https://helpfulprofessor.com/psycholinguistics/ ; https://www.simplypsychology.org/language.html
+Pāṇini's Aṣṭādhyāyī | https://iksai.hcommons.org/2026/03/14/paninian-grammar-computational-linguistics-before-computers/ ; https://5sensestours.com/panini-worlds-first-programmer-sanskrit-grammar-ashtadhyayi/
+Pingala's Chandaḥśāstra | https://salivity.github.io/binary/article/pingala-chandas-shastra-and-the-binary-system ; https://bharatuntoldstory.wordpress.com/2014/01/19/pingala-the-mathematician-inventor-of-binary/ ; https://chandrahasblogs.wordpress.com/category/sanskrit-prosody/ ; http://veda.wikidot.com/tip:binary-numbers
+Semiotics (Peirce's triad) | https://sesquiotic.com/2011/12/18/index-icon-symbol-a-tale-of-abduction/ ; https://en.filomythos.com/charles-sanders-peirce-icon-index-symbol-triadicity-inference/
+Esperanto's design logic | https://pages.ucsd.edu/~dkjordan/scriptorium/language/LanguageEsperanto.html ; https://fluentcards.org/stories/ludwik-zamenhof-esperanto/
+Toki Pona | https://psyche.co/notes-to-self/what-i-found-when-i-played-with-a-tiny-invented-language ; https://blog.purpureus.net/posts/toki-pona-a-review/ ; https://ojmason.net/blog/toki-pona/
+Talking drums | https://yorubaheritage.com/read/articles/talking-drums-the-original-yoruba-communication-technology.html ; https://www.smithsonianmag.com/smart-news/how-west-african-drums-really-talk-180978296/ ; https://mlpercussions.com/blogs/mlp/the-yoruba-talking-drum-guide
+The Rhind Papyrus | https://www.britishmuseum.org/blog/learn-maths-egyptian-secrets-rhind-mathematical-papyrus ; https://eliflab.medium.com/egyptian-fractions-a1c75e54deb3 ; https://brewminate.com/units-of-measurement-pi-in-the-ancient-egyptian-rhind-mathematical-papyrus/
+The Vedic sulba sutras | https://rohit-kumbhar.github.io/indi/Baudhayana.html ; https://www.cuemath.com/learn/baudhayana/ ; https://hindupedia.com/en/Baudhayana
+The Maya Long Count | https://www.mayaarchaeologist.co.uk/public-resources/maya-world/maya-calendar-system/ ; https://mymayansign.com/blog/baktun-meaning/ ; https://www.timeanddate.com/calendar/mayan.html
+Yorùbá vigesimal counting | https://reverielog.substack.com/p/one-word-tells-us-a-lot-about-yoruba ; https://www.nkenne.com/blog/yoruba-numerals-made-easy-counting-from-1-to-100-like-a-local
+Sona sand drawings | https://www.sciencenews.org/article/sand-drawings-and-mirror-curves ; https://mathematische-basteleien.de/kolams.htm ; https://superscout.co/innovation/sona-sand-drawings
+Cantor's diagonal argument | https://sparkstudy.blog/cantors-diagonal-argument-infinity-sizes ; https://dailycampus.com/2021/02/05/cantors-diagonal-argument-and-other-ways-to-unravel-infinities/ ; https://www.chaos.org.uk/~eddy/math/diagonal.html
+Fermi estimation | https://davidepstein.com/piano-tuners-and-the-news-in-beirut/ ; https://plus.maths.org/content/art-guessing
+The square-cube law | http://strangebananadailybluster.blogspot.com/2013/07/the-square-cube-law-and-how-it-killed.html ; https://www.scientificamerican.com/article/388-years-ago-galileo-worked-out-why-human-giants-cant-exist-and-explained-a-law-of-nature/ ; https://www.dinosaurtheory.com/scaling.html
+Kemetic Ma'at | https://egyptianimports.com/blogs/news/ma-at-the-heart-of-ancient-egyptian-order-and-balance ; https://egyptfuntours.com/blog/ancient-egyptian-maat-harmony-order/
+Dialectics | http://thinkclassical.blogspot.com/2013/12/hegel-and-myth-of-thesis-antithesis.html ; https://sallymju.substack.com/p/demystifying-hegel-hegelian-dialectics
+Pyrrhonian skepticism | https://societyofpyrrho.substack.com/p/the-skeptic-keeps-looking
+Newcomb's problem | https://philosophybear.substack.com/p/a-brief-note-on-newcombes-problem ; https://yujenlin.com/posts/newcomb/ ; https://www.philosophyprofessor.com/thought-experiments/newcombs-paradox/
+Hermeticism | https://academyoflifeplanning.blog/2024/11/02/unlocking-the-mysteries-of-the-corpus-hermeticum-a-guide-to-ancient-wisdom-and-spiritual-transformation/ ; https://mysticryst.com/blogs/the-mystic-journal/the-corpus-hermeticum-complete-overview ; https://tianmu.org/good-work-library/hermetic/introduction-to-hermeticism
+Pythagorean harmonics | https://crypto.stanford.edu/~blynn/sound/tuning.html ; https://math.ucr.edu/home/baez/tuning_talk/
+Gamelan tuning | https://searchingfornewsound.blogspot.com/2022/05/gamelan-tuning-and-instrumental-spectra.html ; https://www.songtive.com/blog/what-makes-gamelan-musics-tonal-landscape-unique/ ; https://www.baligenie.com/places/central-java/slendro-and-pelog/
+Islamic geometric patterns | https://barakahqalam.com/blog/art-of-islamic-geometric-patterns/ ; https://www.architecturecourses.org/design/islamic-geometric-patterns ; https://catnaps.org/islamic/geometry.html
+Sacred geometry | https://gridmakerpro.com/learn/sacred-geometry-in-art-history/ ; https://geometr.info/cultural-interpretations/sacred-geometry/ ; https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/sacred-geometry.htm
+Vitruvian proportions | https://mymodernmet.com/leonardo-da-vinci-vitruvian-man/ ; https://www.italian-renaissance-art.com/Vitruvian-Man.html
+Wabi-sabi | https://japanobjects.com/features/wabi-sabi ; https://www.j-times.org/en/articles/wabi-sabi-meaning/ ; https://thewastory.com/japanese-culture-guides/wabi-sabi-meaning/
+
+# Everything else, used when a topic has no second blog
 Consciousness and automatic processes | sep:consciousness
 Neuroplasticity | sp:brain-plasticity
 Information processing | sp:information-processing
-Emotion and reasoning | sep:emotion
+Emotion and reasoning | https://nesslabs.com/affect-heuristic ; https://effectiviology.com/affect-heuristic/ ; https://effectiviology.com/appeal-to-emotion/ ; https://nesslabs.com/emotional-reasoning ; sep:emotion
 Memory and attention | sp:memory ; sp:attention-models
 Cognitive biases | sp:cognitive-bias
 Conformity and groupthink | sp:groupthink ; sp:conformity
@@ -22,29 +389,16 @@ Perception of reality | sp:perception-theories
 Habit formation | https://jamesclear.com/habit-guide ; https://jamesclear.com/new-habit
 Classical conditioning | sp:classical-conditioning
 Operant conditioning | sp:operant-conditioning
-Maslow's hierarchy of needs | sp:maslow
 The Dunning-Kruger effect | https://nesslabs.com/dunning-kruger-effect
-Confirmation bias | sp:confirmation-bias ; https://fs.blog/confirmation-bias/
 The placebo effect | sp:placebo-effect
-Growth mindset | https://fs.blog/carol-dweck-mindset/ ; https://nesslabs.com/growth-mindset
 Flow state | https://nesslabs.com/flow ; https://positivepsychology.com/what-is-flow/
-Emotional intelligence | sp:emotional-intelligence ; https://positivepsychology.com/emotional-intelligence-theories/
-Cognitive load | sp:cognitive-load-theory
 Loss aversion | https://thedecisionlab.com/biases/loss-aversion ; https://effectiviology.com/loss-aversion/
-Imposter syndrome | https://nesslabs.com/imposter-syndrome ; https://www.apa.org/gradpsych/2013/11/fraud
 The Milgram experiment | sp:milgram
-The Stanford prison experiment | sp:zimbardo
-Sleep and the brain | https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep
-Stress and resilience | https://www.apa.org/topics/resilience ; https://www.apa.org/topics/stress/body
-Procrastination | https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html ; https://jamesclear.com/procrastination
 Why we dream | https://www.sleepfoundation.org/dreams ; https://www.scientificamerican.com/article/the-science-behind-dreaming/
 Psychology of money | https://collabfund.com/blog/the-psychology-of-money/
 Loneliness and connection | owid:social-connections-and-loneliness ; https://nesslabs.com/loneliness
 Grief | sp:bereavement ; https://www.apa.org/topics/grief
-Trauma and recovery | https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events ; https://www.apa.org/topics/trauma
 Freud and the unconscious | iep:freud ; sp:unconscious-mind
-Cognitive behavioral therapy | sp:cognitive-therapy
-Self-determination theory | sp:self-determination-theory
 Micro and macroeconomics | imf:Micro-and-Macro
 Supply and demand | imf:Supply-and-Demand
 Inflation and deflation | imf:Inflation
@@ -68,12 +422,10 @@ The informal economy | https://www.imf.org/en/News/Articles/2021/07/28/na-072821
 Consumer behavior | https://nesslabs.com/consumerism
 Public goods and externalities | imf:Externalities ; sep:public-goods
 Scarcity | https://fs.blog/scarcity/
-Compound interest | https://jamesclear.com/continuous-improvement ; https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
 The 2008 financial crisis | https://www.federalreservehistory.org/essays/great-recession-of-200709 ; https://www.federalreservehistory.org/essays/subprime-mortgage-crisis
 How central banks work | https://www.federalreserve.gov/aboutthefed/the-fed-explained.htm ; https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-money.en.html
-The stock market | https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work ; https://www.finra.org/investors/investing/investment-products/stocks
 Creative destruction | https://fs.blog/creative-destruction/
-The tragedy of the commons | https://fs.blog/tragedy-of-the-commons/
+Tragedy of the commons and Ostrom | https://fs.blog/tragedy-of-the-commons/
 Cryptocurrency and blockchain | ibm:blockchain ; https://ethereum.org/en/what-is-ethereum/
 Mesopotamia | hist:ancient-middle-east/mesopotamia ; natgeo:mesopotamia
 The Byzantine Empire | hist:ancient-middle-east/byzantine-empire ; toah:byza
@@ -89,30 +441,16 @@ The transatlantic slave trade | https://www.slavevoyages.org/voyage/about ; http
 The Meiji Restoration | http://afe.easia.columbia.edu/special/japan_1750_meiji.htm
 The unification of Germany | https://history.state.gov/countries/issues/german-unification
 The history of world trade | owid:trade-and-globalization
-Ancient Egypt | hist:ancient-egypt/ancient-egypt
-Ancient Greece | hist:ancient-greece/ancient-greece ; natgeo:resource-library-ancient-greece
 The Roman Republic | https://acoup.blog/2023/07/21/collections-how-to-roman-republic-101-part-i-spqr/ ; toah:romr
 The fall of Rome | https://acoup.blog/2022/01/14/collections-rome-decline-and-fall-part-i-words/
 The Mali Empire and Mansa Musa | natgeo:mansa-musa-musa-i-mali ; natgeo:mali-empire
 The Benin Empire and its bronzes | toah:pwmn_2 ; natgeo:kingdom-benin
 The Inca Empire | hist:south-america/inca
-The Silk Road | natgeo:silk-road ; toah:silk
+The Silk Road | https://daily.jstor.org/inventing-silk-roads/ ; natgeo:silk-road ; toah:silk
 The Black Death | hist:middle-ages/black-death
-The Crusades | hist:middle-ages/crusades ; toah:crus
-The Renaissance | hist:renaissance/renaissance
-The French Revolution | hist:france/french-revolution
-The American Revolution | hist:american-revolution/american-revolution-history ; https://www.battlefields.org/learn/articles/overview-american-revolutionary-war
-The Industrial Revolution | hist:industrial-revolution/industrial-revolution ; https://acoup.blog/2022/08/26/collections-why-no-roman-industrial-revolution/
-The Scramble for Africa | https://www.bbc.co.uk/history/british/abolition/scramble_for_africa_article_01.shtml
-World War I | hist:world-war-i/world-war-i-history ; https://www.iwm.org.uk/history/first-world-war
-The Russian Revolution | hist:russia/russian-revolution ; https://www.iwm.org.uk/history/what-was-the-russian-revolution
-World War II | hist:world-war-ii/world-war-ii-history ; https://www.iwm.org.uk/history/second-world-war
-The Holocaust | https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust ; https://www.yadvashem.org/holocaust/about.html
-The Cold War | hist:cold-war/cold-war-history ; https://www.iwm.org.uk/history/what-was-the-cold-war
+The Scramble for Africa | https://worldhistoryedu.com/scramble-for-africa/ ; https://worldhistoryedu.com/the-scramble-for-africa/ ; https://historyguild.org/the-scramble-for-africa/ ; https://www.historyhit.com/what-was-the-scramble-for-africa/ ; https://www.bbc.co.uk/history/british/abolition/scramble_for_africa_article_01.shtml
 The partition of India | https://www.iwm.org.uk/history/partition-of-british-india
 African independence movements | https://history.state.gov/milestones/1945-1952/asia-and-africa
-The civil rights movement | hist:black-history/civil-rights-movement ; https://www.loc.gov/exhibits/civil-rights-act/civil-rights-era.html
-Apartheid and its end | hist:africa/apartheid ; https://www.nelsonmandela.org/biography
 Political geography | natgeo:border ; natgeo:geography
 Nation-states and sovereignty | sep:sovereignty
 Geopolitical power | https://www.e-ir.info/2016/12/23/introducing-realism-in-international-relations-theory/
@@ -138,11 +476,8 @@ Refugees | https://www.unhcr.org/about-unhcr/who-we-protect/refugees ; owid:migr
 Economic interdependence | https://www.piie.com/microsites/globalization/what-is-globalization
 The security dilemma | https://www.e-ir.info/2016/12/23/introducing-realism-in-international-relations-theory/
 The African Union and ECOWAS | https://au.int/en/overview ; cfr:african-union
-China's Belt and Road Initiative | cfr:chinas-massive-belt-and-road-initiative
 Semiconductors and chip wars | https://www.semiconductors.org/semiconductors-101/what-is-a-semiconductor/ ; ibm:semiconductors
 Water conflicts | owid:water-use-stress ; https://pacinst.org/water-conflict-chronology/
-Cyberwarfare | ibm:cyberattack ; https://www.cisa.gov/topics/cyber-threats-and-advisories
-Arctic geopolitics | https://arctic-council.org/about/ ; https://www.thearcticinstitute.org/
 Political ideologies | sep:ideology
 Democracy and authoritarianism | owid:democracy
 Institutions and separation of powers | https://www.law.cornell.edu/wex/separation_of_powers
@@ -166,17 +501,11 @@ Election campaigns | https://www.idea.int/data-tools/data/voter-turnout-database
 Decentralization | https://www.ciesin.org/decentralization/English/General/Different_forms.html
 Accountability | https://www.transparency.org/en/corruptionary/accountability
 Propaganda and public opinion | https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda ; https://www.iwm.org.uk/learning/resources/first-world-war-recruitment-posters
-The welfare state | owid:government-spending ; https://www.nationalarchives.gov.uk/cabinetpapers/alevelstudies/origins-welfare-state.htm
 The social contract | iep:soc-cont ; sep:contractarianism
-Liberalism | sep:liberalism
-Conservatism | sep:conservatism
 Socialism and communism | sep:socialism
 Anarchism | sep:anarchism
-Fascism | https://encyclopedia.ushmm.org/content/en/article/fascism-1
-Feminism and politics | sep:feminism-political ; sep:feminist-philosophy
 Machiavelli and The Prince | sep:machiavelli ; iep:machiave
 Hannah Arendt and totalitarianism | sep:arendt ; iep:hannah-arendt
-Freedom of speech | sep:freedom-speech
 Nonviolent resistance | https://www.nonviolent-conflict.org/about/civil-resistance/ ; https://kinginstitute.stanford.edu/nonviolence
 Misinformation and fake news | https://www.apa.org/topics/journalism-facts/misinformation-disinformation ; https://www.who.int/health-topics/infodemic
 Linguistics | https://www.linguisticsociety.org/what-linguistics ; sep:linguistics
@@ -193,223 +522,73 @@ How languages evolve | sep:evolution-of-language ; https://www.linguisticsociety
 Media and communication | iep:media-ec
 Modern poetry | https://poets.org/text/brief-guide-modernism ; https://www.poetryfoundation.org/education/glossary/modernism
 Chinua Achebe and Things Fall Apart | https://www.poetryfoundation.org/poets/chinua-achebe ; https://www.theparisreview.org/interviews/1720/the-art-of-fiction-no-139-chinua-achebe
-The history of English | https://www.oed.com/discover/explore/english-in-time/ ; https://www.merriam-webster.com/help/faq-history
 The origins of writing | https://www.bl.uk/history-of-writing/articles/where-did-writing-begin ; toah:wrtg
-The hero's journey | https://www.jcf.org/learn/joseph-campbell-heros-journey ; https://www.masterclass.com/articles/writing-101-what-is-the-heros-journey
-Rhetoric and persuasion | sep:aristotle-rhetoric ; http://rhetoric.byu.edu/
 Magical realism | https://www.masterclass.com/articles/what-is-magical-realism
 Endangered languages | https://www.linguisticsociety.org/content/what-endangered-language ; https://www.endangeredlanguages.com/about/
-What is artificial intelligence? | ibm:artificial-intelligence ; sep:artificial-intelligence
-A short history of AI | owid:brief-history-of-ai ; https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/
 The Turing test | sep:turing-test
-Machine learning basics | ibm:machine-learning ; https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained
-Neural networks | ibm:neural-networks ; https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414
 How backpropagation works | https://colah.github.io/posts/2015-08-Backprop/ ; ibm:backpropagation
-Gradient descent | ibm:gradient-descent ; https://www.ruder.io/optimizing-gradient-descent/
-Deep learning | ibm:deep-learning ; https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/
 Reinforcement learning | https://karpathy.github.io/2016/05/31/rl/ ; ibm:reinforcement-learning
 The transformer and attention | https://jalammar.github.io/illustrated-transformer/ ; ibm:transformer-model
 Large language models | https://www.understandingai.org/p/large-language-models-explained-with ; ibm:large-language-models
 How AI models are trained | https://huggingface.co/blog/rlhf ; ibm:fine-tuning
-Prompt engineering | https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/ ; ibm:prompt-engineering
 AI hallucinations | ibm:ai-hallucinations ; https://lilianweng.github.io/posts/2024-07-07-hallucination/
-Retrieval-augmented generation | ibm:retrieval-augmented-generation ; https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/
 AI agents | https://www.anthropic.com/engineering/building-effective-agents ; https://lilianweng.github.io/posts/2023-06-23-agent/
 Diffusion models and AI images | https://jalammar.github.io/illustrated-stable-diffusion/ ; ibm:diffusion-models
-Computer vision | ibm:computer-vision ; https://cs231n.github.io/convolutional-networks/
-Recommendation algorithms | ibm:recommendation-engine ; https://developers.google.com/machine-learning/recommendation/overview
 AlphaGo and game-playing AI | https://deepmind.google/research/alphago/ ; https://deepmind.google/research/breakthroughs/alphago/
 AlphaFold and protein folding | https://deepmind.google/science/alphafold/ ; https://www.nobelprize.org/prizes/chemistry/2024/popular-information/
-Self-driving cars | https://waymo.com/waymo-driver/ ; https://www.nhtsa.gov/vehicle-safety/automated-vehicles-safety
-Robotics and AI | ibm:robotics ; https://robotsguide.com/learn/what-is-a-robot
 AI alignment | ibm:ai-alignment ; https://www.lesswrong.com/tag/ai
 AI safety and existential risk | https://80000hours.org/problem-profiles/artificial-intelligence/ ; owid:ai-impact
-Algorithmic bias | ibm:algorithmic-bias ; https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
 Interpretability and the black box | https://distill.pub/2020/circuits/zoom-in/ ; ibm:explainable-ai
-Deepfakes | ibm:deepfake ; https://mitsloan.mit.edu/ideas-made-to-matter/deepfakes-explained
 AI and jobs | https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity
-AI regulation | https://artificialintelligenceact.eu/high-level-summary/ ; ibm:ai-governance
 AI and copyright | https://www.copyright.gov/ai/ ; https://creativecommons.org/2023/02/17/fair-use-training-generative-ai/
-AI in medicine | ibm:artificial-intelligence-medicine ; https://www.who.int/news/item/28-06-2021-who-issues-first-global-report-on-ai-in-health-and-six-guiding-principles-for-its-design-and-use
-AI in education | https://www.unesco.org/en/digital-education/artificial-intelligence
 The energy cost of AI | https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117 ; https://www.iea.org/reports/energy-and-ai/executive-summary
 Scaling laws and AI chips | owid:scaling-up-ai ; https://gwern.net/scaling-hypothesis
-Open source AI | https://opensource.org/ai/open-source-ai-definition ; https://huggingface.co/blog/ethics-soc-3
 Artificial general intelligence | ibm:artificial-general-intelligence ; https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html
-What is religion? | sep:concept-religion
 Judaism | https://www.myjewishlearning.com/article/judaism-101/ ; https://www.bbc.co.uk/religion/religions/judaism/
-Christianity: origins and growth | hist:religion/history-of-christianity ; https://www.bbc.co.uk/religion/religions/christianity/
 Islam: beliefs and practice | https://www.bbc.co.uk/religion/religions/islam/ ; hist:religion/islam
 Hinduism | hist:religion/hinduism ; https://www.bbc.co.uk/religion/religions/hinduism/
 Buddhism | sep:buddha ; https://www.bbc.co.uk/religion/religions/buddhism/
 Sikhism | https://www.bbc.co.uk/religion/religions/sikhism/
 Taoism | iep:daoismdaoist-philosophy ; sep:daoism
-Confucianism | sep:confucius ; iep:confucius
-Yoruba religion and Ifá | https://ich.unesco.org/en/RL/ifa-divination-system-00146 ; https://theconversation.com/what-is-ifa-divination
+The Ifá odù system | https://ich.unesco.org/en/RL/ifa-divination-system-00146 ; https://theconversation.com/what-is-ifa-divination
 Zoroastrianism | https://www.bbc.co.uk/religion/religions/zoroastrian/ ; hist:religion/zoroastrianism
 How the Bible was put together | https://bibleproject.com/articles/how-did-the-bible-come-to-be/ ; hist:religion/bible
 The Dead Sea Scrolls | https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction
 The historical Jesus | https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/ ; https://www.history.com/articles/was-jesus-real-historical-evidence
-Paul the Apostle | https://www.pbs.org/wgbh/pages/frontline/shows/religion/first/missions.html ; https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/
-The early church | https://www.pbs.org/wgbh/pages/frontline/shows/religion/first/
 The Council of Nicaea | https://christianhistoryinstitute.org/study/module/nicea ; https://www.history.com/articles/council-of-nicaea
-The Trinity | sep:trinity ; iep:trinity
 Augustine of Hippo | sep:augustine ; iep:augustine
-Martin Luther | sep:luther ; hist:reformation/martin-luther-and-the-95-theses
 John Calvin and Reformed theology | https://www.ligonier.org/learn/articles/john-calvin ; hist:reformation/john-calvin
-Pentecostalism | https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/ ; https://www.bbc.co.uk/religion/religions/christianity/subdivisions/pentecostal_1.shtml
 Christianity in Africa | https://dacb.org/ ; https://www.pewresearch.org/religion/2010/04/15/executive-summary-islam-and-christianity-in-sub-saharan-africa/
 The prophets of Israel | https://bibleproject.com/articles/how-to-read-the-prophets/ ; https://www.myjewishlearning.com/article/nevi-im-prophets/
 The Psalms as poetry | https://bibleproject.com/guides/book-of-psalms/ ; https://www.myjewishlearning.com/article/psalms/
-The parables of Jesus | https://bibleproject.com/articles/parables/ ; https://www.bible-researcher.com/parables.html
-The Sermon on the Mount | https://bibleproject.com/sermon-on-the-mount/ ; https://bibleproject.com/guides/sermon-on-the-mount/
-The Book of Revelation | https://bibleproject.com/guides/revelation/ ; https://www.pbs.org/wgbh/pages/frontline/shows/apocalypse/revelation/
-The life of Muhammad | https://www.pbs.org/muhammad/ ; https://www.bbc.co.uk/religion/religions/islam/history/prophet_1.shtml
-Sunni and Shia Islam | https://www.bbc.co.uk/religion/religions/islam/subdivisions/sunnishia_1.shtml ; https://www.history.com/articles/sunni-shia-divide-islam-muslim
 The problem of evil | iep:evil-log ; sep:evil
 Arguments for God's existence | sep:cosmological-argument ; sep:ontological-arguments
-Faith and science | sep:religion-science ; https://biologos.org/common-questions/are-science-and-christianity-at-war
-Secularism | https://www.pewresearch.org/religion/2018/05/29/being-christian-in-western-europe/
-Atheism and agnosticism | sep:atheism-agnosticism ; iep:atheism
-C. S. Lewis and Mere Christianity | https://www.cslewis.com/us/about-cs-lewis/ ; https://www.cslewisinstitute.org/resources/profile-in-faith-c-s-lewis/
-The Big Bang | https://science.nasa.gov/universe/overview/ ; https://science.nasa.gov/universe/big-bang/
-Black holes | https://science.nasa.gov/universe/black-holes/
 Einstein's relativity | https://www.space.com/17661-theory-general-relativity.html ; sep:spacetime-theories
 Quantum mechanics | sep:qm ; https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics
-Evolution by natural selection | https://evolution.berkeley.edu/evolution-101/ ; natgeo:natural-selection
-DNA and genetics | https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet ; https://medlineplus.gov/genetics/understanding/basics/dna/
-CRISPR and gene editing | https://medlineplus.gov/genetics/understanding/genomicresearch/genomeediting/ ; https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr
-How vaccines work | https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work ; owid:vaccination
 The human microbiome | https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-microbiome ; https://nutritionsource.hsph.harvard.edu/microbiome/
-Climate change | https://science.nasa.gov/climate-change/what-is-climate-change/ ; https://www.un.org/en/climatechange/what-is-climate-change
-Plate tectonics | natgeo:plate-tectonics ; https://pubs.usgs.gov/gip/dynamic/dynamic.html
 Entropy and thermodynamics | https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/ ; https://www.grc.nasa.gov/www/k-12/airplane/thermo2.html
-Dark matter and dark energy | https://science.nasa.gov/dark-matter/ ; https://science.nasa.gov/dark-energy/
-The periodic table | https://www.rsc.org/periodic-table/history ; https://www.energy.gov/science/doe-explainsthe-periodic-table
-Nuclear energy | owid:nuclear-energy ; https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work
-The immune system | https://www.niaid.nih.gov/research/immune-system-overview ; https://my.clevelandclinic.org/health/body/21196-immune-system
-How the brain works | https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain ; https://www.hopkinsmedicine.org/health/conditions-and-diseases/anatomy-of-the-brain
-Mass extinctions | owid:mass-extinctions ; natgeo:mass-extinctions
-The search for alien life | https://waitbutwhy.com/2014/05/fermi-paradox.html ; https://www.seti.org/fermi-paradox-0
-Space exploration | owid:space-exploration-satellites ; https://www.nasa.gov/history/
-The scientific method | sep:scientific-method ; https://undsci.berkeley.edu/understanding-science-101/how-science-works/
-Antibiotic resistance | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance ; owid:antibiotic-resistance-from-livestock
 Animal intelligence | sep:cognition-animal ; iep:animal-mind
-Stoicism | sep:stoicism ; https://dailystoic.com/what-is-stoicism-a-definition-3-stoic-exercises-to-get-you-started/
-Socrates and the Socratic method | sep:socrates ; iep:socrates
-Plato's allegory of the cave | iep:republic ; sep:plato-metaphysics
-Aristotle's virtue ethics | sep:ethics-virtue ; iep:virtue
-Existentialism | sep:existentialism ; iep:existent
-Utilitarianism | iep:util-a-r ; sep:utilitarianism-history
-Kant and the categorical imperative | sep:kant-moral ; iep:kantmeta
-Nietzsche | sep:nietzsche ; iep:nietzsch
+Stoicism (Epictetus, Seneca) | sep:stoicism ; https://dailystoic.com/what-is-stoicism-a-definition-3-stoic-exercises-to-get-you-started/
 Free will and determinism | sep:freewill ; iep:freewill
-Descartes and doubt | sep:descartes-epistemology ; iep:descarte
-The trolley problem | https://daily.jstor.org/trolley-problem/ ; sep:double-effect
 The ship of Theseus | sep:identity-time ; sep:material-constitution
 Ubuntu philosophy | iep:hunhu
-Logical fallacies | iep:fallacy ; https://effectiviology.com/guide-to-logical-fallacies/
-Occam's razor and mental models | https://fs.blog/mental-models/ ; https://fs.blog/occams-razor/
-How the internet works | https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/ ; https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
-How GPS works | https://ciechanow.ski/gps/ ; https://www.gps.gov/systems/gps/
-Why we have time zones | https://www.timeanddate.com/time/time-zones-history.html ; natgeo:time-zones
-The history of coffee | https://www.ncausa.org/About-Coffee/History-of-Coffee
-Why we have leap years | https://spaceplace.nasa.gov/leap-year/en/ ; https://airandspace.si.edu/stories/editorial/science-leap-year
-How planes fly | https://ciechanow.ski/airfoil/ ; https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/
-The Rosetta Stone | https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone
-The Library of Alexandria | https://www.historyofinformation.com/detail.php?id=12 ; https://ed.ted.com/lessons/what-really-happened-to-the-library-of-alexandria-elizabeth-cox
+Occam's razor | https://fs.blog/mental-models/ ; https://fs.blog/occams-razor/
 The Antikythera mechanism | https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979/
-The Great Pyramid's construction | https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/
 Roman concrete | https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106
-The golden ratio | https://www.mathsisfun.com/numbers/golden-ratio.html ; https://plus.maths.org/content/myths-maths-golden-ratio
-Prime numbers | https://t5k.org/notes/faq/why.html ; https://www.mathsisfun.com/prime_numbers.html
-The Monty Hall problem | https://betterexplained.com/articles/understanding-the-monty-hall-problem/ ; https://www.mathsisfun.com/data/probability-monty-hall.html
-Cryptography and secret codes | ibm:cryptography ; https://www.cloudflare.com/learning/ssl/what-is-encryption/
+Golden ratio myths | https://www.mathsisfun.com/numbers/golden-ratio.html ; https://plus.maths.org/content/myths-maths-golden-ratio
 The history of zero | https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/ ; https://www.scientificamerican.com/article/what-is-the-origin-of-zer/
-How music affects us | https://www.health.harvard.edu/blog/why-is-music-good-for-the-brain-2020100721062 ; https://www.hopkinsmedicine.org/health/wellness-and-prevention/keep-your-brain-young-with-music
-The psychology of colour | https://www.verywellmind.com/color-psychology-2795824 ; sep:color
-The Olympic Games | https://www.olympics.com/ioc/ancient-olympic-games ; https://www.penn.museum/sites/olympics/olympicorigins.shtml
-The shipping container | https://www.worldshipping.org/history ; https://www.freightos.com/the-history-of-the-shipping-container/
-The Tulip mania | https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413 ; https://publicdomainreview.org/collection/tulip-mania
-Memory palaces | https://artofmemory.com/blog/how-to-build-a-memory-palace/
-The butterfly effect | https://fs.blog/the-butterfly-effect/ ; sep:chaos
-Afrobeat and Fela Kuti | https://felakuti.com/us/about ; https://www.rockhall.com/fela-kuti
+The art of memory and the method of loci | https://artofmemory.com/blog/how-to-build-a-memory-palace/
 What makes a business work | https://steveblank.com/2010/01/25/whats-a-startup-first-principles/ ; https://www.strategyzer.com/library/the-business-model-canvas
-Entrepreneurship | https://paulgraham.com/start.html ; https://paulgraham.com/startupideas.html
-The lean startup | https://theleanstartup.com/principles ; https://steveblank.com/category/lean-launchpad/
 Product-market fit | https://pmarchive.com/guide_to_startups_part4.html ; https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/
-Value propositions | https://www.strategyzer.com/library/the-value-proposition-canvas ; https://www.nngroup.com/articles/value-proposition/
 Competitive advantage and moats | https://fs.blog/moats/ ; https://www.isc.hbs.edu/strategy/business-strategy/Pages/default.aspx
-Porter's five forces | https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
-SWOT analysis | https://www.mindtools.com/amtbj63/swot-analysis ; https://asana.com/resources/swot-analysis
 Disruptive innovation | https://www.christenseninstitute.org/theory/disruptive-innovation/
 Network effects | https://www.nfx.com/post/network-effects-manual ; https://a16z.com/all-about-network-effects/
-Economies of scale | https://fs.blog/economies-scale-mental-model/
 Pricing strategy | https://www.joelonsoftware.com/2004/12/15/camels-and-rubber-duckies/ ; https://stripe.com/resources/more/pricing-strategies
-Branding | https://www.shopify.com/blog/how-to-build-a-brand
-Marketing fundamentals | https://www.ama.org/the-definition-of-marketing-what-is-marketing/ ; https://blog.hubspot.com/marketing/what-is-marketing
 Sales and the art of selling | https://blog.hubspot.com/sales/what-is-sales ; https://www.ycombinator.com/library/6h-how-to-get-your-first-customers
 Negotiation | https://www.pon.harvard.edu/daily/negotiation-skills-daily/what-is-negotiation/ ; https://www.kalzumeus.com/2012/01/23/salary-negotiation/
 Reading a balance sheet | https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide ; https://online.hbs.edu/blog/post/how-to-read-a-balance-sheet
-Cash flow and profit | https://online.hbs.edu/blog/post/cash-flow-vs-profit ; https://stripe.com/resources/more/cash-flow-management-101
 Unit economics | https://www.forentrepreneurs.com/saas-metrics-2/ ; https://a16z.com/16-startup-metrics/
 Fundraising and venture capital | https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising ; https://paulgraham.com/fr.html
-Bootstrapping a business | https://stripe.com/guides/atlas/business-of-saas ; https://stripe.com/resources/more/bootstrapping-a-startup
-Leadership | https://www.ccl.org/articles/leading-effectively-articles/what-is-leadership-a-definition/ ; https://online.hbs.edu/blog/post/leadership-vs-management
 Building a company culture | https://a16z.com/programming-your-culture/ ; https://www.shrm.org/topics-tools/tools/toolkits/understanding-developing-organizational-culture
-Managing people | https://randsinrepose.com/archives/the-update-the-vent-and-the-disaster/ ; https://rework.withgoogle.com/intl/en/guides/managers-identify-what-makes-a-great-manager
-Project management | https://www.pmi.org/about/what-is-project-management ; https://www.atlassian.com/project-management
-Supply chains | ibm:supply-chain-management
-Franchising | https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise ; https://www.franchise.org/faqs/basics/what-is-a-franchise
-Corporate governance | https://www.oecd.org/en/topics/corporate-governance.html ; https://www.icaew.com/technical/corporate-governance/principles/principles-articles/does-corporate-governance-matter
 Why businesses fail | https://www.cbinsights.com/research/report/startup-failure-reasons-top/ ; https://paulgraham.com/startupmistakes.html
 Business in Africa | https://www.afdb.org/en/knowledge/publications/african-economic-outlook ; https://www.worldbank.org/en/region/afr/overview
-# Second overviews for topics whose other articles could not be confirmed
-Stress and resilience | wp:Stress_(biology)
-Micro and macroeconomics | wp:Microeconomics
-Market structures | wp:Perfect_competition
-Fiscal and monetary policy | wp:Fiscal_policy
-Recessions and economic cycles | wp:Recession
-Comparative economic systems | wp:Capitalism
-Classical and Keynesian economics | wp:Classical_economics
-Purchasing power | wp:Purchasing_power
-Labor economics | wp:Unemployment
-Consumer behavior | wp:Consumerism
-Creative destruction | wp:Joseph_Schumpeter
-The Mongol Empire | wp:Genghis_Khan
-The Gupta Empire | wp:Chandragupta_II
-The transatlantic slave trade | wp:Middle_Passage
-The unification of Germany | wp:Otto_von_Bismarck
-The partition of India | wp:Radcliffe_Line
-Arctic geopolitics | wp:Arctic_Council
-Political economy | wp:The_Wealth_of_Nations
-Decentralization | wp:Subsidiarity
-Accountability | wp:Transparency_(behavior)
-Psycholinguistics | wp:Language_processing_in_the_brain
-Media and communication | wp:Marshall_McLuhan
-Chinua Achebe and Things Fall Apart | wp:Chinua_Achebe
-The origins of writing | wp:Cuneiform
-AI and jobs | wp:Automation
-AI in education | wp:Intelligent_tutoring_system
-The prophets of Israel | wp:Nevi'im
-The parables of Jesus | wp:Parable_of_the_Good_Samaritan
-The Sermon on the Mount | wp:Beatitudes
-C. S. Lewis and Mere Christianity | wp:C._S._Lewis
-The Antikythera mechanism | wp:Antikythera_wreck
-Memory palaces | wp:Art_of_memory
-Economies of scale | wp:Mass_production
-Corporate governance | wp:Board_of_directors
-Imposter syndrome | wp:Self-esteem
-Why we dream | wp:Rapid_eye_movement_sleep
-Grief | wp:Five_stages_of_grief
-Inflation and deflation | wp:Deflation
-Interest rates and opportunity cost | wp:Interest_rate
-Supply and demand | wp:Economic_equilibrium
-Flow state | wp:Mihaly_Csikszentmihalyi
-Emotional intelligence | wp:Daniel_Goleman
-Cognitive load | wp:Working_memory
-Managing people | wp:Peter_Drucker
-Scarcity | wp:Post-scarcity
-The fall of Rome | wp:Sack_of_Rome_(410)
-The placebo effect | wp:Nocebo
-Magical realism | wp:One_Hundred_Years_of_Solitude

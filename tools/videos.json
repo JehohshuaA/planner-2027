@@ -1,33 +1,1900 @@
 {
-"Consciousness and automatic processes": ["jReX7qKU2yc","2B66g2DBmMc","YNmMLHN2d20"],
-"Neuroplasticity": ["BFKoCAB6e6w","YY4YloRKU70","XBHCCBXA8Qk"],
-"Information processing": ["CbVqIRj_gPk","HpPpryE9Blc","x-NJae1Sxr0"],
-"Emotion and reasoning": ["kmPzkXaUz-E","vFlwZ2Jtd0k","KM7FEG2wKco"],
-"Memory and attention": ["bSycdIx-C48","HVWbrNls-Kw","nryAhJ_B3Ys"],
-"Cognitive biases": ["DqnXCKK-4Nc","4kwan-Utwu4","JQTOaKenWEg"],
-"Conformity and groupthink": ["RS3SGftU_Fg","2FWfadaU4d8","iRh5qy09nNw"],
-"Social proof and peer pressure": ["n5EBEicC_kc","FDZ_gG3axYs","mMjWuuZuOn0"],
-"The bystander effect": ["qwomZvdvZvU","WKBJ6eyByIQ","mCDhsojQI8o"],
-"Attribution and attachment": ["WjOowWxOXCg","a-iL8QYm08U","RFLVxMVT6Fc"],
-"Social conditioning": ["K-RvJQxqVQc","dYn7Sj8_-4M","QQE7xpa8EaU","yOyw-9pU05s"],
-"Personality": ["IB1FVbo8TSs","NclNS-rwSaI","3SRCLSaE9IQ"],
-"Social identity": ["kGd_4En1z34","asbfThj-f4Q","y7RYjAbnFUM"],
-"Cognitive dissonance": ["cziOImY71FI","korGK0yGIDo","keuJs7KJzlA","qHjYk7rL4UA"],
-"Behavioral and social psychology": ["h6HLDV0T5Q8","KVHUP-cEUBg","V2_pPxgUpX0"],
-"Decision making": ["V2EMuoM5IX4","9X68dm92HVI","VO6XEQIsCoM"],
-"Learned helplessness": ["zUuH8DzNasM","NLe658Z8Uag","8bW4TM28smQ"],
-"Social influence": ["UGxGDdQnC1Y","wI3dsv3nzlo","fPz2KDOfVrI"],
-"Intrinsic and extrinsic motivation": ["qQlMBUy2hdM","36AF04wAnMs","dyDBvjr-cow"],
-"Perception of reality": ["lyu7v7nWzfo","z7_LwuuPsAE","pHsNnCQdPwc","RYxNY7fXt4k"],
-"Habit formation": ["Wcs2PFz5q6g","mzRTry8G_cw","sJqKqF4B43g"],
-"Classical conditioning": ["jd7Jdug5SRc","U8J4KvBjoJE","4YD1VIduhEs","3EBg85Y6vjw"],
-"Operant conditioning": ["ne6o-uPJarA","_Uo4b7leoEA","vtrZWizxdZk","XioTpbWHjBg"],
-"Maslow's hierarchy of needs": ["L0PKWTta7lU","ySMGHrwrDKQ","9DJQuWEQhFg","6P0A0YBBjow"],
-"The Dunning-Kruger effect": ["h6MYgs0kyzI","lnK0droqkvI","4FGnb2lgPBA","w3PMzNuL41M"],
-"Confirmation bias": ["vKA4w2O61Xo","7gOQ2cbywn4","vDN62xSTXfU","wo3xpigIjts"],
-"The placebo effect": ["z03FQGlGgo0","dunb_We6ePo","bbu6DolnUfM","z_U6H6GmqSc"],
-"Growth mindset": ["UTtOTKNwWrE","x-bHvIibQpw","T-Rt7O2jYe4","IYi7QzlLO8E"],
-"Flow state": ["oGJi7i1Ife0","1zLaYx7YPVc","LejrfMcCHPI","o2C9P6TTVg8"],
-"Emotional intelligence": ["erfgEHHfFkU","lBUjfJJEqSM","5eKgBZ3f4bI","X2Vk9uuFn-Q"],
-"Cognitive load": ["aCQkYcow7UM","EX3ppZMDOgk","KbzmM30NXNQ","lKyUihBWU_s"]
+ "Consciousness and automatic processes": [
+  "jReX7qKU2yc",
+  "2B66g2DBmMc",
+  "YNmMLHN2d20"
+ ],
+ "Neuroplasticity": [
+  "BFKoCAB6e6w",
+  "YY4YloRKU70",
+  "XBHCCBXA8Qk"
+ ],
+ "Information processing": [
+  "CbVqIRj_gPk",
+  "HpPpryE9Blc",
+  "x-NJae1Sxr0"
+ ],
+ "Emotion and reasoning": [
+  "kmPzkXaUz-E",
+  "vFlwZ2Jtd0k",
+  "KM7FEG2wKco"
+ ],
+ "Memory and attention": [
+  "bSycdIx-C48",
+  "HVWbrNls-Kw",
+  "nryAhJ_B3Ys"
+ ],
+ "Cognitive biases": [
+  "DqnXCKK-4Nc",
+  "4kwan-Utwu4",
+  "JQTOaKenWEg"
+ ],
+ "Conformity and groupthink": [
+  "RS3SGftU_Fg",
+  "2FWfadaU4d8",
+  "iRh5qy09nNw"
+ ],
+ "Social proof and peer pressure": [
+  "n5EBEicC_kc",
+  "FDZ_gG3axYs",
+  "mMjWuuZuOn0"
+ ],
+ "The bystander effect": [
+  "qwomZvdvZvU",
+  "WKBJ6eyByIQ",
+  "mCDhsojQI8o"
+ ],
+ "Attribution and attachment": [
+  "WjOowWxOXCg",
+  "a-iL8QYm08U",
+  "RFLVxMVT6Fc"
+ ],
+ "Social conditioning": [
+  "K-RvJQxqVQc",
+  "dYn7Sj8_-4M",
+  "QQE7xpa8EaU",
+  "yOyw-9pU05s"
+ ],
+ "Personality": [
+  "IB1FVbo8TSs",
+  "NclNS-rwSaI",
+  "3SRCLSaE9IQ"
+ ],
+ "Social identity": [
+  "kGd_4En1z34",
+  "asbfThj-f4Q",
+  "y7RYjAbnFUM"
+ ],
+ "Cognitive dissonance": [
+  "cziOImY71FI",
+  "korGK0yGIDo",
+  "keuJs7KJzlA",
+  "qHjYk7rL4UA"
+ ],
+ "Behavioral and social psychology": [
+  "h6HLDV0T5Q8",
+  "KVHUP-cEUBg",
+  "V2_pPxgUpX0"
+ ],
+ "Decision making": [
+  "V2EMuoM5IX4",
+  "9X68dm92HVI",
+  "VO6XEQIsCoM"
+ ],
+ "Learned helplessness": [
+  "zUuH8DzNasM",
+  "NLe658Z8Uag",
+  "8bW4TM28smQ"
+ ],
+ "Social influence": [
+  "UGxGDdQnC1Y",
+  "wI3dsv3nzlo",
+  "fPz2KDOfVrI"
+ ],
+ "Intrinsic and extrinsic motivation": [
+  "qQlMBUy2hdM",
+  "36AF04wAnMs",
+  "dyDBvjr-cow"
+ ],
+ "Perception of reality": [
+  "lyu7v7nWzfo",
+  "z7_LwuuPsAE",
+  "pHsNnCQdPwc",
+  "RYxNY7fXt4k"
+ ],
+ "Habit formation": [
+  "Wcs2PFz5q6g",
+  "mzRTry8G_cw",
+  "sJqKqF4B43g"
+ ],
+ "Classical conditioning": [
+  "jd7Jdug5SRc",
+  "U8J4KvBjoJE",
+  "4YD1VIduhEs",
+  "3EBg85Y6vjw"
+ ],
+ "Operant conditioning": [
+  "ne6o-uPJarA",
+  "_Uo4b7leoEA",
+  "vtrZWizxdZk",
+  "XioTpbWHjBg"
+ ],
+ "The Dunning-Kruger effect": [
+  "h6MYgs0kyzI",
+  "lnK0droqkvI",
+  "4FGnb2lgPBA",
+  "w3PMzNuL41M"
+ ],
+ "The placebo effect": [
+  "z03FQGlGgo0",
+  "dunb_We6ePo",
+  "bbu6DolnUfM",
+  "z_U6H6GmqSc"
+ ],
+ "Flow state": [
+  "oGJi7i1Ife0",
+  "1zLaYx7YPVc",
+  "LejrfMcCHPI",
+  "o2C9P6TTVg8"
+ ],
+ "Loss aversion": [
+  "ordixI8HIew",
+  "LBNtChg4t4k",
+  "rqea2nW5IMg"
+ ],
+ "The Milgram experiment": [
+  "vuMt8b4UrcI",
+  "y6GxIuljT3w",
+  "PJFzqfLMBIw"
+ ],
+ "Why we dream": [
+  "2W85Dwxx218",
+  "e1D_1MkFwN0",
+  "XK4yjmApcHo"
+ ],
+ "Psychology of money": [
+  "TJDcGv9OH4Q",
+  "Ow-EFNVDT-A",
+  "_5ecgEXLoCA"
+ ],
+ "Loneliness and connection": [
+  "n3Xv_g3g-mA",
+  "qdBavW0x62k",
+  "sfA3TQXvN6E"
+ ],
+ "Grief": [
+  "BwPoqQPynEc",
+  "Zk7pOnUPL74",
+  "Jl7axuIeVxI"
+ ],
+ "Freud and the unconscious": [
+  "mQaqXK7z9LM",
+  "_P7RJ7v7Oqg",
+  "mKG-PEVYOR8"
+ ],
+ "Micro and macroeconomics": [
+  "nJbWj_kHCJQ",
+  "1UxA6JzoT-4",
+  "VuBLmyE08nE"
+ ],
+ "Supply and demand": [
+  "g9aDizJpd_s",
+  "_TsyUrSkRqU",
+  "kIFBaaPJUO0"
+ ],
+ "Inflation and deflation": [
+  "867AUDQ9DQc",
+  "MAvHgmewRDM",
+  "T8-85cZRI9o"
+ ],
+ "Interest rates and opportunity cost": [
+  "BQQ1HFobVPQ",
+  "x-hYzRncxTc",
+  "K8p0F92gVUM"
+ ],
+ "Market structures": [
+  "9Hxy-TuX9fs",
+  "zVaQsjVwVzo",
+  "RSSCd30HC-8"
+ ],
+ "Fiscal and monetary policy": [
+  "ntxMOKXHlfo",
+  "o0Yt6buayZ4",
+  "otmgFQHbaDo"
+ ],
+ "GDP and economic growth": [
+  "iLom1WlqwS0",
+  "Wy4TGV-tPd8",
+  "khDAji7dXw0"
+ ],
+ "Recessions and economic cycles": [
+  "SwaCg7Gwtzw",
+  "Y5jr_zv2Y9M",
+  "BHw4NStQsT8"
+ ],
+ "Income inequality": [
+  "0xMCWr0O3Hs",
+  "Ot4qdCs54ZE",
+  "rEnf_CFoyv0"
+ ],
+ "The global economy": [
+  "pQCJmxEOzhs",
+  "oYfypd4aqWw",
+  "geoe-6NBy10"
+ ],
+ "Comparative economic systems": [
+  "B43YEW2FvDs",
+  "X0ak8ID7zY8",
+  "sHkviUk_47k"
+ ],
+ "Classical and Keynesian economics": [
+  "hPkh8kOldU4",
+  "xXNrloLHOzI",
+  "VCs-KfpjlCk"
+ ],
+ "Behavioral economics": [
+  "dqxQ3E1bubI",
+  "Fa-mIosWOK8",
+  "0eyIz6q6UX0",
+  "1e6vRKNVLB8"
+ ],
+ "Game theory": [
+  "PCcVODWm-oY",
+  "MHS-htjGgSY",
+  "3Y1WpytiHKE"
+ ],
+ "Monopolies and oligopolies": [
+  "Sb_-wfmJnHA",
+  "N0L00FZnhtg",
+  "ZiuBWSFlfoU"
+ ],
+ "Purchasing power": [
+  "FG7fAothhJM",
+  "13y49v0Zp1c",
+  "S5xqBK6s4bI"
+ ],
+ "Labor economics": [
+  "mWwXmH-n5Bo",
+  "Cm69zTuUzMI",
+  "IRp4Octc7ow"
+ ],
+ "Economic development": [
+  "6MK6tuZ7Rws",
+  "wm48fPhyPC0",
+  "OGO2As7elBg"
+ ],
+ "International monetary systems": [
+  "S-6WNmL26wE",
+  "dRHTqbnXMyM",
+  "doyLcSCUJDw"
+ ],
+ "The informal economy": [
+  "d0a0eXJ5TJM",
+  "HPK5rLQpSwQ",
+  "7XkM-RfFTqs"
+ ],
+ "Consumer behavior": [
+  "1exopHOl1jo",
+  "FKSHiwoV1D8",
+  "s-t-PqOaX1E"
+ ],
+ "Public goods and externalities": [
+  "K4qvB7KXAw4",
+  "qn2BmynJ8ps",
+  "2DYntAGD3wg"
+ ],
+ "Scarcity": [
+  "iy-fhpbTH9E",
+  "gg_qfPRd-mo",
+  "fSo777le8qo"
+ ],
+ "The 2008 financial crisis": [
+  "GPOv72Awo68",
+  "APlGPpM-nBo",
+  "KE-WJevx-7c"
+ ],
+ "How central banks work": [
+  "OS8BqRjO-ZA",
+  "-dwdFRP1ipY",
+  "fTTGALaRZoc"
+ ],
+ "Creative destruction": [
+  "JEOhaCUFYFU",
+  "NSpz0kGb3dg",
+  "lH2kSCPyZQ8"
+ ],
+ "Cryptocurrency and blockchain": [
+  "VL-SzuA_pYE",
+  "KEgOmklwjfQ",
+  "SSo_EIwHSd4"
+ ],
+ "Mesopotamia": [
+  "xVf5kZA0HtQ",
+  "ZedmncHt3OQ",
+  "odjBKU0JjiU"
+ ],
+ "The Byzantine Empire": [
+  "Okph9wt8I0A",
+  "H_2E0RxVHH4",
+  "ZfItvMncA58"
+ ],
+ "The Ottoman Empire": [
+  "LNZqwfCT5Zg",
+  "PWg0tae_QT0",
+  "ZUWzm7yb5oA"
+ ],
+ "The Mongol Empire": [
+  "wUVvTqvjUaM",
+  "f_rU7_q4qoM",
+  "CUQhuC31ieI"
+ ],
+ "The Persian Empire": [
+  "yN4F25Of3E4",
+  "ZoH2UQZBaPY",
+  "zoyctsgMwq0"
+ ],
+ "The Gupta Empire": [
+  "Vu7myRpw4m4",
+  "ZoHKHm3_mYs",
+  "KH89FuKd6Co"
+ ],
+ "The Han dynasty": [
+  "5Vm4Fg26e20",
+  "VHcfv9kbl9U",
+  "qcftOeWaDIQ"
+ ],
+ "The Aztec civilization": [
+  "urFpctOmJZY",
+  "y0fFpNyNJsM",
+  "H-n2iy_EBrY"
+ ],
+ "The Maya civilization": [
+  "YW0rLAX3y-c",
+  "Q6eBJjdca14",
+  "5ZYb5jPtG9Q"
+ ],
+ "The Protestant Reformation": [
+  "cXYyIBdBubE",
+  "IATyzSAjC1w",
+  "1o8oIELbNxE"
+ ],
+ "The transatlantic slave trade": [
+  "3NXC4Q_4JVg",
+  "S72vvfBTQws",
+  "698bUdTXy2I"
+ ],
+ "The Meiji Restoration": [
+  "Oc_un-o4hGc",
+  "Y_b58Rpg2YY",
+  "rHgbG1HsIrY"
+ ],
+ "The unification of Germany": [
+  "tq91I3TnWu4",
+  "NZjD_WrQAPs",
+  "CmB_1zd5_hY"
+ ],
+ "The history of world trade": [
+  "Q7xp1-VvtZ0",
+  "vfe-eNq-Qyg",
+  "pfXc9LTqg-Y"
+ ],
+ "The Roman Republic": [
+  "qn00BHa7UcU",
+  "oPf27gAup9U",
+  "VTQ7P2F1c6Y"
+ ],
+ "The fall of Rome": [
+  "EIkeRBP5nDg",
+  "3PszVWZNWVA",
+  "KJz15Y6hKMM"
+ ],
+ "The Mali Empire and Mansa Musa": [
+  "PklvEBzRj-4",
+  "a-sThie2xVE",
+  "LFlKbx9NZKg"
+ ],
+ "The Benin Empire and its bronzes": [
+  "YJIkhMi_6PU",
+  "nUsjmh0ktno",
+  "42ssAMnx0xU"
+ ],
+ "The Inca Empire": [
+  "UO5ktwPXsyM",
+  "k__GbOiOYz4",
+  "iYYfg2tph3w"
+ ],
+ "The Silk Road": [
+  "J-pfeFbssMw",
+  "vn3e37VWc0k",
+  "EbqeLTM7iSM"
+ ],
+ "The Black Death": [
+  "MYnMXEcHI7U",
+  "uNm0d7-OLKY",
+  "m5q-PIN3KSE"
+ ],
+ "The Scramble for Africa": [
+  "3fX9mW3MUjs",
+  "5uMF9j8FTtI",
+  "hZvUAlxtpB4"
+ ],
+ "The partition of India": [
+  "3AsvcUn3XQc",
+  "2aNCSjqzIss",
+  "OnTYLyNUPMc"
+ ],
+ "African independence movements": [
+  "iwQEXRTNOQE",
+  "CgzSnZidGuU",
+  "vYHuguvTXmc"
+ ],
+ "Political geography": [
+  "fjnBhcSXV48",
+  "3YY01eyW5aE",
+  "BYMBci_vOnk"
+ ],
+ "Nation-states and sovereignty": [
+  "0EggqmMixig",
+  "uFHwz5ZW15E",
+  "IZBrniZx-Gw"
+ ],
+ "Geopolitical power": [
+  "EUowNpYL120",
+  "zZJFozFsnIU",
+  "9tx40k42RO0",
+  "7Bm3PQPnQFQ"
+ ],
+ "The UN, WTO and IMF": [
+  "j04P3SBBfAw",
+  "bnagSbIX2E8",
+  "2dudo0bOOXw"
+ ],
+ "Diplomacy and foreign policy": [
+  "PMhIQNkO_Y0",
+  "LdKFN1g62PM",
+  "BL_B4TwFOFg"
+ ],
+ "International trade": [
+  "HfN8BnRJryQ",
+  "YiZn5fpPHgY",
+  "h2M6lbuhQrE"
+ ],
+ "Soft power and hard power": [
+  "lbhW36k_xAU",
+  "_58v19OtIIg",
+  "2PDIlxIfdao"
+ ],
+ "Military alliances": [
+  "k7A_hUVBGq0",
+  "-lyFoVESKs8",
+  "RDH366tORKM"
+ ],
+ "Territorial disputes": [
+  "TKXldNsmRaw",
+  "-2v6EJE3XKo",
+  "ZO42TQkYdxA"
+ ],
+ "Natural resources and energy": [
+  "IgMpfnuLX28",
+  "HA8-zysCxE4",
+  "084-mcm3oao"
+ ],
+ "Shifts in global power": [
+  "796LfXwzIUk",
+  "9FLBSJmty0c",
+  "jOw6GdJD5mA"
+ ],
+ "Realism and liberalism": [
+  "RXllDh6rD18",
+  "Hl43BizGd5c",
+  "FDt-Q0Sw8gM"
+ ],
+ "The Thucydides trap": [
+  "JGjjnK15pks",
+  "_rJsggXC5qI",
+  "GAJ6SXMb-YI"
+ ],
+ "Strategic chokepoints": [
+  "aq5s7-o2LuI",
+  "nPfofGLVe7o",
+  "x-Yz-r99Wr4"
+ ],
+ "Nuclear deterrence": [
+  "nH6xkjMNdnk",
+  "MgiqX_-CUjo",
+  "UHIsdbvsuOY"
+ ],
+ "The Global South": [
+  "iykqxaPlGs4",
+  "P_PZncm2MMw",
+  "Y0h8Pkh_yPg"
+ ],
+ "Multilateralism": [
+  "3v3A5CJ7gdM",
+  "lDeKV-5fC2w",
+  "2jAkc-x3iPA"
+ ],
+ "International law": [
+  "kfifBxyQ4fw",
+  "0ViSYjt-wGw",
+  "iua5L5MGQmw"
+ ],
+ "Refugees": [
+  "25bwiSikRsI",
+  "vwSOds50Afk",
+  "EFBBQ4GocfI"
+ ],
+ "The African Union and ECOWAS": [
+  "i6q0gIxg3Mc",
+  "H7SJPNPz8oI",
+  "9BWTRxRl3dI"
+ ],
+ "Semiconductors and chip wars": [
+  "o9g49L-MmeE",
+  "_TOCRjF9WuE",
+  "xMoADouJ8P4"
+ ],
+ "Water conflicts": [
+  "vB68xvRb2T4",
+  "D14npWC_JN0",
+  "C65iqOSCZOY"
+ ],
+ "Political ideologies": [
+  "j_k_k-bHigM",
+  "iWUGzSnlNAk",
+  "9cz4ikFcwMY",
+  "09dFX0itRrY"
+ ],
+ "Democracy and authoritarianism": [
+  "5YU9djt_CQM",
+  "LBFXD06fudM",
+  "n1tXjJobjfs"
+ ],
+ "Institutions and separation of powers": [
+  "0bf3CwYCxXw",
+  "_882Xztbh5Q",
+  "Zh-RRJ_CauY"
+ ],
+ "Constitutional law": [
+  "RwgCFYF_4VU",
+  "Qd5NMftNXI4",
+  "_1h26toCbOk"
+ ],
+ "Legislative, executive and judicial branches": [
+  "uUqeAsogI70",
+  "OvwlRTYvU8o",
+  "2SCu5hdEAuo"
+ ],
+ "Electoral systems": [
+  "PaxVCsnox_4",
+  "OvLYMY1ETsY",
+  "IgMZuYwdeuE"
+ ],
+ "Public policy": [
+  "ipm5Bk10Fio",
+  "5E_A67s8i2E",
+  "vjVynLvfbOo"
+ ],
+ "Political economy": [
+  "Icv9MxTuaTU",
+  "cRyYB265tX8",
+  "cJRQkwMyup8"
+ ],
+ "Corruption and governance": [
+  "gn4S7lQ111M",
+  "MdKq1L1LuLc",
+  "96TmkRP6K2U"
+ ],
+ "Civil liberties and human rights": [
+  "eoylR5yJjZE",
+  "loI96F57G9g",
+  "lCJ1spHQcKY"
+ ],
+ "Federal and unitary states": [
+  "MxoEqSX7w0A",
+  "Zu3dHmFMQBw",
+  "md2ZHlyYOsc"
+ ],
+ "Populism and nationalism": [
+  "uMNwUh0X5eI",
+  "tS8bZY7wWzU",
+  "_uA1GBzXzr4"
+ ],
+ "Polarization": [
+  "uQRjnM9hQDk",
+  "3kU1-D3rktI",
+  "-N2RDWl_q8I"
+ ],
+ "Interest groups and lobbying": [
+  "bOvBA7oIIgc",
+  "-rr81Uf10pc",
+  "2VC0BZEE8Fw"
+ ],
+ "Bureaucracy": [
+  "I8EQAnKntLs",
+  "4yI1gytXQGs",
+  "zp554tcdWO8"
+ ],
+ "Judicial review": [
+  "mWYFwl93uCM",
+  "YhhivF6tQuc",
+  "na6JXT_F0ZI"
+ ],
+ "Political legitimacy": [
+  "fTmZnME1t4s",
+  "dkMBPFq8-kA",
+  "RJ0fIW9Hkws"
+ ],
+ "Civil disobedience": [
+  "tewRUZKE-bU",
+  "gnodcLLEZw4",
+  "HEIT80HkrFM"
+ ],
+ "Election campaigns": [
+  "2A5QlpAyKSQ",
+  "tly8abRH4ws",
+  "TId3KA7mRKw",
+  "Aiy9k9T4BdQ"
+ ],
+ "Decentralization": [
+  "DMYNCiCGfN0",
+  "19tFfvuhLEU",
+  "jviFsd4hhfE"
+ ],
+ "Propaganda and public opinion": [
+  "WJLDgb8m3K0",
+  "T8L8tGErQPs",
+  "Gr4g1dqQL5g"
+ ],
+ "The social contract": [
+  "fI1t0dY5zoc",
+  "vobl7n4K1E4",
+  "vPwx8-mFvUs"
+ ],
+ "Socialism and communism": [
+  "B3u4EFTwprM",
+  "FrtDZ-LOXFw",
+  "zhLa6I72K_g"
+ ],
+ "Anarchism": [
+  "P-Ibq-9wulQ",
+  "bCAUmh99hMI",
+  "5Ocv71Nt-Lo"
+ ],
+ "Machiavelli and The Prince": [
+  "AOXl0Ll_t9s",
+  "bh561PbHSNo",
+  "EwWg2MDvHDI"
+ ],
+ "Hannah Arendt and totalitarianism": [
+  "FTQGLr95Oso",
+  "cgj7Uu8ps20",
+  "Qxns47taB5Y"
+ ],
+ "Nonviolent resistance": [
+  "OIpgrZ8yS-Q",
+  "rmOwgkCZQHg",
+  "a1kcR8eqNNk"
+ ],
+ "Misinformation and fake news": [
+  "hz6GULbowAk",
+  "-7ORAKULel4",
+  "OLu4AcRaK_o"
+ ],
+ "Linguistics": [
+  "3yLXNzDUH58",
+  "bzz1pFWAtMo",
+  "CDC19kEeKMA"
+ ],
+ "Sociolinguistics": [
+  "of4XzrbkknM",
+  "Luq8I3iCNMA",
+  "v3gvLzMvXx8"
+ ],
+ "Psycholinguistics": [
+  "A5uNFKEn4_A",
+  "V0CX_5jKJYI",
+  "sbHG1lwK7O4"
+ ],
+ "Language acquisition": [
+  "Ccsf0yX7ECg",
+  "Qh8QlfYLUO0",
+  "fazhIMaC9R8"
+ ],
+ "Shakespeare": [
+  "G-HGVwvBs7c",
+  "GoPIcBwR1vA",
+  "I5lsuyUNu_4"
+ ],
+ "Postcolonial literature": [
+  "1nC428rtMB8",
+  "jbLyd0mQwIk",
+  "c99SbGYKrGw"
+ ],
+ "Literary criticism": [
+  "f31V4XiPBdI",
+  "_Vh2miANqUA",
+  "-yg7yHCAows"
+ ],
+ "Semantics": [
+  "6geQjY8b7sA",
+  "MlRNrSajB-0",
+  "e_3h0fB8Rhg"
+ ],
+ "Pragmatics": [
+  "MPwpk-YgvjQ",
+  "we6uSVf4qss",
+  "dsPswzOBsK0"
+ ],
+ "Code-switching": [
+  "Bo3hRq2RnNI",
+  "4q9tjiXK-o0",
+  "7Na4UvRIhu4"
+ ],
+ "How languages evolve": [
+  "iWDKsHm6gTA",
+  "nd5cklw6d6Q",
+  "dNkMC92kFLA"
+ ],
+ "Media and communication": [
+  "AD7N-1Mj-DU",
+  "QGeHS4jO0X0",
+  "qE-B_XkoAgQ"
+ ],
+ "Modern poetry": [
+  "JwhouCNq-Fc",
+  "z0BUYzMypi8",
+  "MHi_bz43dfg"
+ ],
+ "Chinua Achebe and Things Fall Apart": [
+  "1AoTU2YvOR0",
+  "w1Kw94qjdQA",
+  "JHF_w0gkyiI"
+ ],
+ "The origins of writing": [
+  "HyjLt_RGEww",
+  "rRMC_8KSi64",
+  "j7nM3YOwu00"
+ ],
+ "Magical realism": [
+  "oyv-eJRRozs",
+  "WnD7L6395NI",
+  "UI9I2p71ct0"
+ ],
+ "Endangered languages": [
+  "wxLRi2GpBQc",
+  "ifugDhPAbJ8",
+  "D7HZOsQYx_U"
+ ],
+ "The Turing test": [
+  "3wLqsRLvV-c",
+  "Qbp3LJvcX38",
+  "uSMm6p8H_LA"
+ ],
+ "How backpropagation works": [
+  "Ilg3gGewQ5U",
+  "IN2XmBhILt4",
+  "mH9GBJ6og5A"
+ ],
+ "Reinforcement learning": [
+  "nIgIv4IfJ6s",
+  "Z-T0iJEXiwM",
+  "T_X4XFwKX8k"
+ ],
+ "The transformer and attention": [
+  "ZXiruGOCn9s",
+  "eMlx5fFNoYc",
+  "fjJOgb-E41w"
+ ],
+ "Large language models": [
+  "LPZh9BOjkQs",
+  "5sLYAQS9sWQ",
+  "zizonToFXDs"
+ ],
+ "How AI models are trained": [
+  "JRArFxEfyQU",
+  "8xcMgNFUswo",
+  "PWDhTBd3cZI"
+ ],
+ "AI hallucinations": [
+  "cfqtFvWOfg0",
+  "005JLRt3gXI",
+  "xaEgbDa1KSI"
+ ],
+ "AI agents": [
+  "F8NKVhkZZWI",
+  "Zqno_vux6d8",
+  "FwOTs4UxQS4"
+ ],
+ "Diffusion models and AI images": [
+  "1CIpzeNxIhU",
+  "x2GRE-RzmD8",
+  "fbLgFrlTnGU"
+ ],
+ "AlphaGo and game-playing AI": [
+  "SUbqykXVx0A",
+  "Pd-kOPyVvRc",
+  "GVQOLslKl30"
+ ],
+ "AlphaFold and protein folding": [
+  "P_fHJIYENdI",
+  "gg7WjuFs8F4",
+  "cx7l9ZGFZkw"
+ ],
+ "AI alignment": [
+  "Sp3aCsQUsDc",
+  "9ciDaHrsPDQ",
+  "IPmt8b-qLgk"
+ ],
+ "AI safety and existential risk": [
+  "qe9QSCF-d88",
+  "czFRwQSDkgw",
+  "L8HdlknRkA4"
+ ],
+ "AI and jobs": [
+  "cJfKqKEyw1o",
+  "qflh4GKbmVQ",
+  "fpHOCyFesxI"
+ ],
+ "AI and copyright": [
+  "bRqwTP2eKJY",
+  "jeLX5eJBNj8",
+  "Mb1m7VQIuXA"
+ ],
+ "The energy cost of AI": [
+  "MJQIQJYxey4",
+  "cz3AYYZBiGs",
+  "b0C56yqIkbk"
+ ],
+ "Scaling laws and AI chips": [
+  "d6Ed5bZAtrM",
+  "GrloGdp5wdc",
+  "7hbf4klU3ks"
+ ],
+ "Artificial general intelligence": [
+  "0MvcuIrects",
+  "LhLyOWoUnDI",
+  "BTQhhj0NLe0"
+ ],
+ "Judaism": [
+  "g9b48p9NaYc",
+  "0VAylWxDQfk",
+  "bvyxS62guos"
+ ],
+ "Islam: beliefs and practice": [
+  "TpcbfxtdoI8",
+  "WxuHBTES2-s",
+  "4lH2C63CFKY"
+ ],
+ "Hinduism": [
+  "Yw-1HeEIf5M",
+  "xlBEEuYIWwY",
+  "b0426Roua4A"
+ ],
+ "Buddhism": [
+  "e8FLcGEXsO0",
+  "w88sWMukcO4",
+  "lNdgT6VCuu0"
+ ],
+ "Sikhism": [
+  "MWsClPXLApA",
+  "925fZ4WKISo",
+  "Mr4-fuUJsEc"
+ ],
+ "Taoism": [
+  "JJ7fTJb6RHc",
+  "Ug0rIG6ZctY",
+  "JtGtqmC5wU4"
+ ],
+ "Zoroastrianism": [
+  "F2tqV9u9vzY",
+  "Z30Z5cOR5BA",
+  "L-NGd5FyZsk"
+ ],
+ "How the Bible was put together": [
+  "2AuDhWiO2D4",
+  "nGqsyKO9EwU",
+  "aEAPWac19a4"
+ ],
+ "The Dead Sea Scrolls": [
+  "5UyVRScx6Bs",
+  "mIxxpesgY_I",
+  "kKjbc66qp3Y"
+ ],
+ "The historical Jesus": [
+  "SRfFLjWLybA",
+  "d_dOhg-Fpu0",
+  "fEDV_gas0ts"
+ ],
+ "The Council of Nicaea": [
+  "6d2lOQpuqd4",
+  "WSKBGdv07nQ",
+  "urmxOSO1eF8"
+ ],
+ "Augustine of Hippo": [
+  "hBAxUBeVfsk",
+  "GMg_jJ7nX_g",
+  "bMaSjAlWZ00"
+ ],
+ "John Calvin and Reformed theology": [
+  "KZARuVXiH8k",
+  "9ucUn2HevEw",
+  "bsfVWiu0GsA"
+ ],
+ "Christianity in Africa": [
+  "32cQSyxphTw",
+  "AitW0u2ZfFs",
+  "eWQrjBoT8BA"
+ ],
+ "The prophets of Israel": [
+  "edcqUu_BtN0",
+  "GVqoqv7RJ-4",
+  "ll4BvTZLgiU"
+ ],
+ "The Psalms as poetry": [
+  "j9phNEaPrv8",
+  "WdjRz2b8BZo",
+  "BVjShzpEwQk"
+ ],
+ "The problem of evil": [
+  "9AzNEG1GB-k",
+  "FfjrJH9PNPA",
+  "9pRzyioUKp0"
+ ],
+ "Arguments for God's existence": [
+  "FmTsS5xFA6k",
+  "42Eg6UUBqqo",
+  "8IrXoU1NKLg"
+ ],
+ "Free will and determinism": [
+  "vCGtkDzELAI",
+  "UebSfjmQNvs",
+  "xS8rSJr9bhI"
+ ],
+ "Einstein's relativity": [
+  "AInCqm5nCzw",
+  "yuD34tEpRFw",
+  "tzQC3uYL67U"
+ ],
+ "Quantum mechanics": [
+  "O6g-7rUgrdg",
+  "BHEhxPuMmQI",
+  "7kb1VT0J3DE"
+ ],
+ "The human microbiome": [
+  "VzPD009qTN4",
+  "B9RruLkAUm8",
+  "1sISguPDlhY"
+ ],
+ "Entropy and thermodynamics": [
+  "8N1BxHgsoOw",
+  "YM-uykVfq_E",
+  "ZsY4WcQOrfk"
+ ],
+ "Animal intelligence": [
+  "BDJ8xyQjyhM",
+  "6VfYyz8Zpho",
+  "3OdB6Zbd2XQ"
+ ],
+ "What makes a business work": [
+  "2DYYO1OXMtM",
+  "IP0cUBWTgpY",
+  "pESd5dDvbeA"
+ ],
+ "Product-market fit": [
+  "4hpP88Z16KM",
+  "0LNQxT9LvM0",
+  "_6pl5GG8RQ4"
+ ],
+ "Competitive advantage and moats": [
+  "OHCpUcerz1Q",
+  "qZFStmn7apM",
+  "FkmWzdztCqE"
+ ],
+ "Disruptive innovation": [
+  "qDrMAzCHFUU",
+  "q4K5KQ--F9I",
+  "Cu6J6taqOSg"
+ ],
+ "Network effects": [
+  "aoeal3ljnqw",
+  "q2W0c_jHdBw",
+  "7VTlzCmPT3A"
+ ],
+ "Pricing strategy": [
+  "xQWUm_eHjGk",
+  "sF6AMj3H0jg",
+  "SI2y3Me0aGk"
+ ],
+ "Sales and the art of selling": [
+  "6pY7EjqD3QA",
+  "fx5Du2gmWqw",
+  "zie_xSa2oRc"
+ ],
+ "Negotiation": [
+  "Z3HJCQJ2Lmo",
+  "MoGq6R-lVGA",
+  "90svIa07ilQ"
+ ],
+ "Reading a balance sheet": [
+  "mnJDA3YXL9g",
+  "As1a2VgbdWg",
+  "7THNE8xEcHk"
+ ],
+ "Unit economics": [
+  "AMKgcBzK7cg",
+  "nCbDy7nrk3o",
+  "Ht-dp_V7RdM"
+ ],
+ "Fundraising and venture capital": [
+  "I6iQU4355Ng",
+  "D81y-kh11oI",
+  "wYWJ476o7nE"
+ ],
+ "Building a company culture": [
+  "F9OQhNgD_78",
+  "yBQ982meoa0",
+  "CmBWLlFh1Y4"
+ ],
+ "Why businesses fail": [
+  "sNLC7wbXEl0",
+  "nfXz2YcJlgs",
+  "A3g0yCii1Dc"
+ ],
+ "The history of zero": [
+  "RSIsGomGZcc",
+  "D-oxsEknlIc",
+  "DoUnPXxeEF8"
+ ],
+ "Leibniz's characteristica universalis": [
+  "iQtX-Cpr4Pw",
+  "oFmq5rgvqDA",
+  "wNlEQnFhANU",
+  "XZchD5kGrUo"
+ ],
+ "Ramon Llull's Ars Magna": [
+  "Opmb-mU-KPI",
+  "T3UxoMJjDD0",
+  "O_BHvKI_3ZM",
+  "QYUAulL7v7o"
+ ],
+ "The art of memory and the method of loci": [
+  "xsqzzW3Yl28",
+  "p9IOqd1LpkA",
+  "mh9B5UJbbRg",
+  "mI96Ph-yHcA"
+ ],
+ "Giordano Bruno's memory wheels": [
+  "gXyffDFrmcc",
+  "0cYDmaBXvJg",
+  "i_ZWco1uLDA"
+ ],
+ "Commonplace books": [
+  "aaHEgPk0tNM",
+  "L9awVwLDH18",
+  "LTbjlUe7vMk"
+ ],
+ "Luhmann's Zettelkasten": [
+  "wFZHuWLA09M",
+  "rOSZOCoqOo8",
+  "GpV47rUYk8I",
+  "CAerQtNkGT0"
+ ],
+ "The trivium and quadrivium": [
+  "4Ju4aL2WR2E",
+  "AjwbkGXUS9I",
+  "1YScxuOVRxo"
+ ],
+ "Progymnasmata": [
+  "0f0N-DbtotI",
+  "-zB6w2SrNH8",
+  "3SVQJkJtPJw",
+  "G6OJ7n3d6CY"
+ ],
+ "Medieval disputatio": [
+  "RvXUikzwGf8",
+  "KMVvjAGVwhQ",
+  "PH0tHn5hfpg",
+  "Ly9BPvFJfqo"
+ ],
+ "The Socratic elenchus": [
+  "4qY0-51hrBc",
+  "_VTdup6dQI0",
+  "DezY99wVtUQ"
+ ],
+ "Aristotle's Topics": [
+  "F1pkRWStNM0",
+  "xVrSO9ThZRY",
+  "Y2Do0UZ2o94",
+  "lkHs6y4S__Y"
+ ],
+ "Stoic logic": [
+  "81NASIzpBz0",
+  "bwCuyHG-BbA",
+  "YzVR05TavlY",
+  "w_4krNajjTM"
+ ],
+ "Mohist logic": [
+  "wGpSBsI4xf4",
+  "n2FXb4CcyJY",
+  "LrLhllVFgvM"
+ ],
+ "Nyāya epistemology": [
+  "xsw6511qDvY",
+  "4ZrkrK7t6ws",
+  "fH_YT1JpFck"
+ ],
+ "The Buddhist catuṣkoṭi": [
+  "gWZ-OnmKl70",
+  "b8mkAM3Nbx0",
+  "awzUd3wzTCM"
+ ],
+ "Jain syādvāda": [
+  "89rF-jEf_O8",
+  "J9dJhAoNmRE",
+  "aWqzIfgnEsQ",
+  "Ks3tnkotBJc"
+ ],
+ "The Feynman technique": [
+  "_f-qkGJBPts",
+  "JmhfOjuAaew",
+  "IDB_3S1ezsc"
+ ],
+ "Spaced repetition": [
+  "cVf38y07cfk",
+  "Kl0RM_9cVzE",
+  "JZZSq0jptGk"
+ ],
+ "Interleaving": [
+  "l-1K61BalIA",
+  "fIv_5-ODuow",
+  "AWTYfzxBwPg",
+  "g2_GqJAmgv4"
+ ],
+ "The mnemonic major system": [
+  "nJGMXUJCB-4",
+  "IDJ9C83NQkU",
+  "VlRQ5RhOkps"
+ ],
+ "The pegword system": [
+  "3HRdNGL3PAQ",
+  "U2cqtA7b6cM",
+  "wmll39bgVjE"
+ ],
+ "Speed reading myths": [
+  "JL4WMHyUhdc",
+  "RmmQyE00vl4",
+  "BR1nEpd2C4I"
+ ],
+ "Lectio divina": [
+  "gKYEOc3ik9k",
+  "XsbHHgxNVHo",
+  "oP26opX4GNA",
+  "hhwRcg1mHec"
+ ],
+ "Talmudic study (chavruta)": [
+  "-XgHbqrj8JI",
+  "5ywPjJ1Immo",
+  "ehgdgVblCyE",
+  "437HLQuaY3o"
+ ],
+ "Scholasticism": [
+  "iloSlVMCKtE",
+  "GJvoFf2wCBU",
+  "qejS8De32jM"
+ ],
+ "Exchequer tally sticks": [
+  "0rxAYSXJ41Y",
+  "2DkyahZplFo",
+  "ldhpwIXorCw",
+  "HsSRXAO83Fw"
+ ],
+ "Hawala banking": [
+  "LC3UUcADoPk",
+  "qYqDDqXXfQ8",
+  "L-x8pPXdy-k",
+  "VW4qx5PTvP4"
+ ],
+ "Double-entry bookkeeping (Pacioli)": [
+  "cjO8qHM5Wjg",
+  "OoTc3wLTqkk",
+  "dKVBpjZ1SH4"
+ ],
+ "Cybernetics": [
+  "Oad8Ro8j_fE",
+  "0CgTWV4c3eU",
+  "DN248UKqoLA",
+  "pJHFPWXQ9gA"
+ ],
+ "Ashby's law of requisite variety": [
+  "bDRudRhNgy4",
+  "M8Lg7VfKpVY",
+  "L2gT1QuCBQ8"
+ ],
+ "Stafford Beer's Viable System Model": [
+  "gPnWVg7CSIg",
+  "BaLHocBdG3A",
+  "-iG1t7NpoPA"
+ ],
+ "Project Cybersyn": [
+  "1KzcZZ_3vL8",
+  "X39aHGXDh-4",
+  "ACfgc1o3P6o"
+ ],
+ "General systems theory": [
+  "AkSqxiAf7B8",
+  "Klot7SrelpI",
+  "QbBy20GPlqc",
+  "1L1c-EKOY-w"
+ ],
+ "Second-order cybernetics": [
+  "l2_Ib44eD1o",
+  "KjVZyUsKbbs",
+  "4yd0He864Fw",
+  "JRHaSQ5TO-A"
+ ],
+ "Cellular automata": [
+  "W1zKu3fDQR8",
+  "IK7nBOLYzdE",
+  "nXdiXjnCPDA"
+ ],
+ "Conway's Game of Life": [
+  "R9Plq-D1gEk",
+  "C2vgICfQawE",
+  "ouipbDkwHWA"
+ ],
+ "Emergence": [
+  "16W7c0mb-rE",
+  "X_IuG3kJY_g",
+  "KN6SaRmF_8c",
+  "0HqUYpGQIfs"
+ ],
+ "Stigmergy": [
+  "yKRx5An2ohc",
+  "uOmRwDLsdXk",
+  "0plmYzxdvyQ",
+  "-FzPFr3kyio"
+ ],
+ "Swarm intelligence": [
+  "bFbJhl9W89Q",
+  "nM13CEOyajo",
+  "jfoAYg-gk98"
+ ],
+ "Mechanism design": [
+  "Y645BrYSi74",
+  "BYjhJTXs65Y",
+  "Ioh4_OXyflQ"
+ ],
+ "Schelling points": [
+  "oDsePkuaL9Q",
+  "CFOQquw6hig",
+  "J0MY923XLtY"
+ ],
+ "Axelrod's prisoner's dilemma tournaments": [
+  "BOvAbjfJ0x0",
+  "I_Ug4vHHtGo",
+  "emyi4z-O0ls"
+ ],
+ "Tragedy of the commons and Ostrom": [
+  "Qr5Q3VvpI7w",
+  "lIvmMRzcSvM",
+  "QTQPy9tC5WE"
+ ],
+ "The Antikythera mechanism": [
+  "qqlJ50zDgeA",
+  "-I_Ns7O35cE",
+  "k396J-slHaU"
+ ],
+ "Heron's automata": [
+  "LaiJWcjgock",
+  "teA8nw9W0IA",
+  "mlqpFfxW4ls",
+  "SIZZLdfvr0I"
+ ],
+ "Al-Jazari's machines": [
+  "MCW_wp0dgF4",
+  "ryYgUvrDcPM",
+  "GmNBbLI8VUg",
+  "3m63jOhd21s"
+ ],
+ "The Jacquard loom": [
+  "pzYucg3Tmho",
+  "K6NgMNvK52A",
+  "7Ecb178LrBM",
+  "A6VWt_-DgbU"
+ ],
+ "Babbage's Analytical Engine": [
+  "5rtKoKFGFSM",
+  "_fyUtU6LVNY",
+  "XSkGY6LchJs"
+ ],
+ "Ada Lovelace's notes": [
+  "_JVwyW4zxQ4",
+  "uBbVbqRvqTM",
+  "IZptxisyVqQ"
+ ],
+ "Roman concrete": [
+  "qL0BB2PRY7k",
+  "YB0YGWR-O2k",
+  "rWVAzS5duAs"
+ ],
+ "Damascus and wootz steel": [
+  "V_TZTX4QBZU",
+  "H1ISMc67kMo",
+  "2MJHX5XPTJM",
+  "OP8PCkcBZU4",
+  "smcAG1VFMcI"
+ ],
+ "Greek fire": [
+  "3j1N-Y0pWxE",
+  "9VNP50Cdkqs",
+  "NQt9nBh3ceM"
+ ],
+ "Qanats": [
+  "7ytre7Y1zS4",
+  "q9Eka2-YU4k",
+  "Ir8lc_yuDQ8"
+ ],
+ "Yakhchāls": [
+  "uAGgtamEk0I",
+  "Itr8I-zgepc",
+  "xlGmUw0eT7g",
+  "ta940DX_zko"
+ ],
+ "Stepwells": [
+  "PBH0zmLpKuI",
+  "NEJUBVKUMQo",
+  "TqWONmur-Q0"
+ ],
+ "Chinampas": [
+  "86gyW0vUmVs",
+  "ZHTTzYAqud0",
+  "ss0MboDaonY"
+ ],
+ "Terra preta": [
+  "kvusND8Sxn0",
+  "VOn4XNw0vLw",
+  "ni7dqtLGRWo"
+ ],
+ "Polynesian wayfinding": [
+  "m8bDCaPhOek",
+  "lnazt-BU8XE",
+  "pbutAGDrIpc"
+ ],
+ "Marshall Islands stick charts": [
+  "rrJkjEYJLWs",
+  "0cc35RyshdE",
+  "moJ1cNEpvSo"
+ ],
+ "Viking sunstones": [
+  "bGCD0J2IMX8",
+  "7C5ZGfkK7io",
+  "eq9NE2qQzTo",
+  "YWE3fLktT-E"
+ ],
+ "Medieval portolan charts": [
+  "Eq4odG20vOI",
+  "XKOsW0_WBow",
+  "hblvnppCcYA",
+  "-Y_XNUsb8Pc"
+ ],
+ "Gothic cathedral engineering": [
+  "G94jFWH8NSM",
+  "WiX2amY7G-I",
+  "vNYWtczxi8w"
+ ],
+ "Japanese joinery": [
+  "O-u4T13guko",
+  "7708E1bmoxc",
+  "kz5EyQSSUOk",
+  "9r-0sol4M9c"
+ ],
+ "Economic sanctions": [
+  "zrK2B2yMPrA",
+  "DT5mt09-5tw",
+  "IBx8ZKL3VOA"
+ ],
+ "Borders and sea routes": [
+  "ixuRgIEN7tk",
+  "S92MxVsojps",
+  "56aBHH_SgxI"
+ ],
+ "Regional hegemony": [
+  "JYpzE_GJ438",
+  "evDZ7lo0TPE",
+  "y4DFquUCXrE",
+  "cvXF19f_ifw"
+ ],
+ "Economic interdependence": [
+  "E9lGzMXOYG0",
+  "JJ0nFD19eT8",
+  "9MpVjxxpExM"
+ ],
+ "The security dilemma": [
+  "bhRSwqL7j0Y",
+  "OvAQuyvzbQM",
+  "8wdq68mK-RU"
+ ],
+ "The Ifá odù system": [
+  "k9lGVF6jYN4",
+  "cYIifliDmS4",
+  "yrRm_mQUPRU"
+ ],
+ "Geomancy": [
+  "QTgcq0TmWBk",
+  "SH7gRvrAj9w",
+  "ZaZrAlPT7OI"
+ ],
+ "I Ching hexagrams": [
+  "t4aD2yHK7bE",
+  "XELmDAEJ5B4",
+  "AM0tfQ1fUXs",
+  "bcTpvOjw2BY",
+  "a4S8UsS6L1c"
+ ],
+ "Quipu": [
+  "HrfKOQKyffE",
+  "OFbbiAf8kUo",
+  "xaTjF5HAct8"
+ ],
+ "Nsibidi": [
+  "R-eWVJFDqE8",
+  "jQjjpDRK3tU",
+  "FzJ13NrIYPk"
+ ],
+ "Adinkra symbols": [
+  "l1JMDx6W0II",
+  "8guyXz2YHVA",
+  "VdkzUdktWTk",
+  "x8v2HsuT1-o"
+ ],
+ "Ogham": [
+  "E3Cw9kfKXII",
+  "pv8r4gB3NFE",
+  "BRFWcRsGuME"
+ ],
+ "Rongorongo": [
+  "Ak_vSQn7LLA",
+  "3KLhsuI-1Rw",
+  "FIKc8sOHR0w",
+  "vSGOvcvaEMQ"
+ ],
+ "Linear A": [
+  "OiQY9aPQ9_8",
+  "c0-vYYIZRdc",
+  "9LYYo6Rp6Y0",
+  "usfP0IkxHW4"
+ ],
+ "The Voynich manuscript": [
+  "mAU06pB02vE",
+  "__CI6-fjbsU",
+  "SV4hePE4C5o"
+ ],
+ "The ventriloquism of oracles": [
+  "Wvdy0UQNO9E",
+  "CYEynNATHzg",
+  "j1fRNrLqycw",
+  "RGG2rDNX_xU"
+ ],
+ "Political representation": [
+  "j54aGQStW6I",
+  "QT0I-sdoSXU",
+  "TXNvchXBF6c",
+  "iE1vUdfg8Rs"
+ ],
+ "Accountability": [
+  "-w94NHsDZfg",
+  "9Xk3H0JdUTY",
+  "f1V5LXyrig0",
+  "bCteZqlwf-k"
+ ],
+ "Pāṇini's Aṣṭādhyāyī": [
+  "H3_e2fccEdk",
+  "8cBhCQn3jLI",
+  "JumgsS6SHls",
+  "39AvAqw2Dhg"
+ ],
+ "Pingala's Chandaḥśāstra": [
+  "hF84FJPQFFw",
+  "NMz--3y7roo",
+  "tJhOWThis30",
+  "HdH0587z840"
+ ],
+ "Wilkins' philosophical language": [
+  "1_vSZIfLs3s",
+  "GpsBZTuq0zQ",
+  "q6crIQChiwA",
+  "VUmC2SIw2tw"
+ ],
+ "Semiotics (Peirce's triad)": [
+  "wwQLaCtGbHE",
+  "t4miexCUZWg",
+  "aGYOHKCigAo",
+  "0JtJu9HdQVM"
+ ],
+ "Korzybski's general semantics": [
+  "7-hqP0H-lSw",
+  "5A6HoNSLPtY",
+  "JJyCJ5-LaaU",
+  "1n2A2unQyU8"
+ ],
+ "Lojban and Loglan": [
+  "OmFy4fGJ304",
+  "vb_bU-DSVRY",
+  "6kI__OTFn0o"
+ ],
+ "Esperanto's design logic": [
+  "KztctvSveEI",
+  "M-TioyqRO9o",
+  "FnfGcixJeyQ"
+ ],
+ "Toki Pona": [
+  "_d6bGAw5yt8",
+  "_PgytSj-YVE",
+  "2EZihKCB9iw"
+ ],
+ "The Sapir–Whorf hypothesis": [
+  "Q7yyYdiNTIo",
+  "Df25r8pcuI8",
+  "B7kaIyiIs8c"
+ ],
+ "Linguistic relativity in Guugu Yimithirr": [
+  "NgNts9d_aOY",
+  "RKK7wGAYP6k",
+  "IF9RD6gtlfE",
+  "Ux_39BtRD1c"
+ ],
+ "The Pirahã language debate": [
+  "g14EvDDhgpE",
+  "DQnyh_1kqy8",
+  "get272FyNto"
+ ],
+ "Whistled languages": [
+  "TfGwFM9-wFk",
+  "PgEmSb0cKBg",
+  "GJ2XwFfkGbg",
+  "C0CIRCjoICA"
+ ],
+ "Talking drums": [
+  "12cQIJX96Tw",
+  "OHgqmWtlpiU",
+  "O7W1Pg-C6Lw",
+  "CqDQvobQS7o"
+ ],
+ "Interpretability and the black box": [
+  "UGO_Ehywuxc",
+  "VY7SCl_DFho",
+  "Je-Hgd6L8Nk"
+ ],
+ "Babylonian sexagesimal mathematics": [
+  "R9m2jck1f90",
+  "E2Mb_ueQ3Mc",
+  "PXvyG40cCq4",
+  "WN3Dh5SvpA0"
+ ],
+ "Plimpton 322": [
+  "L24GzTaOll0",
+  "5ddF5e-2SfM",
+  "H8jnVBSxIG0"
+ ],
+ "Egyptian unit fractions": [
+  "aVUUbNbQkbQ",
+  "_Qr__I-aV6c",
+  "3ZqejpewUok"
+ ],
+ "The Rhind Papyrus": [
+  "p_qlQwS8wjk",
+  "OLX5kJB8u1s",
+  "it1WVGJ0-kA",
+  "WlFC1zaId_8"
+ ],
+ "The Kerala school of mathematics": [
+  "XkGiVcc1Qk0",
+  "PxsEeB9Qg4Y",
+  "W62BYtPIOFc"
+ ],
+ "The Vedic sulba sutras": [
+  "RQwicGxG0Sg",
+  "s723-3hkUjA",
+  "_dp1W439Lws"
+ ],
+ "The Maya Long Count": [
+  "JCzUL8ikVf0",
+  "So42IgO4fJU",
+  "b7xe_3FGTTw"
+ ],
+ "Yorùbá vigesimal counting": [
+  "a6lxQNW_xgo",
+  "KwiI6FnsfL8",
+  "ESTU1nWomQQ"
+ ],
+ "Sona sand drawings": [
+  "ApWNmXse_xs",
+  "LDxb94fMd9k",
+  "giRgVI3zNXk",
+  "4-RU_n6WLKQ"
+ ],
+ "Ethiopian multiplication": [
+  "N_RC0skbReU",
+  "qHXsKyVSPOU",
+  "rXN2qRWXNxo",
+  "1kMGCYZ4l2I"
+ ],
+ "Napier's bones": [
+  "Ds21S3fCfYM",
+  "0JG4kw-E2yw",
+  "VMYHQetFo6E",
+  "mAGXmYwIhbo"
+ ],
+ "Slide rules": [
+  "xRpR1rmPbJE",
+  "waiprjueVpQ",
+  "xYhOoYf_XT0"
+ ],
+ "Abacus and soroban mental arithmetic": [
+  "s6OmqXCsYt8",
+  "pAAC75lheGE",
+  "Obm74Mfensk"
+ ],
+ "Zeno's paradoxes": [
+  "EfqVnj-sgcc",
+  "u7Z9UnWOJNY",
+  "K7hzNHGpv5Q"
+ ],
+ "Gödel's incompleteness theorems": [
+  "I4pQbo5MQOs",
+  "O4ndIDcDSGc",
+  "IuX8QMgy4qE"
+ ],
+ "Cantor's diagonal argument": [
+  "elvOZm0d4H0",
+  "0HF39OWyl54",
+  "ROULC6eMWjk"
+ ],
+ "Kolmogorov complexity": [
+  "0cHHKDAelCo",
+  "EFsLKtiz-qs",
+  "baf_iPT7lqI"
+ ],
+ "Information theory (Shannon)": [
+  "b6VdGHSV6qg",
+  "d9alWZRzBWk",
+  "R4OlXb9aTvQ",
+  "z2Whj_nL-x8"
+ ],
+ "Zipf's law": [
+  "fCn8zs912OE",
+  "WYO8Rc4JB_Y",
+  "jRa3okU4X1o"
+ ],
+ "Benford's law": [
+  "XXjlR2OK1kM",
+  "etx0k1nLn78",
+  "SZUDoEdjTzg"
+ ],
+ "Simpson's paradox": [
+  "ebEkn-BiW5k",
+  "wgLUDw8eLB4",
+  "vdaNwjlAq9M"
+ ],
+ "Bayesian reasoning": [
+  "HZGCoVF3YvM",
+  "R13BD8qKeTg",
+  "1LzdESG6-2E"
+ ],
+ "Fermi estimation": [
+  "INlPbfBGPtw",
+  "EMQd-AYb1fs",
+  "_61lnQ8BQRw"
+ ],
+ "Dimensional analysis": [
+  "3gxNrc_EEN8",
+  "NyLXpYmhN3U",
+  "pBkfjNMW26Y",
+  "AGxOWIuaBP8"
+ ],
+ "The square-cube law": [
+  "qoM17ikreio",
+  "7qYM3Wx8NIM",
+  "qzq710aOHjE",
+  "FejPTa7C0Pc"
+ ],
+ "Fractals": [
+  "u9GAnW8xFJY",
+  "FFftmWSzgmk",
+  "ay8OMOsf6AQ"
+ ],
+ "Penrose and girih tiles": [
+  "-eqdj63nEr4",
+  "48sCx-wBs34",
+  "QTrM-UVcgBY"
+ ],
+ "Stoicism (Epictetus, Seneca)": [
+  "yu7n0XzqtfA",
+  "R9OCA6UFE-0",
+  "bvYK-IWwKaw"
+ ],
+ "Ubuntu philosophy": [
+  "7UojwMiRpNM",
+  "BrnhdY0B7Cg",
+  "RtddY5XLZNI"
+ ],
+ "Kemetic Ma'at": [
+  "94xMAdS08aI",
+  "WhRnpg5as2g",
+  "ooXaKclYy4Y"
+ ],
+ "Hermeneutics": [
+  "6wPTV5hyB0Y",
+  "JYkrNrzKY8M",
+  "zIEzc__BBxs"
+ ],
+ "Phenomenology": [
+  "TG3fq-KHDDw",
+  "12ozBUTGv5o",
+  "TqspWIQFQO8"
+ ],
+ "Dialectics": [
+  "tZ1BhhZZcpM",
+  "RY_rGJUpwsM",
+  "vLQaDda6FTA"
+ ],
+ "Pyrrhonian skepticism": [
+  "k_SAocFtlio",
+  "-PqiB8qK144",
+  "iwcncy4FOAY"
+ ],
+ "The sorites paradox": [
+  "y-jexokX3Gk",
+  "brz8tIYV1U8",
+  "Nw72QHOl8C8",
+  "7n4xcECjAXE"
+ ],
+ "The ship of Theseus": [
+  "dYAoiLhOuao",
+  "lzKH8_EXG3Q",
+  "x51H6rQqvSg"
+ ],
+ "Newcomb's problem": [
+  "bdbhKoypnFI",
+  "B5575Ky0Fz0",
+  "2KxJ6eTY9bA"
+ ],
+ "Alchemy as proto-chemistry": [
+  "maQ_Gd7TapI",
+  "gxiLuz9kHi0",
+  "BchgsTANO-k"
+ ],
+ "Hermeticism": [
+  "COYJi9CKrGI",
+  "zoPtrb2eMCQ",
+  "kHHTt6Yiv5U"
+ ],
+ "Pythagorean harmonics": [
+  "EdYzqLgMmgk",
+  "feeB8ci38jE",
+  "nPN_tTv7C_8"
+ ],
+ "The music of the spheres": [
+  "piFiv3uF0ZQ",
+  "1PQeCl9ZRQg",
+  "C60XHXAzFYY"
+ ],
+ "Just intonation": [
+  "fDq3Vp_huro",
+  "6NlI4No3s0M",
+  "AcCkn0p7HDE"
+ ],
+ "Tuvan throat singing": [
+  "V76psBrEypg",
+  "7zZainT9v6Q",
+  "ufG9S6X8FDM"
+ ],
+ "Gamelan tuning": [
+  "3Ku9iH2pU9g",
+  "UQ5cdmP13Zw",
+  "ksX-saQVL40"
+ ],
+ "Islamic geometric patterns": [
+  "pg1NpMmPv48",
+  "8wqhb-6Xwrs",
+  "27iVbB656a0"
+ ],
+ "Sacred geometry": [
+  "utMx48aGndI",
+  "97xfHO8C50Q",
+  "rx31y1KKK3E"
+ ],
+ "Golden ratio myths": [
+  "fitLT-atk-g",
+  "1Jj-sJ78O6M",
+  "sj8Sg8qnjOg"
+ ],
+ "Vitruvian proportions": [
+  "aMsaFP3kgqQ",
+  "rK21vZMWzNY",
+  "yyKXJhHwqWk"
+ ],
+ "Kintsugi": [
+  "EBUTQkaSSTY",
+  "r9LMKGte0UU",
+  "QEJ23t940UY",
+  "zabQFbChhGM"
+ ],
+ "Wabi-sabi": [
+  "QmHLYhxYVjA",
+  "M759yNSOTMs",
+  "7ioGv11Ww5w"
+ ],
+ "Ma (negative space)": [
+  "arGl_ZnYwl4",
+  "ScpuByTfn3g",
+  "06GdtFWO5ws"
+ ],
+ "Ikigai": [
+  "os1N8MWgZtc",
+  "4LE5bel_GvU",
+  "pk-PcJS2QaU"
+ ],
+ "Business in Africa": [
+  "lOfD3R-CTlg",
+  "e_PTmq2lD7M",
+  "9z52xavACQY",
+  "7U-WJcfFDcI"
+ ],
+ "Chesterton's fence": [
+  "qPGbl2gxGqI",
+  "x_fZZM2an_Y",
+  "sw5ngwmUP6Q"
+ ],
+ "The Lindy effect": [
+  "4vkC1U4uKlo",
+  "WstgXODEfpc",
+  "mhYXP550HVo",
+  "gxI4MoIepgw"
+ ],
+ "Occam's razor": [
+  "3BxxKE-NcRo",
+  "Ie53YZiRZy0",
+  "M5WDdvkFaDg"
+ ],
+ "Hanlon's razor": [
+  "FY5cV_TMKKQ",
+  "IBYH2zwO0zM",
+  "HQZ1M5rGQ1o"
+ ],
+ "Goodhart's law": [
+  "qthtI00SQIk",
+  "_JXQ2Y7Hq94",
+  "uKVZ3Zxi1no"
+ ],
+ "Gall's law": [
+  "cHizLUrZvec",
+  "sUT-rv4vWPQ",
+  "LnHtKOYcBY8",
+  "aS8a32CxuWw"
+ ],
+ "Campbell's law": [
+  "kecGqC8R5B8",
+  "xlm_cQwc-9M",
+  "dgWfdZsPHww",
+  "lylI1Z1AHmg"
+ ],
+ "Via negativa": [
+  "oWTk3pgOT7A",
+  "7u5yeLUW4mg",
+  "hsqnh-7nyb8",
+  "vy-FoXNvQ7I"
+ ],
+ "Steelmanning": [
+  "veeGKTzbYjc",
+  "UsL19OjShOk",
+  "Uh-DKbKlfag"
+ ],
+ "Cargo cult science": [
+  "HpE-Us8OZoM",
+  "RtR_ECkqblg",
+  "lT2VY0wJriw",
+  "a6u62w3_Iek"
+ ]
 }
