@@ -70,7 +70,7 @@ const views = {
     if (i >= P.DAYS) h += `<section class="card"><h2>The 2027 plan is over</h2><a class="btn" href="#recap">See your Recap</a></section>`;
     if (isNow) h += overdue(Math.max(0, Math.min(i, P.DAYS)), now);
     if (inYear) h += `<section class="card"><div class="row between"><h2>Bible</h2><span class="muted small">${cs.length ? `${plural(cs.length, 'chapter')} · about ${mins} min` : ''}</span></div>${cs.length ? chapters(cs) + `<div class="row" style="margin-top:12px"><a href="${esc(readLink(cs))}" target="_blank" rel="noopener noreferrer">Read on Bible Gateway</a>${cs.every(c => isDone('b:' + c.id)) ? '' : `<button class="link" data-act="alldone" data-day="${i}">Mark all read</button>`}</div>` : '<p class="muted">No reading left on this day.</p>'}</section>`;
-    if (t) h += `<section class="card"><div class="row between"><h2>${esc(t.title)}</h2><span class="muted small">${esc(cats.get(t.cat))}</span></div>${resources(t)}</section>`;
+    if (t) h += `<section class="card hero"><div class="row between"><h2>${esc(t.title)}</h2><span class="muted small">${esc(cats.get(t.cat))}</span></div>${resources(t)}</section>`;
     return h + `<section class="card"><h2>To-dos</h2>${td.length ? `<ul class="list">${td.map(x => todoRow(x, iso)).join('')}</ul>` : '<p class="muted">Nothing planned for this day.</p>'}${todoForm(iso)}</section>`;
   },
 
