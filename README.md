@@ -30,6 +30,7 @@ Free-plan limits: a project can pause after about a week without use (restart it
 - No ads, analytics, tracking or third-party scripts.
 - The site links to videos and articles and doesn't copy them. They belong to their owners. Open an issue to have a link removed.
 - Code: MIT. `vendor/supabase.js` is MIT, see `vendor/supabase.LICENSE.txt`.
+- Fonts: DM Sans and DM Mono, stored in `fonts/` under the SIL Open Font License (`fonts/OFL-*.txt`). They load from this site, not from Google.
 
 ## Change things
 
