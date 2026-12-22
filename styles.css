@@ -17,7 +17,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",sys
 .tabs a[aria-current]{font-weight:500;border-color:var(--ink)}
 main{padding-block:26px 48px;outline:0}
 h1{font-size:2.2rem;line-height:1.1;letter-spacing:-.02em;margin:0}h2{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em;margin:0}h3{font-size:1rem;margin:18px 0 6px}p{margin:6px 0}
-a{color:var(--acc);text-underline-offset:2px}.muted{color:var(--mute)}.small{font-size:.88rem}
+a,a:visited{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}.muted{color:var(--mute)}.small{font-size:.88rem}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:6px}
 .card{background:var(--card);border:3px solid var(--line);border-radius:10px;padding:18px;margin-top:18px}
 .card.hero{border-color:var(--pink)}
@@ -25,10 +25,10 @@ a{color:var(--acc);text-underline-offset:2px}.muted{color:var(--mute)}.small{fon
 .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}
 
 button,.btn{font:500 .9rem var(--mono);border:2px solid var(--btn);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 18px;min-height:42px;cursor:pointer;text-decoration:none}
-.btn{display:inline-flex;align-items:center;margin-top:6px}
+.btn,.btn:visited{display:inline-flex;align-items:center;margin-top:6px;color:var(--ink)}.row .btn{margin-top:0}
 button:hover,.btn:hover{background:var(--soft)}button:disabled{opacity:.45;cursor:default}button:disabled:hover{background:var(--card)}
 button.main{background:var(--btn);color:var(--on)}button.main:hover{background:var(--btn);box-shadow:0 0 0 3px var(--lime)}
-button.link{border:0;background:none;color:var(--acc);text-decoration:underline;text-underline-offset:2px;padding:6px;font-weight:400;font-size:.85rem;min-height:36px}
+button.link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:2px;padding:6px;font-weight:400;font-size:.85rem;min-height:36px}
 button.link:hover{background:none}
 input,select{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:8px;padding:9px 12px;min-height:44px;max-width:100%}
 input:hover,select:hover{border-color:var(--mute)}
