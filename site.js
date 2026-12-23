@@ -8,6 +8,12 @@ if (fromEmail && !location.pathname.endsWith('/app.html')) location.replace('app
 export const signedIn = () => { try { return Object.keys(localStorage).some(k => /^sb-.+-auth-token$/.test(k)); } catch { return false; } };
 for (const e of document.querySelectorAll('[data-when]')) e.hidden = (e.dataset.when === 'in') !== signedIn();
 
+// Sign-in and register pages: the email form shows only after someone picks email.
+for (const b of document.querySelectorAll('[data-email]')) b.addEventListener('click', () => {
+  const on = b.dataset.email === 'on', box = b.closest('.auth'); box.classList.toggle('email', on);
+  (on ? box.querySelector('form input:not([type=checkbox])') : box.querySelector('[data-email=on]'))?.focus();
+});
+
 const today = () => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); };
 const dayMs = 864e5, start = Date.UTC(2027, 0, 1);
 for (const e of document.querySelectorAll('[data-countdown]')) {
