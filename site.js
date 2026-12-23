@@ -20,7 +20,7 @@ for (const e of document.querySelectorAll('[data-countdown]')) {
 // A made-up activity pattern for the Recap card on the landing page. It's a picture, not anyone's data.
 for (const e of document.querySelectorAll('[data-heat]')) {
   let s = 7, html = '';
-  for (let i = 0; i < 7 * 26; i++) { s = (s * 9301 + 49297) % 233280; const r = s / 233280, l = r < .25 ? 0 : Math.min(4, Math.ceil((r - .25) * 5.4 + i / 70)); html += `<i class="l${l}"></i>`; }
+  for (let i = 0; i < 7 * 26; i++) { s = (s * 9301 + 49297) % 233280; const r = s / 233280, l = r < .25 ? 0 : Math.min(4, Math.ceil((r - .25) * 5.4 + i / 70)); html += `<i class="l${l}" style="--c:${i / 7 | 0}"></i>`; }
   e.innerHTML = html;
 }
 
