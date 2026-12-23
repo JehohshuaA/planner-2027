@@ -23,7 +23,7 @@ form.addEventListener('submit', async e => {
   const f = new FormData(form), email = f.get('email'), b = form.querySelector('[type=submit]'); b.disabled = true;
   try {
     // With email confirmation on, Supabase returns no session until the link is clicked.
-    if ((await S.signUp(email, f.get('password'))).session) toPlanner(); else sent(email, 60);
+    if ((await S.signUp(email, f.get('password'), f.get('name'))).session) toPlanner(); else sent(email, 60);
   } catch (x) {
     if (secondsLeft(x)) sent(email, secondsLeft(x)); else toast(authError(x));
   } finally { b.disabled = false; }

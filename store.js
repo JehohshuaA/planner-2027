@@ -125,7 +125,18 @@ export async function billing(body) {
   return d;
 }
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
-export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: TERMS, consented_at: new Date().toISOString() } } }));
+export const signUp = async (email, password, name = '') => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { first_name: cleanName(name), consent: TERMS, consented_at: new Date().toISOString() } } }));
+
+// First name, for greetings. Email sign-ups give it on the form; Google accounts bring a full name.
+const cleanName = n => String(n || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+export function firstName() {
+  const m = user?.user_metadata || {};
+  return cleanName(m.first_name || m.given_name || String(m.full_name || m.name || '').trim().split(' ')[0]);
+}
+export async function setFirstName(name) {
+  const d = check(await sb.auth.updateUser({ data: { first_name: cleanName(name) } }));
+  if (d?.user) user = d.user;
+}
 export const resend = async email => check(await sb.auth.resend({ type: 'signup', email, options: { emailRedirectTo: here() } }));
 export const forgot = async email => check(await sb.auth.resetPasswordForEmail(email, { redirectTo: here() }));
 export const newPassword = async password => check(await sb.auth.updateUser({ password }));
