@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Create an account · 2027 Planner</title>
+<meta name="theme-color" content="#2e1fb8">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="site">
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="./">2027 Planner</a>
+  <nav class="links" aria-label="Main"><a href="./#why">Why</a><a href="./#how">How it works</a><a href="./#topics">Topics</a><a href="pricing.html">Pricing</a></nav>
+  <div class="act"><a class="pill small" href="login.html">Sign in</a></div>
+</header>
+
+<main class="split">
+  <section class="panel auth">
+    <p class="eyebrow">Create an account</p>
+    <h1 class="big">Start your 300.</h1>
+    <p class="lead muted">It's free. An account keeps your progress in sync on your phone, laptop and anywhere else you sign in.</p>
+    <form id="register">
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Password<input type="password" name="password" minlength="8" autocomplete="new-password" required><span class="small muted" style="font-weight:400">At least 8 characters.</span></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>I'm 16 or older, and I agree to my email, to-dos and progress being stored, including Bible reading, which may show my religious beliefs. I've read the <a href="privacy.html" target="_blank">privacy page</a>.</span></label>
+      <button class="pill dark" type="submit">Create account</button>
+    </form>
+    <div class="alt"><a href="login.html">Already have an account? Sign in</a></div>
+    <div id="status"></div>
+  </section>
+  <aside class="side" aria-label="What you get">
+    <p class="eyebrow">What you get</p>
+    <h2>A whole year of learning, laid out a day at a time.</h2>
+    <ul>
+      <li>365 topics, each with three videos and two articles</li>
+      <li>The Bible twice through, a few chapters a day</li>
+      <li>Your own to-dos and a Recap of your year</li>
+      <li>No card, no ads and no trackers</li>
+    </ul>
+    <div class="word" aria-hidden="true">2027</div>
+  </aside>
+</main>
+
+<footer class="site-foot">
+  <div class="cols">
+    <div><b>2027 Planner</b><span>One topic a day, all year.</span></div>
+    <div><a href="app.html">Open the planner</a><a href="pricing.html">Pricing</a><a href="login.html">Sign in</a></div>
+    <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
+  </div>
+</footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="register.js"></script>
+</body>
+</html>
