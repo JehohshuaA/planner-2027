@@ -4,26 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'self'">
-<title>2027 Planner</title>
-<meta name="theme-color" content="#000000">
-<meta name="description" content="One topic a day, the Bible twice, and your to-dos for 2027.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>2027 Planner: know 300+ new things by the end of 2027</title>
+<meta name="theme-color" content="#2e1fb8">
+<meta name="description" content="One topic a day, with three videos and two articles to learn it, plus the Bible twice through. Know 300+ new things by the end of 2027. Free.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="top"><a class="brand" href="#today">2027 Planner</a><a class="sync" href="#account" id="sync"></a></header>
-<nav class="tabs" aria-label="Main">
-<a href="#today">Today</a><a href="#topics">Topics</a><a href="#bible">Bible</a><a href="#todos">To-dos</a><a href="#recap">Recap</a>
-</nav>
-<main id="view" tabindex="-1"><p class="muted">Loading your year…</p></main>
-<footer class="foot"><a href="privacy.html">Privacy and terms</a></footer>
-<div id="toast" role="status" aria-live="polite"></div>
-<div id="tip" hidden></div>
-<dialog id="dialog"></dialog>
-<noscript>This planner needs JavaScript.</noscript>
-<script type="module" src="app.js"></script>
+<body class="site">
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="./">2027 Planner</a>
+  <nav class="links" aria-label="Main"><a href="#why">Why</a><a href="#how">How it works</a><a href="#topics">Topics</a><a href="pricing.html">Pricing</a></nav>
+  <div class="act">
+    <a class="pill small" href="login.html" data-when="out">Sign in</a>
+    <a class="pill small dark" href="register.html" data-when="out">Start free</a>
+    <a class="pill small" href="profile.html" data-when="in" hidden>Profile</a>
+    <a class="pill small dark" href="app.html" data-when="in" hidden>Open planner</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <p class="eyebrow">A planner for 2027</p>
+    <h1>Know <em>300+</em> new things by the end of 2027.</h1>
+    <p class="lead">One topic a day, with three videos and two articles to learn it. Read the Bible through twice on the side. You do the watching, reading and thinking, and the planner keeps count.</p>
+    <div class="row"><a class="pill" href="register.html">Start free</a><a class="pill ghost" href="app.html">Try it without an account</a></div>
+    <p class="note">Free. No card. Your progress stays yours.</p>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="notch"></div>
+    <div class="h">Today</div>
+    <div class="m">Wednesday, March 10, 2027 · Day 69 of 365</div>
+    <div class="pb"><i></i></div><div class="m">4 of 10 done</div>
+    <div class="mini"><b>Bible</b><div class="chips"><span class="on">1 Chronicles 5</span><span class="on">1 Chronicles 6</span><span class="on">1 Chronicles 7</span><span class="on">1 Chronicles 8</span><span>1 Chronicles 9</span></div></div>
+    <div class="mini pink"><b>Comparative economic systems</b>
+      <div class="tk"><i class="on"></i><span><u>Economic Systems and Macroeconomics</u><br><span class="m">Video · CrashCourse</span></span></div>
+      <div class="tk"><i></i><span><u>Capitalism v socialism</u><br><span class="m">Read · Economics Help</span></span></div>
+      <div class="tk"><i></i><span><u>Mixed economy</u><br><span class="m">Read · Economics Help</span></span></div>
+    </div>
+  </div>
+  <div class="word" aria-hidden="true">2027</div>
+</section>
+
+<section class="stats" aria-label="What's in the year">
+  <div><b>365</b><span>topics, one a day</span></div>
+  <div><b>1,095</b><span>videos</span></div>
+  <div><b>730</b><span>articles</span></div>
+  <div><b>2,378</b><span>Bible chapters, twice through</span></div>
+  <div><b>18</b><span>subjects</span></div>
+</section>
+
+<section class="panel two" id="why">
+  <div>
+    <p class="eyebrow">Why bother</p>
+    <h2 class="big">AI can write you an answer. It can't be curious <span class="blob a" aria-hidden="true"></span> for you.</h2>
+  </div>
+  <div class="say">
+    <p>The internet is filling up with text that nobody really wrote: summaries of summaries, posts made to be skimmed. When anyone can produce that in a second, what you actually know, and what you can make with it, is worth more than it used to be.</p>
+    <p>That kind of knowing is slow. You watch someone explain it, read about it, think it over and try it yourself. This planner gives you one subject a day to do that with.</p>
+    <p>It doesn't summarize anything for you. Every topic links to videos and articles made by people who know the subject, and you take it from there.</p>
+    <p class="quote">Your thinking and tinkering are what's left that's yours. Keep them sharp.</p>
+  </div>
+</section>
+
+<section class="panel" id="how">
+  <p class="eyebrow">How it works</p>
+  <h2 class="big">One topic a day <span class="blob b" aria-hidden="true"></span> adds up to a lot.</h2>
+  <div class="steps">
+    <div><span class="ico a">01</span><h3>Open today's topic</h3><p>Each day has one subject: kintsugi one day, hawala banking the next. Keep the year in order or shuffle it.</p></div>
+    <div><span class="ico b">02</span><h3>Watch three, read two</h3><p>Every topic comes with three videos and two articles. If you find a better one, swap the link. The change only shows on your planner.</p></div>
+    <div><span class="ico c">03</span><h3>Tick it off</h3><p>Finish all five and the topic counts toward your 300. Miss a day and it waits for you under Overdue.</p></div>
+  </div>
+  <div class="map" aria-label="A few of the year's topics">
+    <div class="pin l" style="left:14%;top:38%"><span>Kintsugi</span><i></i></div>
+    <div class="pin" style="left:36%;top:24%"><span>Polynesian wayfinding</span><i></i></div>
+    <div class="pin" style="left:62%;top:34%"><span>Roman concrete</span><i></i></div>
+    <div class="pin p" style="left:85%;top:22%"><span>Hawala banking</span><i></i></div>
+    <div class="pin" style="left:24%;top:78%"><span>Bayesian reasoning</span><i></i></div>
+    <div class="pin p" style="left:48%;top:66%"><span>The placebo effect</span><i></i></div>
+    <div class="pin" style="left:72%;top:84%"><span>Luhmann's Zettelkasten</span><i></i></div>
+    <div class="pin l" style="left:90%;top:62%"><span>Terra preta</span><i></i></div>
+  </div>
+</section>
+
+<section class="black" id="topics">
+  <div class="two">
+    <div><p class="eyebrow">The topics</p><h2 class="big">A year of things school <span class="blob c" aria-hidden="true"></span> skipped.</h2></div>
+    <p class="lead" style="color:#cfcfcf;margin-top:30px">Psychology, old mathematics, ancient technology, economics, AI, religion, language and more, spread across 18 subjects. Some you'll have heard of. Most you won't have had time for.</p>
+  </div>
+  <div class="rows">
+    <a class="hot" href="app.html#topics"><span class="n">01</span><span class="t">Kintsugi</span><span class="c">Music, pattern and beauty</span><span class="go" aria-hidden="true">&#8599;</span></a>
+    <a href="app.html#topics"><span class="n">02</span><span class="t">The Antikythera mechanism</span><span class="c">Ancient technology and navigation</span><span class="go" aria-hidden="true">&#8599;</span></a>
+    <a href="app.html#topics"><span class="n">03</span><span class="t">Kolmogorov complexity</span><span class="c">Mathematics, old and strange</span><span class="go" aria-hidden="true">&#8599;</span></a>
+    <a href="app.html#topics"><span class="n">04</span><span class="t">Stoic logic</span><span class="c">Memory, logic and learning</span><span class="go" aria-hidden="true">&#8599;</span></a>
+    <a href="app.html#topics"><span class="n">05</span><span class="t">Game theory</span><span class="c">Economics and economic systems</span><span class="go" aria-hidden="true">&#8599;</span></a>
+    <a href="app.html#topics"><span class="n">365</span><span class="t">See all 365 topics</span><span class="c">18 subjects</span><span class="go" aria-hidden="true">&#8599;</span></a>
+  </div>
+</section>
+
+<section class="panel">
+  <p class="eyebrow">Also in the planner</p>
+  <h2 class="big">The rest of your day <span class="blob a" aria-hidden="true"></span> fits in too.</h2>
+  <div class="cards">
+    <div class="fc pink"><h3>The Bible, twice</h3><p>Genesis to Revelation by July 2, then a second time through in a reading order that starts with John. A few chapters a day, with a link to read them.</p><div class="art books" aria-hidden="true"><span class="on">Genesis 1</span><span class="on">Genesis 2</span><span class="on">Genesis 3</span><span>Genesis 4</span></div></div>
+    <div class="fc"><h3>Your 2027 Recap</h3><p>Every tick lands on a calendar of the year. In December, play back your year: topics finished, chapters read, your best streak.</p><div class="art hm" data-heat aria-hidden="true"></div></div>
+    <div class="fc"><h3>Your own to-dos</h3><p>Add one-off, daily or weekly to-dos next to your reading, so the whole day sits in one place.</p><div class="art" aria-hidden="true"><div class="tk"><i class="on"></i><span>Call the plumber</span></div><div class="tk"><i></i><span>Gym, every Monday</span></div></div></div>
+    <div class="fc ink"><h3>On every device</h3><p>Make a free account and your progress follows you from phone to laptop. Or skip the account and keep everything in this browser.</p><div class="art devs" aria-hidden="true"><i class="ph"></i><i class="lp"></i></div></div>
+  </div>
+  <div class="nots"><span>No ads</span><span>No trackers</span><span>Download or delete your data any time</span></div>
+</section>
+
+<section class="cta">
+  <div><p class="eyebrow">January 1, 2027</p><h2>Your 300 starts soon.</h2><p data-countdown style="font-size:1.1rem;margin-top:14px">The plan starts January 1, 2027.</p></div>
+  <a class="pill" href="register.html">Start free</a>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="cols">
+    <div><b>2027 Planner</b><span>One topic a day, all year.</span></div>
+    <div><a href="app.html">Open the planner</a><a href="pricing.html">Pricing</a><a href="register.html">Create an account</a><a href="login.html">Sign in</a></div>
+    <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
+  </div>
+  <div class="huge" aria-hidden="true">2027 Planner</div>
+</footer>
+</div>
+<script type="module" src="site.js"></script>
 </body>
 </html>
