@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Pricing · 2027 Planner</title>
+<meta name="theme-color" content="#2e1fb8">
+<meta name="description" content="The 2027 Planner is free. One plan, $0, no card and no ads.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="site">
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="./">2027 Planner</a>
+  <nav class="links" aria-label="Main"><a href="./#why">Why</a><a href="./#how">How it works</a><a href="./#topics">Topics</a><a href="pricing.html" aria-current="page">Pricing</a></nav>
+  <div class="act">
+    <a class="pill small" href="login.html" data-when="out">Sign in</a>
+    <a class="pill small dark" href="register.html" data-when="out">Start free</a>
+    <a class="pill small" href="profile.html" data-when="in" hidden>Profile</a>
+    <a class="pill small dark" href="app.html" data-when="in" hidden>Open planner</a>
+  </div>
+</header>
+
+<main>
+<section class="panel">
+  <p class="eyebrow">Pricing</p>
+  <h1 class="big" style="font-size:clamp(2.6rem,6.4vw,5rem)">Free. The whole <span class="blob a" aria-hidden="true"></span> thing.</h1>
+  <p class="lead muted" style="margin-top:16px">There's one plan and it costs nothing. You don't need a card, there's no trial that runs out, and there are no ads.</p>
+
+  <div class="price">
+    <div class="plan">
+      <p class="eyebrow">Everything</p>
+      <div class="cost">$0 <small>for all of 2027</small></div>
+      <ul>
+        <li>365 topics, each with three videos and two articles</li>
+        <li>The Bible twice through, with a daily reading list</li>
+        <li>Ordered or shuffled topics, and links you can swap</li>
+        <li>One-off, daily and weekly to-dos</li>
+        <li>Your 2027 Recap, with streaks and a calendar of the year</li>
+        <li>Sync across your devices with a free account</li>
+        <li>Backup download whenever you want it</li>
+      </ul>
+      <div class="row"><a class="pill dark" href="register.html">Create a free account</a><a class="pill" href="app.html">Use it without an account</a></div>
+    </div>
+    <div class="why">
+      <p class="eyebrow">Why it's free</p>
+      <h2 style="font-size:1.6rem;letter-spacing:-.02em;margin:12px 0 10px">It's a personal project, shared with friends.</h2>
+      <p class="muted">It isn't a company. The site runs on free hosting from GitHub Pages, and accounts live on Supabase's free plan, so there's nothing to charge you for.</p>
+      <p class="muted" style="margin-top:10px">Your data isn't sold, and there are no ads or trackers paying for it instead. The <a href="privacy.html">privacy page</a> has the details.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <details><summary>Do I need an account?</summary><p>No. Without one, everything saves in your browser. Make an account when you want your progress on more than one device.</p></details>
+    <details><summary>Why aim for 300 topics and not 365?</summary><p>Because some days won't go to plan. Finishing 300 topics leaves you 65 days of slack across the year.</p></details>
+    <details><summary>What counts as finishing a topic?</summary><p>Ticking all three videos and both articles. Your profile page shows how many you've finished and how many are left.</p></details>
+    <details><summary>What if I fall behind?</summary><p>Anything you miss shows up under Overdue on the Today page, so you can catch up when you have time. For the Bible, you can spread the chapters you haven't read across the rest of the year.</p></details>
+    <details><summary>Can I change the videos and articles?</summary><p>Yes. Swap any link for one you like better. The change only shows on your planner.</p></details>
+    <details><summary>Who can see my progress?</summary><p>Only you. You can download your data or delete your account at any time from your profile page.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div><p class="eyebrow">January 1, 2027</p><h2>Your 300 starts soon.</h2><p data-countdown style="font-size:1.1rem;margin-top:14px">The plan starts January 1, 2027.</p></div>
+  <a class="pill" href="register.html">Start free</a>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="cols">
+    <div><b>2027 Planner</b><span>One topic a day, all year.</span></div>
+    <div><a href="app.html">Open the planner</a><a href="register.html">Create an account</a><a href="login.html">Sign in</a></div>
+    <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
+  </div>
+  <div class="huge" aria-hidden="true">$0 Planner</div>
+</footer>
+</div>
+<script type="module" src="site.js"></script>
+</body>
+</html>
