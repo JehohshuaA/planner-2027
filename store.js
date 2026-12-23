@@ -81,7 +81,8 @@ export async function init(onChange) {
   use((await sb.auth.getSession()).data.session?.user || null);
   addEventListener('focus', sync); addEventListener('online', sync); setInterval(() => document.hidden || sync(), 60000);
 }
-const here = () => location.origin + location.pathname;
+// Email links go to the main address, which Supabase allows. The landing page passes them on to the planner.
+const here = () => new URL('./', location.href).href;
 const check = ({ data, error }) => { if (error) throw error; return data; };
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
 export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-18', consented_at: new Date().toISOString() } } }));

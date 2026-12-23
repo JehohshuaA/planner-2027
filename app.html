@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>2027 Planner</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="One topic a day, the Bible twice, and your to-dos for 2027.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#today">2027 Planner</a><a class="sync" href="#account" id="sync"></a></header>
+<nav class="tabs" aria-label="Main">
+<a href="#today">Today</a><a href="#topics">Topics</a><a href="#bible">Bible</a><a href="#todos">To-dos</a><a href="#recap">Recap</a>
+</nav>
+<main id="view" tabindex="-1"><p class="muted">Loading your year…</p></main>
+<footer class="foot"><a href="privacy.html">Privacy and terms</a></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<dialog id="dialog"></dialog>
+<noscript>This planner needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
