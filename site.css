@@ -272,8 +272,7 @@
 @keyframes nudge{0%,85%,100%{transform:none}90%{transform:translateY(-4px)}95%{transform:translateY(1px)}}
 
 /* continue with Google */
-.auth .or{display:flex;align-items:center;gap:12px;max-width:400px;margin:18px 0;font:.8rem var(--mono);color:var(--mute)}
-.auth .or::before,.auth .or::after{content:"";flex:1;height:1px;background:var(--line)}
-.auth .pill.google{max-width:400px;gap:10px;background:#fff;color:#1f1f1f;border:2px solid #747775}
+.auth .pill.google{gap:10px;background:#fff;color:#1f1f1f;border:2px solid #747775}
 .auth .pill.google svg{flex:none}
-.auth .gnote{max-width:400px;margin:10px 0 0}
+.auth:not(.email) .by-email,.auth.email .choice{display:none!important}
+.auth form p.choice{margin:0}
