@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Sign in · 2027 Planner</title>
+<meta name="theme-color" content="#2e1fb8">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="site">
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="./">2027 Planner</a>
+  <nav class="links" aria-label="Main"><a href="./#why">Why</a><a href="./#how">How it works</a><a href="./#topics">Topics</a><a href="pricing.html">Pricing</a></nav>
+  <div class="act"><a class="pill small dark" href="register.html">Start free</a></div>
+</header>
+
+<main class="split">
+  <section class="panel auth">
+    <p class="eyebrow">Sign in</p>
+    <h1 class="big">Welcome back.</h1>
+    <p class="lead muted">Sign in to pick up where you left off, on any device.</p>
+    <form id="signin">
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+      <button class="pill dark" type="submit">Sign in</button>
+    </form>
+    <div class="alt"><button class="link" type="button" id="forgot">Forgot your password?</button><a href="register.html">New here? Create an account</a></div>
+    <div id="status"></div>
+    <p class="small muted" style="margin-top:24px">You can also <a href="app.html">use the planner without an account</a>. Your progress saves in this browser.</p>
+  </section>
+  <aside class="side" aria-label="About your account">
+    <p class="eyebrow">Your 2027</p>
+    <h2>Every topic you finish counts toward your 300.</h2>
+    <ul><li>Your ticks, to-dos and Bible reading sync to every device you sign in on.</li><li>Only you can see your progress.</li></ul>
+    <div class="word" aria-hidden="true">300+</div>
+  </aside>
+</main>
+
+<footer class="site-foot">
+  <div class="cols">
+    <div><b>2027 Planner</b><span>One topic a day, all year.</span></div>
+    <div><a href="app.html">Open the planner</a><a href="pricing.html">Pricing</a><a href="register.html">Create an account</a></div>
+    <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
+  </div>
+</footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="login.js"></script>
+</body>
+</html>

@@ -30,3 +30,25 @@ export function toast(m) {
   const t = document.getElementById('toast'); if (!t) return;
   t.textContent = m; t.className = 'on'; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.className = ''; }, 4000);
 }
+
+// Account messages in plain words.
+export const secondsLeft = e => +/after (\d+) second/.exec(e?.message || '')?.[1] || 0;
+export const authError = e => secondsLeft(e) ? `An email was just sent. Check your inbox, or try again in ${secondsLeft(e)} seconds.`
+  : e.code === 'over_email_send_rate_limit' ? 'Too many emails have gone out. Please try again in an hour.'
+  : e.code === 'invalid_credentials' ? "That email and password don't match. Check them, or reset your password."
+  : e.message || "Something went wrong. Please try again.";
+
+// "Check your email", with a resend button that waits out Supabase's limit of one email a minute.
+export function checkEmail(box, email, seconds, resend) {
+  let until = Date.now() + seconds * 1000;
+  box.innerHTML = `<div class="msg" role="status"><h2>Check your email</h2><p>We sent a confirmation link to <b>${esc(email)}</b>. Open it to finish setting up your account.</p><p class="muted">Can't find it? Give it a few minutes and look in your spam folder. If you already have an account with this email, sign in instead.</p><div class="row" style="margin-top:14px"><button type="button" class="pill small" id="resend"></button><a href="login.html">Go to sign in</a></div></div>`;
+  const b = box.querySelector('#resend');
+  const tick = () => { const s = Math.max(0, Math.ceil((until - Date.now()) / 1000)); b.disabled = s > 0; b.textContent = s ? `Send again in ${s}s` : 'Send again'; };
+  tick(); const timer = setInterval(() => b.isConnected ? tick() : clearInterval(timer), 1000);
+  b.onclick = async () => {
+    b.disabled = true;
+    try { await resend(email); until = Date.now() + 60000; toast('Sent again'); } catch (e) { until = Date.now() + secondsLeft(e) * 1000; toast(authError(e)); }
+    tick();
+  };
+  box.querySelector('h2').scrollIntoView({ block: 'center', behavior: 'smooth' });
+}

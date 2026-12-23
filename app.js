@@ -184,7 +184,10 @@ function story() {
 
 /* ---------- drawing ---------- */
 const syncText = () => ({ local: 'Saved on this device', syncing: 'Syncing…', synced: 'Synced', offline: 'Offline, saved here', error: "Couldn't sync, saved here", full: 'Browser storage is full' })[S.status];
-const drawSync = () => { $('#sync').textContent = S.currentUser() || !S.syncAvailable || S.status === 'full' ? syncText() : 'Sign in'; };
+const drawSync = () => {
+  const s = $('#sync'), mine = S.currentUser() || !S.syncAvailable;
+  s.textContent = mine || S.status === 'full' ? syncText() : 'Sign in'; s.href = mine ? '#account' : 'login.html';
+};
 const tab = () => { const h = location.hash.slice(1); return Object.hasOwn(views, h) ? h : 'today'; };
 function draw(keep = true) {
   const a = document.activeElement, inside = keep && view.contains(a);
