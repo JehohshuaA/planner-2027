@@ -8,20 +8,42 @@ One topic a day, the Bible twice, and your own to-dos, with a recap of the year.
 - **To-dos**: one-off, daily or weekly
 - **Recap**: streaks, totals and a calendar of the year
 
-It works without an account and saves to the browser. Accounts add sync between devices.
+The Bible plan is free and works without an account. Everything else needs a plan: ₦1,200 a month or ₦10,000 a year, paid through Paystack. A plan also syncs your progress between devices.
 
-## Put it online for free
+## Put it online
 
 **1. GitHub Pages.** In the repository: Settings > Pages > Deploy from a branch > `main`, `/ (root)`. Free for public repositories.
 
-**2. Accounts and sync (optional).** On [Supabase](https://supabase.com), choose the Free plan. It doesn't need a card.
+**2. Accounts and sync.** On [Supabase](https://supabase.com), choose the Free plan. It doesn't need a card.
 
 1. Create a project. Pick the region nearest the people who will use it.
-2. SQL Editor: paste all of `supabase/schema.sql` and run it.
+2. SQL Editor: paste and run `supabase/schema.sql`, then `supabase/billing.sql`, then `private/topics.sql` (see Change things).
 3. Authentication > URL Configuration: set the Site URL to your GitHub Pages address.
 4. Copy the Project URL and the **publishable (anon)** key into `config.js`. Never use the secret or `service_role` key.
 
-Free-plan limits: a project can pause after about a week without use (restart it from the dashboard), and the built-in email sender only allows a few messages an hour, so invite friends gradually. Stay on the Free plan and don't add a card, and there is nothing to bill.
+Free-plan limits: a project can pause after about a week without use (restart it from the dashboard), and the built-in email sender only allows a few messages an hour, so people may need to wait for their confirmation email. Supabase is free as long as you stay on the Free plan and don't add a card.
+
+**3. Payments.** On [Paystack](https://paystack.com):
+
+1. Finish verifying your business so you can take live payments.
+2. Products > Plans: create a monthly plan for ₦1,200 and an annually plan for ₦10,000. Note each plan code (it starts with `PLN_`).
+3. Deploy the two server functions with the [Supabase CLI](https://supabase.com/docs/guides/cli):
+   ```
+   supabase login
+   supabase link --project-ref <your project ref>
+   supabase functions deploy billing
+   supabase functions deploy paystack-webhook --no-verify-jwt
+   ```
+   The webhook has to accept calls without a Supabase login. It checks Paystack's signature instead.
+4. Set the secrets, with the secret key from Paystack Settings > API Keys & Webhooks:
+   ```
+   supabase secrets set PAYSTACK_SECRET_KEY=sk_... PAYSTACK_PLAN_MONTHLY=PLN_... PAYSTACK_PLAN_YEARLY=PLN_... SITE_URL=https://<you>.github.io/<repo>/
+   ```
+   The secret key only ever goes here, never in `config.js` or anywhere in the repo.
+5. In Paystack Settings > API Keys & Webhooks, set the webhook URL to `https://<your project>.supabase.co/functions/v1/paystack-webhook`.
+6. Try it all with Paystack's test keys and test plans first. Then switch the secrets to the live key and live plan codes.
+
+Before taking money, put your name or business and a contact email on `privacy.html`, and check the terms there suit you.
 
 ## Privacy and rights
 
