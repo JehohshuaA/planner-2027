@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 export const CACHE='tools/.cache/';fs.mkdirSync(CACHE,{recursive:true});
-export function topics(){let cat,out=[];for(const l of fs.readFileSync('tools/topics.txt','utf8').split(/\r?\n/)){if(!l.trim()||l[0]=='#')continue;const m=l.match(/^\[(\w+)\]\s*(.*?)\s*\|\s*(.*)$/);if(m){cat={id:m[1],name:m[2],suffix:m[3]};continue}
+export function topics(){let cat,out=[];for(const l of fs.readFileSync('private/topics.txt','utf8').split(/\r?\n/)){if(!l.trim()||l[0]=='#')continue;const m=l.match(/^\[(\w+)\]\s*(.*?)\s*\|\s*(.*)$/);if(m){cat={id:m[1],name:m[2],suffix:m[3]};continue}
  const [t,q,k]=l.split('|').map(s=>s.trim());out.push({title:t,search:q||t,keys:(k||q||t).toLowerCase().split('/').map(s=>s.trim()).filter(Boolean),cat})}return out}
 export const load=n=>{try{return JSON.parse(fs.readFileSync(CACHE+n))}catch{return {}}};
 export const save=(n,o)=>fs.writeFileSync(CACHE+n,JSON.stringify(o));

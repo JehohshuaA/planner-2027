@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'">
 <title>Pricing · 2027 Planner</title>
 <meta name="theme-color" content="#2e1fb8">
-<meta name="description" content="The 2027 Planner is free. One plan, $0, no card and no ads.">
+<meta name="description" content="The 2027 Planner costs &#8358;1,200 a month or &#8358;10,000 a year. The Bible reading plan is free.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,7 +21,7 @@
   <nav class="links" aria-label="Main"><a href="./#why">Why</a><a href="./#how">How it works</a><a href="./#topics">Topics</a><a href="pricing.html" aria-current="page">Pricing</a></nav>
   <div class="act">
     <a class="pill small" href="login.html" data-when="out">Sign in</a>
-    <a class="pill small dark" href="register.html" data-when="out">Start free</a>
+    <a class="pill small dark" href="register.html" data-when="out">Get started</a>
     <a class="pill small" href="profile.html" data-when="in" hidden>Profile</a>
     <a class="pill small dark" href="app.html" data-when="in" hidden>Open planner</a>
   </div>
@@ -30,34 +30,47 @@
 <main>
 <section class="panel">
   <p class="eyebrow">Pricing</p>
-  <h1 class="big" style="font-size:clamp(2.6rem,6.4vw,5rem)">Free. The whole <span class="blob a" aria-hidden="true"></span> thing.</h1>
-  <p class="lead muted" style="margin-top:16px">There's one plan and it costs nothing. You don't need a card, there's no trial that runs out, and there are no ads.</p>
+  <h1 class="big" style="font-size:clamp(2.6rem,6.4vw,5rem)">One price <span class="blob a" aria-hidden="true"></span> for the whole year.</h1>
+  <p class="lead muted" style="margin-top:16px">Pay monthly, or pay once for the year and save. Either way you get everything. The Bible reading plan stays free.</p>
 
-  <div class="price">
-    <div class="plan">
-      <p class="eyebrow">Everything</p>
-      <div class="cost">$0 <small>for all of 2027</small></div>
-      <ul>
-        <li>365 topics, each with three videos and two articles</li>
-        <li>The Bible twice through, with a daily reading list</li>
-        <li>Ordered or shuffled topics, and links you can swap</li>
-        <li>One-off, daily and weekly to-dos</li>
-        <li>Your 2027 Recap, with streaks and a calendar of the year</li>
-        <li>Sync across your devices with a free account</li>
-        <li>Backup download whenever you want it</li>
-      </ul>
-      <div class="row"><a class="pill dark" href="register.html">Create a free account</a><a class="pill" href="app.html">Use it without an account</a></div>
+  <div class="plans">
+    <div class="tier">
+      <p class="eyebrow">Monthly</p>
+      <div class="cost">&#8358;1,200 <small>a month</small></div>
+      <p class="muted">Renews each month. Cancel any time.</p>
+      <div class="row"><a class="pill dark" href="register.html" data-when="out">Choose monthly</a><a class="pill dark" href="profile.html" data-when="in" hidden>Choose monthly</a></div>
     </div>
-    <div class="why">
-      <p class="eyebrow">Why it's free</p>
-      <h2 style="font-size:1.6rem;letter-spacing:-.02em;margin:12px 0 10px">It's a personal project, shared with friends.</h2>
-      <p class="muted">It isn't a company. The site runs on free hosting from GitHub Pages, and accounts live on Supabase's free plan, so there's nothing to charge you for.</p>
-      <p class="muted" style="margin-top:10px">Your data isn't sold, and there are no ads or trackers paying for it instead. The <a href="privacy.html">privacy page</a> has the details.</p>
+    <div class="tier best">
+      <p class="eyebrow">Yearly <span class="save">Save &#8358;4,400</span></p>
+      <div class="cost">&#8358;10,000 <small>a year</small></div>
+      <p>That's about &#8358;833 a month, against &#8358;14,400 for twelve monthly payments.</p>
+      <div class="row"><a class="pill" href="register.html" data-when="out">Choose yearly</a><a class="pill" href="profile.html" data-when="in" hidden>Choose yearly</a></div>
+    </div>
+    <div class="tier free">
+      <p class="eyebrow">Free</p>
+      <div class="cost">&#8358;0 <small>Bible plan</small></div>
+      <p class="muted">Genesis to Revelation, then a second reading, a few chapters a day. No account needed.</p>
+      <div class="row"><a class="pill" href="app.html#bible">Start reading</a></div>
     </div>
   </div>
 
+  <div class="incl">
+    <p class="eyebrow">Both plans include</p>
+    <ul>
+      <li>365 topics, each with three videos and two articles</li>
+      <li>Ordered or shuffled topics, and links you can swap</li>
+      <li>One-off, daily and weekly to-dos</li>
+      <li>Your 2027 Recap, with streaks and a calendar of the year</li>
+      <li>Your progress synced across your devices</li>
+      <li>Backup download whenever you want it</li>
+    </ul>
+  </div>
+
   <div class="faq">
-    <details><summary>Do I need an account?</summary><p>No. Without one, everything saves in your browser. Make an account when you want your progress on more than one device.</p></details>
+    <details><summary>What's free?</summary><p>The Bible reading plan. It works without an account and saves in your browser. The topics, to-dos, Recap and sync need a plan.</p></details>
+    <details><summary>How do I pay?</summary><p>Create an account, then pick a plan. Paystack handles the payment, so we never see your card or bank details.</p></details>
+    <details><summary>Can I cancel?</summary><p>Yes, any time, from your profile page under Manage or cancel. You keep access until the end of the time you've paid for, and you won't be charged again.</p></details>
+    <details><summary>Can I get a refund?</summary><p>We don't refund time that has already started, except where the law requires it. Cancel before your renewal date and the next payment won't be taken.</p></details>
     <details><summary>Why aim for 300 topics and not 365?</summary><p>Because some days won't go to plan. Finishing 300 topics leaves you 65 days of slack across the year.</p></details>
     <details><summary>What counts as finishing a topic?</summary><p>Ticking all three videos and both articles. Your profile page shows how many you've finished and how many are left.</p></details>
     <details><summary>What if I fall behind?</summary><p>Anything you miss shows up under Overdue on the Today page, so you can catch up when you have time. For the Bible, you can spread the chapters you haven't read across the rest of the year.</p></details>
@@ -68,7 +81,7 @@
 
 <section class="cta">
   <div><p class="eyebrow">January 1, 2027</p><h2>Your 300 starts soon.</h2><p data-countdown style="font-size:1.1rem;margin-top:14px">The plan starts January 1, 2027.</p></div>
-  <a class="pill" href="register.html">Start free</a>
+  <a class="pill" href="register.html">Get started</a>
 </section>
 </main>
 
@@ -78,7 +91,7 @@
     <div><a href="app.html">Open the planner</a><a href="register.html">Create an account</a><a href="login.html">Sign in</a></div>
     <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
   </div>
-  <div class="huge" aria-hidden="true">$0 Planner</div>
+  <div class="huge" aria-hidden="true">2027 Planner</div>
 </footer>
 </div>
 <script type="module" src="site.js"></script>

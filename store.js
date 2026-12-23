@@ -1,7 +1,7 @@
 // Saves to this browser first, then syncs to Supabase when signed in. Newest change to each key wins.
 import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 export const syncAvailable = !!(SUPABASE_URL && SUPABASE_KEY);
-let sb = null, user = null, data = {}, cursor = '', busy = false, again = false, timer, notify = () => {};
+let sb = null, user = null, paid = false, data = {}, cursor = '', busy = false, again = false, timer, notify = () => {};
 export let status = 'local';
 const slot = () => 'planner27:' + (user ? user.id : 'guest');
 const read = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
@@ -39,6 +39,8 @@ export function importAll(text) {
 
 export async function sync() {
   if (!user) return;
+  // Syncing is part of the paid plan; without one, progress stays on this device.
+  if (!paid) { if (status !== 'local') setStatus('local'); return; }
   if (busy) { again = true; return; }
   busy = true; setStatus('syncing');
   const who = user.id, mine = () => user?.id === who;
@@ -75,7 +77,7 @@ export async function init(onChange) {
   sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
   const use = u => {
     if ((u?.id || null) === (user?.id || null)) return;
-    user = u; load(); status = u ? 'syncing' : 'local'; notify('user'); if (u) setTimeout(sync);
+    user = u; paid = false; load(); status = 'local'; notify('user'); if (u) setTimeout(sync);
   };
   sb.auth.onAuthStateChange((event, session) => { use(session?.user || null); if (event === 'PASSWORD_RECOVERY') notify('recovery'); });
   use((await sb.auth.getSession()).data.session?.user || null);
@@ -84,19 +86,50 @@ export async function init(onChange) {
 // Email links go to the main address, which Supabase allows. The landing page passes them on to the planner.
 const here = () => new URL('./', location.href).href;
 const check = ({ data, error }) => { if (error) throw error; return data; };
+
+/* ---------- paid plan ---------- */
+export const isActive = s => !!s?.paid_until && Date.parse(s.paid_until) > Date.now() - 3 * 864e5; // 3 days' grace, as on the server
+export const setPaid = v => { paid = !!v; if (paid) sync(); else if (user && status !== 'local') setStatus('local'); };
+const subKey = () => 'planner27:sub:' + user?.id, TOPICS = 'planner27:topics';
+const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage full: work without the copy */ } };
+// The last answer is kept so the planner still opens offline.
+export async function subscription() {
+  if (!user) return null;
+  try { const s = check(await sb.from('subscriptions').select('plan,status,paid_until').maybeSingle()); keep(subKey(), s); return s; }
+  catch (e) { const c = read(subKey()); if (c.paid_until) return c; throw e; }
+}
+export const cachedTopics = () => { const c = read(TOPICS); return c.topics ? c : null; };
+export const forgetTopics = () => localStorage.removeItem(TOPICS);
+export async function topicsContent() {
+  try { const r = check(await sb.from('content').select('body').eq('id', 'topics').maybeSingle()); if (r) keep(TOPICS, r.body); return r?.body ?? null; }
+  catch (e) { const c = cachedTopics(); if (c) return c; throw e; }
+}
+export async function billing(body) {
+  const { data: d, error } = await sb.functions.invoke('billing', { body });
+  if (error) { let m; try { m = (await error.context.json()).error; } catch { /* not JSON */ } throw Error(m || "Couldn't reach the payment service. Please try again."); }
+  if (d?.error) throw Error(d.error);
+  return d;
+}
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
-export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-18', consented_at: new Date().toISOString() } } }));
+export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-23', consented_at: new Date().toISOString() } } }));
 export const resend = async email => check(await sb.auth.resend({ type: 'signup', email, options: { emailRedirectTo: here() } }));
 export const forgot = async email => check(await sb.auth.resetPasswordForEmail(email, { redirectTo: here() }));
 export const newPassword = async password => check(await sb.auth.updateUser({ password }));
+// Without a plan nothing was synced, so keep this device's progress (like Bible ticks) for whoever signs in next to claim.
+function keepAsGuest() {
+  const guest = read('planner27:guest'), g = guest.data || {};
+  for (const [k, e] of Object.entries(data)) if (!g[k] || e.ts > g[k].ts) g[k] = { v: e.v, ts: e.ts };
+  keep('planner27:guest', { ...guest, data: g });
+}
 // Leave nothing behind on a shared device, but never throw away changes that haven't synced.
 export async function signOut() {
   const unsynced = () => Object.values(data).some(e => e.dirty);
+  if (!paid) { keepAsGuest(); for (const e of Object.values(data)) delete e.dirty; }
   if (unsynced()) await sync();
   if (unsynced()) throw Error("Some changes haven't synced yet. Try again when you're online.");
-  const key = slot(); check(await sb.auth.signOut({ scope: 'local' })); localStorage.removeItem(key);
+  const key = slot(), sk = subKey(); check(await sb.auth.signOut({ scope: 'local' })); localStorage.removeItem(key); localStorage.removeItem(sk); forgetTopics();
 }
 export async function deleteAccount() {
-  const key = slot(); check(await sb.rpc('delete_my_account'));
-  await sb.auth.signOut({ scope: 'local' }); localStorage.removeItem(key);
+  const key = slot(), sk = subKey(); check(await sb.rpc('delete_my_account'));
+  await sb.auth.signOut({ scope: 'local' }); localStorage.removeItem(key); localStorage.removeItem(sk); forgetTopics();
 }

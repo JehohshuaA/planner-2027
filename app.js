@@ -9,7 +9,7 @@ const fmt = (iso, o = { weekday: 'long', month: 'long', day: 'numeric' }) => new
 const short = i => fmt(P.isoOf(i), { month: 'short', day: 'numeric' });
 const monthName = m => fmt(`2027-${String(m + 1).padStart(2, '0')}-01`, { month: 'long' });
 const WPM = 220, open = new Set();
-let bible, seq, topics, cats, byId, canonical, shown = null, search = '', lastToday = P.localIso();
+let bible, seq, topics, cats, byId, canonical, shown = null, search = '', locked = true, confirming = false, lastToday = P.localIso();
 
 /* ---------- what the saved data means ---------- */
 const today = () => P.localIso();
@@ -71,10 +71,12 @@ const views = {
     if (isNow) h += overdue(Math.max(0, Math.min(i, P.DAYS)), now);
     if (inYear) h += `<section class="card"><div class="row between"><h2>Bible</h2><span class="muted small">${cs.length ? `${plural(cs.length, 'chapter')} · about ${mins} min` : ''}</span></div>${cs.length ? chapters(cs) + `<div class="row" style="margin-top:12px"><a href="${esc(readLink(cs))}" target="_blank" rel="noopener noreferrer" class="btn">Read on Bible Gateway</a>${cs.every(c => isDone('b:' + c.id)) ? '' : `<button data-act="alldone" data-day="${i}">Mark all read</button>`}</div>` : '<p class="muted">No reading left on this day.</p>'}</section>`;
     if (t) h += `<section class="card hero"><div class="row between"><h2>${esc(t.title)}</h2><span class="muted small">${esc(cats.get(t.cat))}</span></div>${resources(t)}</section>`;
+    if (locked) return h + paywall('today\'s topic and your to-dos');
     return h + `<section class="card"><h2>To-dos</h2>${td.length ? `<ul class="list">${td.map(x => todoRow(x, iso)).join('')}</ul>` : '<p class="muted">Nothing planned for this day.</p>'}${todoForm(iso)}</section>`;
   },
 
   topics() {
+    if (locked) return '<h1>Topics</h1>' + paywall('all 365 topics');
     const n = P.dayIndex(today()), q = search.trim().toLowerCase(), done = topics.filter(t => finished(t)).length;
     const list = order().map((id, i) => ({ t: byId.get(id), i })).filter(({ t }) => !q || (t.title + ' ' + cats.get(t.cat)).toLowerCase().includes(q));
     const byCat = [...cats].map(([id, name]) => {
@@ -101,6 +103,7 @@ const views = {
   },
 
   todos() {
+    if (locked) return '<h1>To-dos</h1>' + paywall('your to-dos');
     const now = today(), all = todos(), rep = all.filter(t => t.repeat), once = all.filter(t => !t.repeat), rest = rep.filter(t => !occurs(t, now));
     const sec = (name, xs) => xs.length ? `<section class="card"><h2>${name}</h2><ul class="list">${xs.map(t => todoRow(t, now)).join('')}</ul></section>` : '';
     return `<h1>To-dos</h1><section class="card"><h2>Add a to-do</h2>${todoForm(now)}<p class="muted small">Clear the date to keep it as an undated to-do.</p></section>${all.length ? '' : '<p class="muted">You have no to-dos yet.</p>'}
@@ -110,6 +113,7 @@ const views = {
   },
 
   recap() {
+    if (locked) return '<h1>2027 Recap</h1>' + paywall('your 2027 Recap');
     const w = stats();
     if (!w.total) return `<h1>2027 Recap</h1><section class="card"><h2>Nothing to show yet</h2><p class="muted">Your numbers build up here as you tick things off, all year long.</p><a class="btn" href="#today">Go to Today</a></section>`;
     const max = Math.max(1, ...w.perDay), level = n => n ? Math.max(1, Math.ceil(n / max * 4)) : 0, lead = new Date(Date.UTC(2027, 0, 1)).getUTCDay();
@@ -131,7 +135,7 @@ const views = {
 function overdue(i, now) {
   const cs = plan().slice(0, i).flat().filter(c => !isDone('b:' + c.id));
   const ts = order().slice(0, i).map((id, d) => ({ t: byId.get(id), d })).filter(({ t }) => !finished(t));
-  const td = todos().filter(t => !t.repeat && t.date && t.date < now && !isDone(todoKey(t)));
+  const td = locked ? [] : todos().filter(t => !t.repeat && t.date && t.date < now && !isDone(todoKey(t)));
   const parts = [cs.length && plural(cs.length, 'chapter'), ts.length && plural(ts.length, 'topic'), td.length && plural(td.length, 'to-do')].filter(Boolean);
   if (!parts.length) return '';
   return `<section class="card warn">${details('overdue', `<h2>Overdue: ${parts.join(', ')}</h2><span class="when">${open.has('overdue') ? 'Hide' : 'Show'}</span>`, () =>
@@ -204,7 +208,18 @@ function dialogForm(title, body, name) {
 }
 
 let swapping;
+const paywall = what => {
+  if (confirming) return '<section class="card hero" role="status"><h2>Confirming your payment…</h2><p class="muted">This usually takes a few seconds. The page unlocks on its own.</p></section>';
+  const buy = S.currentUser()
+    ? '<div class="row" style="margin-top:12px"><button class="main" data-act="checkout" data-plan="monthly">&#8358;1,200 a month</button><button data-act="checkout" data-plan="yearly">&#8358;10,000 a year</button></div><p class="small muted" style="margin-top:8px">Paystack handles the payment. <a href="pricing.html">Compare plans</a></p>'
+    : '<div class="row" style="margin-top:12px"><a class="btn main" href="register.html">Create an account</a><a class="btn" href="login.html">Sign in</a></div><p class="small muted" style="margin-top:8px">&#8358;1,200 a month or &#8358;10,000 a year. <a href="pricing.html">See plans</a></p>';
+  return `<section class="card hero"><h2>Subscribe to unlock ${what}</h2><p class="muted">The Bible reading plan is free. A plan adds the 365 topics, your to-dos, the Recap and sync across your devices.</p>${buy}</section>`;
+};
 const actions = {
+  checkout: async b => {
+    b.disabled = true;
+    try { location.href = (await S.billing({ action: 'checkout', plan: b.dataset.plan })).url; } catch (e) { toast(e.message); b.disabled = false; }
+  },
   day: b => {
     const by = b.dataset.by, next = P.isoOf(P.dayIndex(shown || today()) + +by);
     shown = next === today() ? null : next; draw(false); view.querySelector(`[data-act=day][data-by="${by}"]`)?.focus();
@@ -271,21 +286,40 @@ document.addEventListener('pointerover', e => {
 addEventListener('hashchange', () => { draw(false); scrollTo(0, 0); view.focus({ preventScroll: true }); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && today() !== lastToday) { lastToday = today(); draw(); } });
 
+function setTopics(t) {
+  topics = t?.topics || []; cats = new Map((t?.categories || []).map(c => [c.id, c.name]));
+  byId = new Map(topics.map(x => [x.id, x])); canonical = topics.map(x => x.id); locked = !topics.length;
+}
+// Checks the plan and loads the topics. One check at a time, so answers can't arrive out of order.
+let checking = Promise.resolve();
+const unlock = () => checking = checking.then(async () => {
+  let sub = null;
+  if (S.currentUser()) try { sub = await S.subscription(); } catch (e) { console.warn(e); }
+  const ok = S.isActive(sub); S.setPaid(ok);
+  if (!ok) { if (S.currentUser()) S.forgetTopics(); setTopics(null); return; }
+  if (locked) setTopics(S.cachedTopics());
+  try { setTopics(await S.topicsContent()); } catch (e) { console.warn(e); if (locked) toast("Couldn't load the topics. Check your connection and reload."); }
+});
 try {
   const load = async f => { const r = await fetch(f); if (!r.ok) throw Error(f); return r.json(); };
-  const [b, t] = await Promise.all([load('data/bible.json'), load('data/topics.json')]);
-  bible = b; seq = P.readingSequence(b); topics = t.topics;
-  cats = new Map(t.categories.map(c => [c.id, c.name])); byId = new Map(topics.map(x => [x.id, x])); canonical = topics.map(x => x.id);
+  bible = await load('data/bible.json'); seq = P.readingSequence(bible); setTopics(null);
   const n = P.dayIndex(today());
   open.add('month:' + (n >= 0 && n < P.DAYS ? +today().slice(5, 7) - 1 : 0));
   let ready = false;
   const onChange = what => {
     if (what === 'recovery') return dialogForm('Choose a new password', '<label>New password<input type="password" name="password" minlength="8" autocomplete="new-password" required></label>', 'recovery');
     if (!ready) return;
-    if (what === 'status') drawSync(); else draw();
+    if (what === 'status') drawSync(); else if (what === 'user') unlock().then(draw); else draw();
   };
   await S.init(onChange).catch(e => { console.error(e); toast("Couldn't reach your account. Showing what's saved here."); });
-  ready = true; draw(false);
+  await unlock(); ready = true; draw(false);
+  // Back from Paystack: the webhook can take a few seconds to record the payment.
+  if (new URLSearchParams(location.search).has('paid') && S.currentUser() && locked) {
+    history.replaceState(null, '', location.pathname + location.hash); confirming = true; draw();
+    for (let i = 0; i < 20 && locked; i++) { await new Promise(r => setTimeout(r, 3000)); await unlock(); }
+    confirming = false; draw();
+    toast(locked ? "We haven't received the payment yet. If you paid, refresh in a few minutes." : 'Payment received. Enjoy the full year.');
+  }
 } catch (e) {
   console.error(e);
   view.innerHTML = '<section class="card"><h2>The planner didn\'t load</h2><p>Check your connection and reload the page.</p></section>';
