@@ -77,7 +77,7 @@ export async function init(onChange) {
   sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
   const use = u => {
     if ((u?.id || null) === (user?.id || null)) return;
-    user = u; paid = false; load(); status = 'local'; notify('user'); if (u) setTimeout(sync);
+    user = u; paid = false; load(); status = 'local'; notify('user'); if (u) { setTimeout(sync); noteConsent(u); }
   };
   sb.auth.onAuthStateChange((event, session) => { use(session?.user || null); if (event === 'PASSWORD_RECOVERY') notify('recovery'); });
   use((await sb.auth.getSession()).data.session?.user || null);
@@ -86,6 +86,20 @@ export async function init(onChange) {
 // Email links go to the main address, which Supabase allows. The landing page passes them on to the planner.
 const here = () => new URL('./', location.href).href;
 const check = ({ data, error }) => { if (error) throw error; return data; };
+
+// The version of the privacy and terms people agree to. Email sign-ups send it with the form.
+const TERMS = '2026-12-23', CONSENT = 'planner27:consent';
+// Google sign-ups skip the form, so the agreement waits here and is added to the account when it arrives.
+export async function google() {
+  localStorage.setItem(CONSENT, new Date().toISOString());
+  check(await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: here() } }));
+}
+async function noteConsent(u) {
+  const at = localStorage.getItem(CONSENT);
+  if (u.user_metadata?.consent) { if (at) localStorage.removeItem(CONSENT); return; }
+  if (!at) return;
+  try { check(await sb.auth.updateUser({ data: { consent: TERMS, consented_at: at } })); localStorage.removeItem(CONSENT); } catch (e) { console.error(e); }
+}
 
 /* ---------- paid plan ---------- */
 export const isActive = s => !!s?.paid_until && Date.parse(s.paid_until) > Date.now() - 3 * 864e5; // 3 days' grace, as on the server
@@ -111,7 +125,18 @@ export async function billing(body) {
   return d;
 }
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
-export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-23', consented_at: new Date().toISOString() } } }));
+export const signUp = async (email, password, name = '') => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { first_name: cleanName(name), consent: TERMS, consented_at: new Date().toISOString() } } }));
+
+// First name, for greetings. Email sign-ups give it on the form; Google accounts bring a full name.
+const cleanName = n => String(n || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+export function firstName() {
+  const m = user?.user_metadata || {};
+  return cleanName(m.first_name || m.given_name || String(m.full_name || m.name || '').trim().split(' ')[0]);
+}
+export async function setFirstName(name) {
+  const d = check(await sb.auth.updateUser({ data: { first_name: cleanName(name) } }));
+  if (d?.user) user = d.user;
+}
 export const resend = async email => check(await sb.auth.resend({ type: 'signup', email, options: { emailRedirectTo: here() } }));
 export const forgot = async email => check(await sb.auth.resetPasswordForEmail(email, { redirectTo: here() }));
 export const newPassword = async password => check(await sb.auth.updateUser({ password }));

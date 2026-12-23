@@ -23,6 +23,14 @@ The Bible plan is free and works without an account. Everything else needs a pla
 
 Free-plan limits: a project can pause after about a week without use (restart it from the dashboard), and the built-in email sender only allows a few messages an hour, so people may need to wait for their confirmation email. Supabase is free as long as you stay on the Free plan and don't add a card.
 
+**Google sign-in.** Free on both sides.
+
+1. In [Google Cloud](https://console.cloud.google.com), create a project, then APIs & Services > OAuth consent screen: add the app name, a support email and your site's address, keep the scopes to email, profile and openid, and publish the app.
+2. APIs & Services > Credentials > Create credentials > OAuth client ID > Web application. Under Authorized redirect URIs add `https://<your project>.supabase.co/auth/v1/callback`.
+3. In Supabase, Authentication > Sign In / Providers > Google: switch it on and paste the client ID and client secret.
+
+Until this is done, the Continue with Google buttons show an error.
+
 **3. Payments.** On [Paystack](https://paystack.com):
 
 1. Finish verifying your business so you can take live payments.

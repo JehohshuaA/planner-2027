@@ -33,7 +33,7 @@ function progress() {
 function render() {
   const u = S.currentUser(), g = u ? S.guestCount() : 0;
   const head = u
-    ? `<div class="who"><span class="avatar" aria-hidden="true">${esc(u.email[0].toUpperCase())}</span><div style="min-width:0"><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px;font-size:clamp(1.5rem,3.4vw,2.3rem);overflow-wrap:anywhere">${esc(u.email)}</h1><p class="muted" id="syncstate">${syncText()}</p></div></div>`
+    ? `<div class="who"><span class="avatar" aria-hidden="true">${esc((S.firstName() || u.email || '?')[0].toUpperCase())}</span><div style="min-width:0"><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px;font-size:clamp(1.8rem,4vw,2.8rem);overflow-wrap:anywhere">Hi ${esc(S.firstName() || 'there')}</h1><p class="muted" style="overflow-wrap:anywhere">${esc(u.email)}</p><p class="muted" id="syncstate">${syncText()}</p></div></div>`
     : `<div class="who"><span class="avatar" aria-hidden="true">?</span><div><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px">You're not signed in</h1><p class="muted">Your progress is saved in this browser only.</p></div>${S.syncAvailable ? '<div class="row" style="margin-left:auto"><a class="pill" href="login.html">Sign in</a><a class="pill dark" href="register.html">Create account</a></div>' : ''}</div>`;
   const active = S.isActive(sub);
   const plan = !u ? '' : active
@@ -43,6 +43,7 @@ function render() {
     ? '<p class="muted">Your progress syncs to every device where you sign in. It also syncs on its own every minute while the planner is open.</p><div class="row" style="margin-top:14px"><button data-act="sync">Sync now</button><button data-act="signout">Sign out</button></div><p class="small muted" style="margin-top:10px">Signing out also clears your data from this browser. It stays safe in your account.</p>'
     : '<p class="muted">Without a plan, your progress stays on this device and doesn\'t sync.</p><div class="row" style="margin-top:14px"><button data-act="signout">Sign out</button></div><p class="small muted" style="margin-top:10px">Signing out keeps your progress in this browser, ready to add back when you sign in again.</p>';
   const account = u ? `
+    <section class="panel"><h2>Your name</h2><p class="muted">${S.firstName() ? 'This is what the planner calls you.' : 'What should the planner call you?'}</p><form class="stack" id="name" style="margin-top:10px"><label>First name<input name="name" autocomplete="given-name" maxlength="40" required value="${esc(S.firstName())}"></label><button class="main">Save name</button></form></section>
     <section class="panel"><h2>Sync</h2>${syncBody}</section>
     <section class="panel"><h2>Change password</h2><form class="stack" id="password"><label>New password<input type="password" name="password" minlength="8" autocomplete="new-password" required></label><button class="main">Save password</button></form></section>` : '';
   const adopt = g ? `<section class="panel" style="border:3px solid #ff9cff"><h2>Progress from before you signed in</h2><p class="muted">This browser has ${plural(g, 'saved item')} that aren't linked to an account. Add them only if they're yours.</p><button data-act="adopt" style="margin-top:12px">Add to my account</button></section>` : '';
@@ -75,6 +76,11 @@ const actions = {
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act](b); });
 document.addEventListener('submit', async e => {
+  if (e.target.id === 'name') {
+    e.preventDefault(); const f = e.target, b = f.querySelector('button'); b.disabled = true;
+    try { await S.setFirstName(new FormData(f).get('name')); render(); toast(`Thanks, ${S.firstName()}`); } catch (x) { toast(authError(x)); b.disabled = false; }
+    return;
+  }
   if (e.target.id !== 'password') return;
   e.preventDefault(); const f = e.target, b = f.querySelector('button'); b.disabled = true;
   try { await S.newPassword(new FormData(f).get('password')); f.reset(); toast('Password changed'); } catch (x) { toast(authError(x)); } finally { b.disabled = false; }
