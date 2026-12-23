@@ -3,6 +3,9 @@ import * as P from './plan.js';
 import { authError, esc, toast } from './site.js';
 
 const $ = s => document.querySelector(s), view = $('#view'), GOAL = 300;
+let sub = null;
+const day = iso => new Date(iso).toLocaleDateString('en', { day: 'numeric', month: 'long', year: 'numeric' });
+const price = { monthly: 'Monthly, &#8358;1,200', yearly: 'Yearly, &#8358;10,000' };
 const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
 const syncText = () => ({ local: 'Saved on this device', syncing: 'Syncing…', synced: 'Synced', offline: 'Offline, saved here', error: "Couldn't sync, saved here", full: 'Browser storage is full' })[S.status];
 
@@ -32,16 +35,32 @@ function render() {
   const head = u
     ? `<div class="who"><span class="avatar" aria-hidden="true">${esc(u.email[0].toUpperCase())}</span><div style="min-width:0"><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px;font-size:clamp(1.5rem,3.4vw,2.3rem);overflow-wrap:anywhere">${esc(u.email)}</h1><p class="muted" id="syncstate">${syncText()}</p></div></div>`
     : `<div class="who"><span class="avatar" aria-hidden="true">?</span><div><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px">You're not signed in</h1><p class="muted">Your progress is saved in this browser only.</p></div>${S.syncAvailable ? '<div class="row" style="margin-left:auto"><a class="pill" href="login.html">Sign in</a><a class="pill dark" href="register.html">Create account</a></div>' : ''}</div>`;
+  const active = S.isActive(sub);
+  const plan = !u ? '' : active
+    ? `<section class="panel" style="border:3px solid var(--ink);border-bottom:12px solid #e0ff00"><p class="eyebrow">Your plan</p><h2 style="margin-top:10px">${price[sub.plan]}</h2><p class="muted">Paid until ${day(sub.paid_until)}. ${sub.status === 'active' ? 'It renews on its own.' : "It won't renew, so you keep access until then."}</p><button data-act="manage" style="margin-top:12px">Manage or cancel</button></section>`
+    : `<section class="panel" style="border:3px solid #ff9cff"><p class="eyebrow">Your plan</p><h2 style="margin-top:10px">${sub ? 'Your plan has ended' : 'No plan yet'}</h2><p class="muted">The Bible plan is free. Subscribe to unlock the 365 topics, your to-dos, the Recap and sync.</p><div class="row" style="margin-top:12px"><button class="main" data-act="checkout" data-plan="monthly">&#8358;1,200 a month</button><button data-act="checkout" data-plan="yearly">&#8358;10,000 a year</button></div></section>`;
+  const syncBody = active
+    ? '<p class="muted">Your progress syncs to every device where you sign in. It also syncs on its own every minute while the planner is open.</p><div class="row" style="margin-top:14px"><button data-act="sync">Sync now</button><button data-act="signout">Sign out</button></div><p class="small muted" style="margin-top:10px">Signing out also clears your data from this browser. It stays safe in your account.</p>'
+    : '<p class="muted">Without a plan, your progress stays on this device and doesn\'t sync.</p><div class="row" style="margin-top:14px"><button data-act="signout">Sign out</button></div><p class="small muted" style="margin-top:10px">Signing out keeps your progress in this browser, ready to add back when you sign in again.</p>';
   const account = u ? `
-    <section class="panel"><h2>Sync</h2><p class="muted">Your progress syncs to every device where you sign in. It also syncs on its own every minute while the planner is open.</p><div class="row" style="margin-top:14px"><button data-act="sync">Sync now</button><button data-act="signout">Sign out</button></div><p class="small muted" style="margin-top:10px">Signing out also clears your data from this browser. It stays safe in your account.</p></section>
+    <section class="panel"><h2>Sync</h2>${syncBody}</section>
     <section class="panel"><h2>Change password</h2><form class="stack" id="password"><label>New password<input type="password" name="password" minlength="8" autocomplete="new-password" required></label><button class="main">Save password</button></form></section>` : '';
   const adopt = g ? `<section class="panel" style="border:3px solid #ff9cff"><h2>Progress from before you signed in</h2><p class="muted">This browser has ${plural(g, 'saved item')} that aren't linked to an account. Add them only if they're yours.</p><button data-act="adopt" style="margin-top:12px">Add to my account</button></section>` : '';
   const backup = `<section class="panel"><h2>Backup</h2><p class="muted">Download everything as a file, or bring a backup file back in.</p><div class="row" style="margin-top:14px"><button data-act="export">Download backup</button><button data-act="import">Restore backup</button></div></section>`;
   const remove = u ? `<section class="panel danger-zone"><h2>Delete my account</h2><p class="muted">This permanently deletes your account and everything in it. Download a backup first if you want to keep your progress.</p><button class="danger" data-act="askdelete" style="margin-top:12px">Delete my account</button></section>` : '';
-  view.innerHTML = `<section class="panel">${head}<div id="progress">${progress()}</div></section>${adopt}<div class="pgrid" style="margin-top:14px">${account}${backup}${remove}</div>`;
+  view.innerHTML = `<section class="panel">${head}<div id="progress">${progress()}</div></section>${plan}${adopt}<div class="pgrid" style="margin-top:14px">${account}${backup}${remove}</div>`;
 }
 
+// Look up the plan, then draw. Paying unlocks syncing.
+async function refresh() {
+  sub = null;
+  if (S.currentUser()) try { sub = await S.subscription(); } catch (e) { console.warn(e); }
+  S.setPaid(S.isActive(sub)); render();
+}
+const go = async (b, body) => { b.disabled = true; try { location.href = (await S.billing(body)).url; } catch (e) { toast(e.message); b.disabled = false; } };
 const actions = {
+  checkout: b => go(b, { action: 'checkout', plan: b.dataset.plan }),
+  manage: b => go(b, { action: 'manage' }),
   sync: () => S.sync(),
   signout: async () => { try { await S.signOut(); toast('Signed out'); } catch (e) { toast(e.message); } },
   adopt: () => { S.adoptGuest(); toast('Added to your account'); render(); },
@@ -68,8 +87,8 @@ $('#file').addEventListener('change', async e => {
 
 // A sync or a tick in another tab only changes the numbers, so leave anything half-typed alone.
 await S.init(what => {
-  if (what === 'user') render();
+  if (what === 'user') refresh();
   else if (what === 'data') { const p = $('#progress'); if (p) p.innerHTML = progress(); }
   else if (what === 'status') { const s = $('#syncstate'); if (s) s.textContent = syncText(); }
 }).catch(e => { console.error(e); toast("Couldn't reach your account. Showing what's saved here."); });
-render();
+await refresh();
