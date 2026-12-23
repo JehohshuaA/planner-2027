@@ -17,6 +17,11 @@ form.addEventListener('submit', async e => {
   finally { b.disabled = false; }
 });
 
+document.getElementById('google').addEventListener('click', async () => {
+  if (!ready) return;
+  try { await S.google(); } catch (x) { toast(authError(x)); }
+});
+
 document.getElementById('forgot').addEventListener('click', async () => {
   const e = form.elements.email; if (!e.reportValidity() || !ready) return;
   try { await S.forgot(e.value); toast('Check your email for a link to reset your password.'); } catch (x) { toast(authError(x)); }

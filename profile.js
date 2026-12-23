@@ -33,7 +33,7 @@ function progress() {
 function render() {
   const u = S.currentUser(), g = u ? S.guestCount() : 0;
   const head = u
-    ? `<div class="who"><span class="avatar" aria-hidden="true">${esc(u.email[0].toUpperCase())}</span><div style="min-width:0"><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px;font-size:clamp(1.5rem,3.4vw,2.3rem);overflow-wrap:anywhere">${esc(u.email)}</h1><p class="muted" id="syncstate">${syncText()}</p></div></div>`
+    ? `<div class="who"><span class="avatar" aria-hidden="true">${esc((u.email || "?")[0].toUpperCase())}</span><div style="min-width:0"><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px;font-size:clamp(1.5rem,3.4vw,2.3rem);overflow-wrap:anywhere">${esc(u.email)}</h1><p class="muted" id="syncstate">${syncText()}</p></div></div>`
     : `<div class="who"><span class="avatar" aria-hidden="true">?</span><div><p class="eyebrow">Your profile</p><h1 class="big" style="margin-top:6px">You're not signed in</h1><p class="muted">Your progress is saved in this browser only.</p></div>${S.syncAvailable ? '<div class="row" style="margin-left:auto"><a class="pill" href="login.html">Sign in</a><a class="pill dark" href="register.html">Create account</a></div>' : ''}</div>`;
   const active = S.isActive(sub);
   const plan = !u ? '' : active

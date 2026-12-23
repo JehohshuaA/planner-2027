@@ -9,6 +9,13 @@ await S.init(what => { if (what === 'user' && S.currentUser()) toPlanner(); })
   .catch(e => { console.error(e); ready = false; toast("Couldn't reach accounts right now. Check your connection and reload."); });
 if (!S.syncAvailable) { ready = false; box.innerHTML = '<div class="msg"><p>Accounts aren\'t switched on for this copy of the planner. You can still <a href="app.html">use it on this device</a>.</p></div>'; }
 
+// Google skips the form, so the checkbox still has to be ticked first.
+document.getElementById('google').addEventListener('click', async () => {
+  const c = form.elements.consent; if (!ready) return;
+  if (!c.checked) { c.reportValidity(); toast('Tick the box first: you need to be 16 or older and agree to the privacy and terms.'); return; }
+  try { await S.google(); } catch (x) { toast(authError(x)); }
+});
+
 const sent = (email, seconds) => { form.hidden = true; checkEmail(box, email, seconds, S.resend); };
 
 form.addEventListener('submit', async e => {
