@@ -111,7 +111,7 @@ export async function billing(body) {
   return d;
 }
 export const signIn = async (email, password) => check(await sb.auth.signInWithPassword({ email, password }));
-export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-18', consented_at: new Date().toISOString() } } }));
+export const signUp = async (email, password) => check(await sb.auth.signUp({ email, password, options: { emailRedirectTo: here(), data: { consent: '2026-12-23', consented_at: new Date().toISOString() } } }));
 export const resend = async email => check(await sb.auth.resend({ type: 'signup', email, options: { emailRedirectTo: here() } }));
 export const forgot = async email => check(await sb.auth.resetPasswordForEmail(email, { redirectTo: here() }));
 export const newPassword = async password => check(await sb.auth.updateUser({ password }));
