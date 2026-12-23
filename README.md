@@ -36,4 +36,4 @@ Free-plan limits: a project can pause after about a week without use (restart it
 
 Run it: `npx serve .` Test it: `node --test tests.mjs`
 
-Topics are in `tools/topics.txt`, articles in `tools/reads.txt` and video ids in `tools/videos.json`. After a change, run `node tools/pick.mjs` until it says 0 unchecked.
+The topic list is what people pay for, so it isn't in this public repo. It lives in `private/` (ignored by git) on the computer that builds it: topics in `private/topics.txt`, articles in `private/reads.txt` and video ids in `private/videos.json`. After a change, run `node tools/pick.mjs` until it says 0 unchecked, then `node tools/topics-sql.mjs` and paste `private/topics.sql` into the Supabase SQL Editor. Keep a backup of `private/` somewhere safe, such as a private cloud folder.
