@@ -25,7 +25,7 @@ Free-plan limits: a project can pause after about a week without use (restart it
 
 ## Privacy and rights
 
-- Database rules let each person read and change only their own rows. People can download or delete their data from the Account page.
+- Database rules let each person read and change only their own rows. People can download or delete their data from their profile page.
 - Read `privacy.html` before inviting anyone. If you run this for other people, you are responsible for their data. This isn't legal advice.
 - No ads, analytics, tracking or third-party scripts.
 - The site links to videos and articles and doesn't copy them. They belong to their owners. Open an issue to have a link removed.

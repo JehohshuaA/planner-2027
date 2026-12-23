@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Your profile · 2027 Planner</title>
+<meta name="theme-color" content="#2e1fb8">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="site">
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="./">2027 Planner</a>
+  <nav class="links" aria-label="Main"><a href="app.html">Today</a><a href="app.html#topics">Topics</a><a href="app.html#bible">Bible</a><a href="app.html#recap">Recap</a></nav>
+  <div class="act"><a class="pill small dark" href="app.html">Open planner</a></div>
+</header>
+<main id="view"><section class="panel"><p class="muted">Loading your profile…</p></section></main>
+<footer class="site-foot">
+  <div class="cols">
+    <div><b>2027 Planner</b><span>One topic a day, all year.</span></div>
+    <div><a href="app.html">Open the planner</a><a href="pricing.html">Pricing</a></div>
+    <div><a href="privacy.html">Privacy and terms</a><span>&copy; 2026 JehohshuaA</span></div>
+  </div>
+</footer>
+</div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog" aria-label="Delete account"><h2>Delete your account?</h2><p>Your progress, to-dos and login will be gone for good. Download a backup first if you want to keep them.</p><div class="row" style="margin-top:16px"><button class="danger" data-act="dodelete">Delete account</button><button data-act="close">Keep account</button></div></dialog>
+<script type="module" src="profile.js"></script>
+</body>
+</html>
